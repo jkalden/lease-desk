@@ -1,0 +1,95 @@
+id: D06
+doc_type: lease
+title: Wohnraummietvertrag Gartenweg 7, 1. Obergeschoss links
+render: text
+signed_on: "2023-05-12"
+traps:
+  - Wohnraum, daher gilt § 573c BGB und nicht § 580a BGB.
+  - Kuendigungsverzicht von zwei Jahren ab Vertragsschluss (12.05.2023), nicht ab Mietbeginn (01.07.2023).
+  - Zwei Mieter in einer Partei.
+
+pages:
+  - - title: Mietvertrag über Wohnraum
+    - p: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, - nachfolgend Vermieterin genannt -"
+    - p: "und Herrn Max Beispiel und Frau Mia Beispiel, bisher wohnhaft Ahornweg 2, 00000 Musterstadt, - nachfolgend Mieter genannt -"
+    - heading: § 1 Mietsache
+    - p: "(1) Vermietet wird die Wohnung im 1. Obergeschoss links des Hauses Gartenweg 7, 00000 Musterstadt, bestehend aus drei Zimmern, Küche, Bad, Flur und Balkon. Die Wohnfläche beträgt 78,50 m²."
+    - p: "(2) Mitvermietet ist ein Kellerabteil mit der Nummer 4. Die Mieter erhalten je zwei Haus-, Wohnungs- und Briefkastenschlüssel."
+    - heading: § 2 Mietzeit
+    - p: "Das Mietverhältnis beginnt am 01.07.2023 und wird auf unbestimmte Zeit geschlossen."
+    - heading: § 3 Kündigungsverzicht und Kündigung
+    - p: "(1) Die Parteien verzichten wechselseitig für die Dauer von zwei Jahren ab Vertragsschluss auf ihr Recht zur ordentlichen Kündigung. Eine ordentliche Kündigung ist erstmals zum Ablauf dieses Zeitraums zulässig."
+    - p: "(2) Im Übrigen gelten für die Kündigung die gesetzlichen Fristen. Die Kündigung bedarf der Schriftform."
+    - heading: § 4 Miete
+    - p: "(1) Die Nettokaltmiete beträgt monatlich 785,00 EUR."
+    - p: "(2) Hinzu kommt eine monatliche Vorauszahlung auf die Betriebskosten einschließlich Heizkosten von 285,00 EUR. Die monatliche Gesamtmiete beträgt somit 1.070,00 EUR."
+    - p: "(3) Über die Vorauszahlungen wird jährlich abgerechnet."
+
+  - - heading: § 5 Kaution
+    - p: "Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR. Sie kann in drei gleichen monatlichen Teilzahlungen erbracht werden, deren erste zu Beginn des Mietverhältnisses fällig ist."
+    - heading: § 6 Schönheitsreparaturen
+    - p: "Die Wohnung wird renoviert übergeben. Schönheitsreparaturen während der Mietzeit führen die Mieter im erforderlichen Umfang fachgerecht aus."
+    - heading: § 7 Tierhaltung
+    - p: "Die Haltung von Kleintieren ist erlaubt. Die Haltung von Hunden und Katzen bedarf der vorherigen Zustimmung der Vermieterin, die nur aus sachlichem Grund verweigert werden darf."
+    - heading: § 8 Hausordnung
+    - p: "Die als Anlage beigefügte Hausordnung ist Bestandteil dieses Vertrages."
+    - heading: § 9 Schlussbestimmungen
+    - p: "Nebenabreden wurden nicht getroffen. Änderungen dieses Vertrages bedürfen der Schriftform."
+    - sign:
+        - ["Musterstadt, den 12.05.2023", "Musterstadt, den 12.05.2023"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieter"]
+
+absent:
+  - vat_applies
+  - rent_adjustment_type
+  - staffel_steps
+  - index_clause
+  - term_end
+  - renewal_period
+  - notice_period_months
+  - notice_to
+  - option_count
+  - option_years
+  - option_exercise_months
+
+fields:
+  landlord:
+    value: Musterhaus Grundbesitz GmbH & Co. KG
+    evidence: [{page: 1, quote: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG"}]
+  tenant:
+    value: Max Beispiel und Mia Beispiel
+    evidence: [{page: 1, quote: "und Herrn Max Beispiel und Frau Mia Beispiel"}]
+  object_address:
+    value: Gartenweg 7, 00000 Musterstadt
+    evidence: [{page: 1, quote: "die Wohnung im 1. Obergeschoss links des Hauses Gartenweg 7, 00000 Musterstadt"}]
+  object_unit:
+    value: 1. Obergeschoss links
+    evidence: [{page: 1, quote: "die Wohnung im 1. Obergeschoss links des Hauses Gartenweg 7"}]
+  usage:
+    value: residential
+    evidence: [{page: 1, quote: "Mietvertrag über Wohnraum"}]
+  area_sqm:
+    value: "78.50"
+    evidence: [{page: 1, quote: "Die Wohnfläche beträgt 78,50 m²."}]
+  rent_net_monthly:
+    value: "785.00"
+    evidence: [{page: 1, quote: "Die Nettokaltmiete beträgt monatlich 785,00 EUR."}]
+  service_charge_advance:
+    value: "285.00"
+    evidence: [{page: 1, quote: "Vorauszahlung auf die Betriebskosten einschließlich Heizkosten von 285,00 EUR"}]
+  term_start:
+    value: "2023-07-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 01.07.2023 und wird auf unbestimmte Zeit geschlossen."}]
+  notice_statutory:
+    value: true
+    evidence: [{page: 1, quote: "Im Übrigen gelten für die Kündigung die gesetzlichen Fristen."}]
+  notice_waiver_months:
+    value: 24
+    evidence: [{page: 1, quote: "verzichten wechselseitig für die Dauer von zwei Jahren ab Vertragsschluss auf ihr Recht zur ordentlichen Kündigung"}]
+  deposit_amount:
+    value: "2355.00"
+    evidence: [{page: 2, quote: "Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR."}]
+  deposit_form:
+    value: cash
+    evidence: [{page: 2, quote: "Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR."}]

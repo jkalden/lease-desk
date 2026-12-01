@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q40:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "bdff598deb1bf5f9d37b019b55aaa11eec189841cdfc69ef31e7eb94f5a21e16",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"Die Feinkost Sonnenblick e.K. zahlte bei Mietbeginn am 01.10.2021 eine monatliche Nettomiete von 2.560,00 EUR. Der Nachtrag wirkt erst ab 01.01.2024 und betrifft den Anfangsbetrag nicht.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQShAgKEAgUGAI4AUIIdGhpbmtpbmcSDFQ4UIgmcSfhFBfizRoMgDhihgqktFtbVsCVIjBZo75LD1lG0/VS5LxaoOOPAmEglW2LCFGzqtTRwVHl9LJW/3JvZjCb2/5qCHXcPKgqoQdgZElUFc4VMZ5Vi8mjunrMP/q8/49hkkBo9EK0/DcTd5QzFBEp7Bv/0u2hP/o3P8N7W80QsCGybS6EG1cq4kzXhdllh346taMVx85VhVcV10fGpNeBmNwdYAthHO394dQ/uOEYVghp3H18RuntuTvhOkdj0N9PziZdUV1DTZVyBYHrQ889crjk/CgCs6Qb0kHTzHj0xUWQDoF7amkruktYmSmLFW24gGi14G4JYoqtGiPuIuLg3KZOx4GWV6BBjSZdzxRl3o1J3u5NvMwKTRIXxVZ1xh1BQT+lDOvpxywvOt6K9+TDGCWzk5JJ+wlbFOH1b9udLsMQVRWHaIJL9aIJrSnxPJJijFJfbgDCGMrenQFIWGZVXP6AvHhqXKUAEIRMgkx9oPOtljmtzY32s9xV58MhHZZGk+3uwMFmS+j9KMaalI3Wz8heh5GvU8kVZorhPo/p6KwNuS48S0A4euNmQP3iJ+XENEveW/8vhupsRSyWcI1MED6QlFOClevReF2GicHTs5bsMMYkWxuUSzQxnepDyxRhGq/b85UrIM+vKrP2J6YXrUvNOk3xYnDwqeWHHiMzDPSGrLBdkTcYQTQk8KfpHXVPuBpm0j2s5DzSHunhpwvsWY9XuBbcdt8odsUsVwbBkfHtcxDam3FpDq3SZMY1zroZXwokCsNiSdFvEzZGULfhz38CHUWGBoqjhUQXr/oBDAUsO6kis9iTwRCBouNCmO9CNBO3UPcakCfVVnCKgw1gCbimYQsZt69Jbh/0nuYLNK8QQ/Tz0amzWjvimwPmHuLIM0+VHhFQddYCXCMJP0oCGKkFtTXws5UMp/d5hadG4mBGlpeWptmajatQEek1V1L8NtNRPvrfr+sfYgEsotLGjJdBOro//g1Wn5mivIO6n/Cd7bc1fyw8Yk4DY32D7YyHq/3RncIEMXiw8NbUzbW+rv/Y1Pyq4lGsOOucjxbL5C8OqB2MDBFSoCBZjZjZKF4lXF4Fh+sI0Bfp2xRF7ThQqXq0ps3vjR/e7VBunGj24ZI0BuHWk8bXdGC03yWYuRWQGHkeG/hAd9KyiOBwaZbxJF1dQFSkJV1FwiD+muoJ2Xnw3fs9lj3IgFn6sSYVtl//22V84tmnUulIcAhzv3gEAxuLtfF/ETQ5ZHZyRFFePAGKEznSfo3g0V6p6L0GiDEBIBHk9xtdBYF+TkE8eFWu0gBw1GHZJs8uocnCDQ3q1FA/jlKS7jdg82Y/WhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"Die Feinkost Sonnenblick e.K. zahlte bei Mietbeginn am 01.10.2021 eine monatliche Nettomiete von 2.560,00 EUR. Der Nachtrag wirkt erst ab 01.01.2024 und betrifft den Anfangsbetrag nicht.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3886,
+   "output_tokens": 387,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAKjaKrRFdxzt9KXCUg",
+  "latency_ms": 2722
+ }
+}

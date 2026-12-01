@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q07:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "3faca00a6fc05050c7292deaea608febfcd153287823218466b2ea0a60fcd333",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Regelung zur Mietsicherheit für die Einheit B3.1. Der Auszug aus D12 (Seite 1 von 2) endet vor den Sicherheitsregelungen, und die Mietsicherheit aus D01 betrifft die Einheit B2.1.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "CAQSogkKEAgUGAI4AUIIdGhpbmtpbmcSDLCbeVPheRBHC2LBdBoM7RGFePN1xhpKsVRWIjBllRy0oWh8fG0GGsNcQ1EKqX5crF+7FDHTeLnUydJfLxDgKurWpQRqxl1QxCHY3DwqvwgA1j4Dg/rIrKDVNYBrpqFpyGKJZ1tnSMgj2p6ox36AfRQjqv2YZ5ogUOTkdgLMtkpH1l7n4YAsNoDkTrvjf4De1zptc0CG7Xnz/aCHtGTaUdJTIB85kAIblPD888uma2YIx2STGoxTHflQxU/Xp0kBKDUtOnjOQNXr3NL6MXsJriBlM5/pn7Ee7Ei8P2UFq6eN31poipJztcKmI3ABsz3L1OlQLUlFDJ62TTxQNf8P0zxfP1fErb0v/PUYl3eUTb3KSR3CnXQNIDynndwtrQEyg4uT9PpjNTbmfCve2SkYkaiB/mR07D1S9xjTY0c2Ld8SEIzSQAcQC55qWqDKZNYIGAUXnUznuVtm8VBueRgY3LpT4vZM+BbLFYXFGTWrTbI7e1HEHBCYCVn7Ye280jj9w9ui4sHWAgcfl6qLK7IHuVLm9nSHufzsj9+EuO3WCwyp24enXpAiZS51fclgD1ODRFBUxc331dsfM6Fy7OtCGPpe2Sxw6verteKnzbJmwWNg1y43ZIQOzjGAjImZLfmGycFp6/zUYt4JCB8pP+4CJZtQoy4BVKYmRGGaL1tmKzIt5pnO1DMOsho3Zi/z4fsu6pkbAKnSbNcsfzueBkO3u9JT506rSnFi5DV4fVJJI7dyqDdn/VHBOFc0+CjLY+FRIH6ZXiZeFctz3XPTwCc53iKTgNaywQPSdD1ll4fJQJENlnDzO5wVns2SnMPtUsctbT/XJzq7a6QPwQIT5rnhBBMSlfCCUMoQI9ZrAXZsfntv99Ifi6JlKRfIkHl6Fr2iWE8f0jOL25z0jIaRw2Qr9bG74vSMHhrYCbfJ+RjzKNVlbNgU7ELvdbBejkDB6weciY6HP+Ie25oFewlPxDgO5TjZDsznEnjGadwT968S+8GYe3+VSAVB67wyyDfTE/cpd2RZJs4HXlw4QbrnVbFYlNplvqQwv91Le7cuWXZxHpoQxuVZQubhyaogI16QYQvHymK6J9FxvSqi0BfXQ/DVK77P4HKqwR1HGUNhVkKo8NBJPDZ0WUD+q83ONfZpI33mnp2ZP+GC5gdVGb5vpc+rPDf4Tm6/aWObzlyHiXcDolkwjSUfOzPn4WqzgJxDAfF/uwYDcYLqPSoiHDkRwU3RHKZ61dNlAkaeFBEBZtpCkr9PmqVg68/Mfw+krLqtGHJUA66+d+WQhBagDjwvGSbW2wMvc51+9xFHFlzmOsTzIrLvllacWFlT6Kq56YFjplhFH18/lxXIAiZypaCLD9+oryju/knEwjlA2lZWI9qGs+shLyFvtjc4gddDVm4CPguVLnLSwqfD43Q8UGnKiCTJbae6pXYSic8GXHBuSK6x/TICyht1zASipp5c+vDSZgz6EFYfIvJBcFYc8xVTuF/NjZGklC4gioJzLe1KJoTbj4PdB4LUfWGWrFSvxE9LNaohekahV46EUBRRDNoMrR7NGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Regelung zur Mietsicherheit für die Einheit B3.1. Der Auszug aus D12 (Seite 1 von 2) endet vor den Sicherheitsregelungen, und die Mietsicherheit aus D01 betrifft die Einheit B2.1.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4277,
+   "output_tokens": 388,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAM8w2yvV7XWCUs35CJ",
+  "latency_ms": 3003
+ }
+}

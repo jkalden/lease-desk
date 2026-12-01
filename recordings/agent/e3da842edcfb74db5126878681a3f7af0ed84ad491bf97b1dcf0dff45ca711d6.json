@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q32:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "e3da842edcfb74db5126878681a3f7af0ed84ad491bf97b1dcf0dff45ca711d6",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS4QgKEAgUGAI4AUIIdGhpbmtpbmcSDJUQlWj6cTRtpW9xjRoM3QYh2hjPcYF7kY1jIjDHDpdoI8pqM5TkVYGe03Hz32IvZzS1QnSYb9Lkpvbbg2PesOUkhPA5jMnSRPbOPl8q/gcPK351iVCWnvrI4Ei0F/wjjDuTsF1fdCdZr5tgM9nEyk7q8C9UWNH3/WzerJFRuFo7Mc2lSJQXpjJ+C09Zkkd4y3hbg5Qyl69UQUn4fsjuX1UW7mZRP/6pLADqpdXC6u1q8J1j8fBIpUObJX+MpSzyQHqeFoI2E5VaeIt/Kc1izKGNivvR8GS4zeubsh95YCIYMKo+PRF43FHPLOoLiwQpYtQ6VLo029KTuDzvOv5OPjIufxpd2eJzdyxLFRGYzGxiTKABmdJbmefx2BNftAQ52Lg6PGAYOd8SlNlHcvTlDGaW2vivYiLy7q+5GcK+QLvCpRzsaZXurthISKCLcOpzblPhGDlRI2wBxFk2x6pB7rZv5DwB6+ktdcz3CC+chtab9Ehmrp/y+rbkxQnrf/ouAEheO9inVr0dHL7bzgvJPGBtdk23haGLoE8wrlMOVNAMIEb2sfqZiVa2qPVVIcF0VjJ+Ejs6VUFPXBG2r7vS7zMABXdZh9EfvbakWI1vABgafDU6VzYRvq+LRi0+d+KkgYiN7fqkUtvwlkhKhRaWJVbdoGfZZi9kkP3TNHhI3Ts6yUfqeK4hwwNYJQMHi6FZZmvz9dzO6AkW5IYeP3+Y/1sTcK7sHrZ1/KrKcuEV3CNjkKF70R5UNyDabKrrLYg6KoJBVaCm2lhTEAueM/XGLYFrH+OcuqkMVz3VlzSE53UqUaajZpfrbtLvifdZKxeRx0PP+RwU0xkEkjLK5IASnt83JtqAgBS0Ehu375Xox7GUdhdeosUDOX2Js1DpIqvANvNcX/c3TsNKuh1enpErN7IfZrwTT20rq78fqD6hb1IXIpiE5KKCxhycn+rridzeOgF0luNs8xvH7cxAuy9qlVasGM0jjmHJwRIhVWVIUoB1G1aYuAefW+ggtbC+vI6+coa70mk8YOrDzTc9jtG1LV6yAjSNCBuqjJ0EJjcf6F4zGumbLY+WdDSKvdBhghyxzCaoUrP+3EKGqSn2lyQutQEMgGNo2O6So+CNafJJuf0XO0mFgZqxYwrHaoaGt5Ojg+iG0WfPXuZF2Sg0pjpZ9QQ2E8q1cpHGLUdyVZJhU61fW72tLd8ZQsAgP41PMcd18EPvIfLuO7dSNWf/bPfhUBX7b6E6uq0k6fx20668pf2cW5JZjATGtU0ozjk9L4VaDMX2wYsEC1UTUkO3QrhDftcgxH6m89raDTgpfkkEjx0sh4BThjp3cPEPvztrRVt/swdtiCT8po3Kw5xjsl0D+LabC4L2K62t5lpiBPVRXBB2gP41eEAQBROIXPH+LRdTDZkiaBZ7pvzQ8MwyvWjWIuy+Czj8AsSnT+FgoAia8DUD0u5/SM/rKHcnqgHYSRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01Q6YUgKBK1g3JwcYWEMELsP",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D03",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 256,
+   "cache_read": 5032,
+   "cache_write": 2616
+  },
+  "request_id": "req_011ChbBAeFTaN7NXfSmAaqRA",
+  "latency_ms": 2599
+ }
+}

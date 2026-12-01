@@ -1,0 +1,91 @@
+{
+ "purpose": "agent",
+ "label": "Q35:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "01c95f8f67e6d523acf5a756689eb20c55de2e85021d38a7c4e9bff8e84a39de",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSpAcKEAgUGAI4AUIIdGhpbmtpbmcSDE6o7hIJfYN2a4GbvRoMuw+JFm/VKJERMjpJIjD0ffFfDdZHOmG9E9TSuNq6m1Y1axTwPGJ5im0GWF7RyirHsyid1/gS3s+m3jQF9psqwQbqTnChjD63Ju85kMscx76ydWS0n/6vzUzUopYA4c+P+Tf1ytzlpEx0Gmel3T5Mdr0wPIGHP9L4FaDwZz1ptn3ABxOCkTjyh8L5lQlWdjBwF+0f1Rl609IWUMU2kw8T3s2lAraVN67j/oo+M/73/G4ON3PJsYjslNTsoo1JvNADcPCS/+IOIgfwi3vcnGhAcMW9gZm2v2kwicoMboA8YVCxkjzDQeLbPInn0jXuLq0Z0N0GEHMvyyjlTM9tdJTBi8mavphDPSVcwB4mDkVlcnFZ7lKA0IqtKWXKgYPFeqLDhvIpqZUQ+jlW1VBJHGtTia/RKrIxzgw2lgkb9dz5wTVcR7Zq/0GaBBZ3ju26VpI/jmhBjnvYskVmS+Ibpp9YAwy3EY+wXLTvKsJa0OTgPwkPsx30LLD5SjhAj5qwUmJTAvrJqSw/Mq3JJk6c2HQbKkqIgbM8DYOhX4TPS5OpSVSTcw7aUXzXb0YUuwb+7XSrBiE8IP2PQUU7wusVqNK2OW/XjMTufTnavwKQ8mujEt5QqVA/nRfMFwM+puLFKjs2Vog00EnbAW2Z0UhEHmqyscFOBTMsf2OzrZdDqsXWnDF8g9xdViCMchliMtM0MV6dkuekKOroYZVjDSyBo0VlI7SlhnA7E1HrUhQmvVygrNT1azzfiPUQC6PV8I7OzV3QBSMAYGghW/Jeh38cnSu2WKHxDCWvSSKrEv6KSqB9v9L1OSpbDWQwdSP7XmPrNQE/P2x0VAfNpaQM0T8XqevUHDD9mpz7k8sXh0Dvlj8MY4TL2i3sEKPqgAuTSS9LIk4xGAGJx+axp49mt/sno/DGYFoMIjjKsYkKLeFKyoogeI1foauPnmc6LxVHf80slFYw4r+dlS/VtIpxNbfqL06ayx0MyCL6In5BeS+vtdwDqlSbSgKNWSCav9qiV1uK7YpBhzZA+tKzppvwirBd0E9umLRPZ7wlkO4UGQLZ83WqPy/ozaIwOi6j11u9SzZhPUCfQl4ZLYW0v6/PEXTi+OYGuMx8ZHruKjOB9HilhclelEGfV98BfmO0Zs7MDML2Oev+fJufSOH/QaQMriC1Agx35QDKFFQy9+NBtQOpsZ5w2wogJxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01QxcvwChxgT1HYuHv63d41N",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01FPkRC2HWaWKysK9FWGDc4R",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01EtJD9LkCgm8dXJNZutxHUB",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01KL6QKk2GgLgcMrXa7C3WRN",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Ahx3LEvY2rd78aPJbbwRQx",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D12",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 588,
+   "cache_read": 0,
+   "cache_write": 5050
+  },
+  "request_id": "req_011ChbBCR3XuTDV8wh3Vq9sG",
+  "latency_ms": 3606
+ }
+}

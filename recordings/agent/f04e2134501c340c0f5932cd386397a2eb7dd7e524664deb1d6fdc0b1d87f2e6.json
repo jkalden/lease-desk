@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q03:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "f04e2134501c340c0f5932cd386397a2eb7dd7e524664deb1d6fdc0b1d87f2e6",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSvQcKEAgUGAI4AUIIdGhpbmtpbmcSDI2A2FZ/qDlRomlllRoMyryOm9majTsW1bTpIjBEfhco1BjF+tOPUkgwayctDFzfy7b4ctoXaWMBT2RVsCEzJFL6kkrAr4D+6s6eThsq2gbRVZZ3YA6jY1aG+aihFqBsexPzaJxqpGlZzfCUqaHs/Kv0+6JFm/iA6+ArdLP7I/r6VriEwMmMyewPgqeo4JN+y0q9JY3JblUWqfn76f7cziXEqIWxQMCImfEP11z/duY6NoQd+vVMGi7VdTirqD3e1wFFl8gkCaoQpydo6ONBybH+k2zd+ynmF4MJ9G74MF4odThdU3JemhxJ7btW+d2wDwZuSMJAUpDYjhbbp71QHGt4Qliqagk95yOc3Y7eFCuxXQI6ejcpReYq5Rmi0iR/t1Z8+8mw4/0HFvNQ07DL/KeyhFKtxUDyZpI1CagaPD1gncP2l3VC1TUy27Un9Vy8+usq5dv56wCwFM4XSvJdI/VvygBGpoHb1EMC3iePqCtzZ4cV+Xztw2MCEV/MPqE0/GCaT/0b69ySJ0PD3lHOVKt6LqIFxHAivPUpoj4vBNYRgd/kn/zzsAFiIdu3gWShEMKl4QVd70aB9YkbBgexPSqiGsR25oCjCIToL29OfFLPDL0U70FMxl2PFMZJtAgREA/O+GY3wjrmjk4qApadsUq7mwqtkAhgri8oqPJg+2yznBaLTBTK6aTXrKVzRU+agTYRXXNXCuksQ47Q5ETDrnuSmW1EZnRCtsSBFeXXuHJLKo7mAaLVZmA2UfaowFOdaPR+XvKfM11jKe/TrQ8GjEMWnKtGwT3BrBVWbCfy5UmaY5pMMKZe/TWrTp7+RPv85R2XkmAZ6sGi/uHYKhARfIBRRSxBilbfLBRnPaZkk4/Bpz/hljDkPIrSoZ862HaOaynuuoc0i4oLREpDhVO/6fdObJkyEYrvGz2R00ZrTpv3/XXnayYLquTna/vKec7VMfhIVdOuqynXXqeeRCFq1vGQdTOj+/clPQN9S2Hi5YtJLI6SZTo8irHDooBcauPOhJ5PewHIcAg2izlpcHwvgF9BbKd37obhDtNhmhgKDSg2FqrDgM3MqTjWtFA3FaFABBXZmsvmdcoBFw2jPlhWTbqqVTVqfzSMBQgLAACe/y+oLrcgHRmd2bubUU4RD+c/tjNi9KVuM50M+cpSULJfsU7iWXwud9hVFQs8GJW3Zg+odSJIbV39hbtr5aEcdWVeclX9eUT0Sz16XtG5hwDrJPVACRYSgBe7TZcYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01XShUjehnHsCEQkmftvvv4z",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D10",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 192,
+   "cache_read": 4997,
+   "cache_write": 402
+  },
+  "request_id": "req_011ChbAsTTMJUnZ6nx1SHPSj",
+  "latency_ms": 2510
+ }
+}

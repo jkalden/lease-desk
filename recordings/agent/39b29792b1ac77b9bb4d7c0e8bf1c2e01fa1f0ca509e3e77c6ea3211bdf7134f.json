@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q15:r3",
+ "model": "claude-opus-5-5",
+ "fingerprint": "39b29792b1ac77b9bb4d7c0e8bf1c2e01fa1f0ca509e3e77c6ea3211bdf7134f",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSkgYKEAgUGAI4AUIIdGhpbmtpbmcSDEBzNTCYEqYjrqUdfBoMWmRwmevQum5Ov14SIjDnZYXyExrtL2MflIpl/0WNwGqtAbwWetcJ6wmjSgX5ifgu0FDyCjUrQlyYMkCPXsEqrwWLU/zJSeWXmrY2tyhc26YjxCWcLpKxYgrCDO3Y3hm4FVKLDfogCkJ7xclGXbf1SnrLS2bxJqamx0U5wKRCkT/mH+QACofuNSWBNm+04hNHquwsDZYL8pVL2YAunGtQ7KMC9ds72ysNrZlZEqewhjQssnjW6ARxMjVJz8YMVpEfB98E5mUMPWowtT/1jhBoDvdSvekh+9nQ7FIUcV4KzmvW1vzYDn3aBSTAaahYDdQ6W+Cp7v8EyB8dSNWCtXkA7RQIQoOQIw0mVDe343adgz6GLMzDQHKgJpcC+qhoJxARQOvIKjQ98OeK9eEyrI57MSvu0LozFE7ayfwlNrKdIgIBqgIni/VmlrQJbOeunvINA6t7JyYX3/oN/tsolL7wB8NKcQiz/UO9f2Zv9kJttfBgkAfALQfTnDcLaxcOQx1ypLT/AruH7/yncMCfEZNArCyRjHYbicI7BWz+IM7H1aRz2H5Zvg2J6lftfzRAY+QT0MuxzDv0HT+Sr9xbF8jQUVIa+dYPVjjlrXusAEjUS1NCmPhjeniSV3h5qxu1eUwWitlXhkwo0zDEJVSeaUysKMm58u/ZWzRUU0u2dbhQC1jPcM+6tTkmvvfHFW7yk4hpD7PXvPeLPS8tf+zxCVoMvPgkwpv15iFg5poOIHHRMkeMlnDV4/UzcswCOp9v5hOPav+rTlo61UK+2W6O04YUBLaQ3DpmOZw/b4ubeMvOUIlov/za+QnZyH5/l1rkAsglvGRsP4MJ6Tlr/o2lp19RY0oHB01dvLVcvXgCVubwfBrtpZjRD+9w5dnBYjn4o9g4B7jatHiwvIy5GOMMSaAIBoWfViHG/5SsKHy1TjI42niKW7xnQhkEYdvvr7sYVdzc0QrK6h7oX8FJG5Ba0y6FIAMVGPWkXtb1OFkT9YpeZF8YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01ExBbyg9dJxmYoZnjVZZqhg",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D02",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01VhvcSZYpjS5mjA3tKwD2dV",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D03",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 189,
+   "cache_read": 5009,
+   "cache_write": 272
+  },
+  "request_id": "req_011ChbBQzmtgczCRNNAQSuZL",
+  "latency_ms": 1834
+ }
+}

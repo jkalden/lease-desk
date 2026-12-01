@@ -1,0 +1,150 @@
+id: D01
+doc_type: lease
+title: Gewerbemietvertrag Bueroflaechen Beispielstrasse 12, Einheit B2.1
+render: text
+signed_on: "2022-02-15"
+traps:
+  - Nettomiete (§ 4) und Bruttobetrag mit Umsatzsteuer (§ 7) stehen in verschiedenen Paragrafen.
+  - Die Staffeltabelle in § 5 beginnt auf Seite 2 und endet auf Seite 3.
+  - D02 und D03 aendern Miete, Laufzeit, Flaeche und Vorauszahlung dieses Vertrags.
+  - D12 ist ein Vertrag im selben Haus mit einer Mieterin fast gleichen Namens.
+
+pages:
+  - - title: Gewerbemietvertrag
+    - subtitle: über Büroflächen
+    - p: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, vertreten durch die Geschäftsführerin Erika Mustermann, - nachfolgend Vermieterin genannt -"
+    - p: "und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt, vertreten durch den Geschäftsführer Max Exempel, - nachfolgend Mieterin genannt -"
+    - p: "wird folgender Mietvertrag geschlossen:"
+    - heading: § 1 Mietgegenstand
+    - p: "(1) Die Vermieterin vermietet der Mieterin im Gebäude Beispielstraße 12, 00000 Musterstadt, die im 2. Obergeschoss gelegenen Büroräume der Einheit B2.1. Die Mietfläche beträgt 312,40 m²."
+    - p: "(2) Die Lage der Mietfläche ergibt sich aus dem als Anlage 1 beigefügten Grundriss. Mitvermietet sind zwei Tiefgaragenstellplätze, für die keine gesonderte Miete geschuldet wird."
+    - p: "(3) Die Mieterin hat die Mietfläche besichtigt. Sie wird in dem Zustand übergeben, der im Übergabeprotokoll festgehalten wird."
+    - heading: § 2 Mietzweck
+    - p: "Die Vermietung erfolgt zum Betrieb eines Büros für Unternehmensberatung. Eine Änderung des Mietzwecks bedarf der vorherigen schriftlichen Zustimmung der Vermieterin."
+    - heading: § 3 Mietzeit und Verlängerungsoption
+    - p: "(1) Das Mietverhältnis beginnt am 01.04.2022 und ist fest abgeschlossen bis zum 31.03.2027."
+    - p: "(2) Der Mieterin wird das Recht eingeräumt, die Mietzeit zweimal um jeweils drei Jahre zu verlängern (Option). Die Option ist jeweils spätestens neun Monate vor Ablauf der Mietzeit durch schriftliche Erklärung gegenüber der Vermieterin auszuüben."
+    - p: "(3) Wird die Option nicht ausgeübt und das Mietverhältnis nach Ablauf der festen Mietzeit fortgesetzt, so gilt es als auf unbestimmte Zeit verlängert."
+
+  - - heading: § 4 Miete
+    - p: "(1) Die monatliche Nettomiete beträgt 4.686,00 EUR (in Worten: viertausendsechshundertsechsundachtzig Euro). Dies entspricht 15,00 EUR je m² Mietfläche."
+    - p: "(2) Die Stellplätze nach § 1 Absatz 2 sind mit der Nettomiete abgegolten."
+    - heading: § 5 Staffelmiete
+    - p: "(1) Die Nettomiete erhöht sich wie folgt (Staffelmiete):"
+    - table:
+        header: ["Zeitraum", "Nettomiete je m²", "Nettomiete monatlich"]
+        widths: [2, 1.5, 1.5]
+        rows:
+          - ["ab 01.04.2023", "15,50 EUR", "4.842,20 EUR"]
+    - space: 150
+
+  - - table:
+        widths: [2, 1.5, 1.5]
+        rows:
+          - ["ab 01.04.2024", "16,00 EUR", "4.998,40 EUR"]
+          - ["ab 01.04.2025", "16,50 EUR", "5.154,60 EUR"]
+    - p: "(2) Nach der letzten Staffel bleibt die Nettomiete bis zum Ende der festen Mietzeit unverändert. Eine Anpassung nach anderen Vorschriften ist während der Laufzeit der Staffel ausgeschlossen."
+    - heading: § 6 Nebenkosten
+    - p: "(1) Neben der Nettomiete trägt die Mieterin die Betriebskosten im Sinne der Betriebskostenverordnung sowie die Kosten der Verwaltung und der Instandhaltung des Gemeinschaftseigentums."
+    - p: "(2) Auf die Nebenkosten leistet die Mieterin eine monatliche Vorauszahlung von 937,20 EUR. Über die Vorauszahlungen wird jährlich abgerechnet."
+    - heading: § 7 Umsatzsteuer
+    - p: "Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die Nebenkostenvorauszahlungen jeweils zuzüglich der gesetzlichen Umsatzsteuer, derzeit 19 %. Zu Mietbeginn beträgt die monatliche Bruttomiete damit 5.576,34 EUR."
+    - heading: § 8 Zahlung
+    - p: "Die Miete und die Vorauszahlungen sind monatlich im Voraus, spätestens am dritten Werktag eines Monats, kostenfrei auf das von der Vermieterin benannte Konto zu zahlen."
+    - heading: § 9 Mietsicherheit
+    - p: "(1) Die Mieterin stellt der Vermieterin vor Übergabe der Mietfläche eine selbstschuldnerische, unbefristete Bankbürgschaft eines deutschen Kreditinstituts in Höhe von 14.058,00 EUR."
+    - p: "(2) Die Bürgschaft wird nach Beendigung des Mietverhältnisses und Erfüllung aller Ansprüche der Vermieterin zurückgegeben."
+    - heading: § 10 Instandhaltung
+    - p: "Die Mieterin übernimmt die Schönheitsreparaturen innerhalb der Mietfläche. Kleinere Instandsetzungen bis zu einem Betrag von 250,00 EUR im Einzelfall trägt die Mieterin, höchstens jedoch 1.500,00 EUR im Kalenderjahr."
+
+  - - heading: § 11 Bauliche Veränderungen
+    - p: "Bauliche Veränderungen an der Mietfläche bedürfen der vorherigen schriftlichen Zustimmung der Vermieterin. Bei Beendigung des Mietverhältnisses ist der ursprüngliche Zustand wiederherzustellen, soweit nichts anderes vereinbart ist."
+    - heading: § 12 Untervermietung
+    - p: "Eine Untervermietung ist nur mit vorheriger schriftlicher Zustimmung der Vermieterin zulässig. Die Zustimmung darf nur aus wichtigem Grund verweigert werden."
+    - heading: § 13 Kündigung
+    - p: "(1) Während der festen Mietzeit nach § 3 ist die ordentliche Kündigung für beide Parteien ausgeschlossen."
+    - p: "(2) Ist das Mietverhältnis auf unbestimmte Zeit verlängert, kann es von jeder Partei mit einer Frist von sechs Monaten zum Ende eines Kalendervierteljahres gekündigt werden."
+    - p: "(3) Das Recht zur außerordentlichen fristlosen Kündigung aus wichtigem Grund bleibt unberührt."
+    - heading: § 14 Rückgabe
+    - p: "Bei Beendigung des Mietverhältnisses ist die Mietfläche geräumt und besenrein mit allen Schlüsseln zurückzugeben."
+    - heading: § 15 Schriftform
+    - p: "Änderungen und Ergänzungen dieses Vertrages bedürfen der Schriftform. Mündliche Nebenabreden bestehen nicht."
+    - heading: § 16 Schlussbestimmungen
+    - p: "Sollte eine Bestimmung dieses Vertrages unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt."
+    - sign:
+        - ["Musterstadt, den 15.02.2022", "Musterstadt, den 15.02.2022"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent: [index_clause, notice_statutory, notice_waiver_months]
+
+fields:
+  landlord:
+    value: Musterhaus Grundbesitz GmbH & Co. KG
+    evidence: [{page: 1, quote: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt"}]
+  tenant:
+    value: Kontor Nordlicht GmbH
+    evidence: [{page: 1, quote: "und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt"}]
+  object_address:
+    value: Beispielstraße 12, 00000 Musterstadt
+    evidence: [{page: 1, quote: "im Gebäude Beispielstraße 12, 00000 Musterstadt, die im 2. Obergeschoss gelegenen Büroräume der Einheit B2.1"}]
+  object_unit:
+    value: B2.1
+    evidence: [{page: 1, quote: "die im 2. Obergeschoss gelegenen Büroräume der Einheit B2.1"}]
+  usage:
+    value: commercial
+    evidence: [{page: 1, quote: "Die Vermietung erfolgt zum Betrieb eines Büros für Unternehmensberatung."}]
+  area_sqm:
+    value: "312.40"
+    evidence: [{page: 1, quote: "Die Mietfläche beträgt 312,40 m²."}]
+  rent_net_monthly:
+    value: "4686.00"
+    evidence: [{page: 2, quote: "Die monatliche Nettomiete beträgt 4.686,00 EUR"}]
+  service_charge_advance:
+    value: "937.20"
+    evidence: [{page: 3, quote: "eine monatliche Vorauszahlung von 937,20 EUR"}]
+  vat_applies:
+    value: true
+    evidence: [{page: 3, quote: "Die Vermieterin hat zur Umsatzsteuer optiert."}]
+  rent_adjustment_type:
+    value: staffel
+    evidence: [{page: 2, quote: "Die Nettomiete erhöht sich wie folgt (Staffelmiete):"}]
+  staffel_steps:
+    value:
+      - {from: "2023-04-01", amount: "4842.20"}
+      - {from: "2024-04-01", amount: "4998.40"}
+      - {from: "2025-04-01", amount: "5154.60"}
+    evidence:
+      - {page: 2, quote: "ab 01.04.2023 15,50 EUR 4.842,20 EUR"}
+      - {page: 3, quote: "ab 01.04.2024 16,00 EUR 4.998,40 EUR"}
+      - {page: 3, quote: "ab 01.04.2025 16,50 EUR 5.154,60 EUR"}
+  term_start:
+    value: "2022-04-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 01.04.2022"}]
+  term_end:
+    value: "2027-03-31"
+    evidence: [{page: 1, quote: "ist fest abgeschlossen bis zum 31.03.2027"}]
+  renewal_period:
+    value: indefinite
+    evidence: [{page: 1, quote: "so gilt es als auf unbestimmte Zeit verlängert"}]
+  notice_period_months:
+    value: 6
+    evidence: [{page: 4, quote: "mit einer Frist von sechs Monaten zum Ende eines Kalendervierteljahres gekündigt werden"}]
+  notice_to:
+    value: quarter_end
+    evidence: [{page: 4, quote: "mit einer Frist von sechs Monaten zum Ende eines Kalendervierteljahres gekündigt werden"}]
+  option_count:
+    value: 2
+    evidence: [{page: 1, quote: "die Mietzeit zweimal um jeweils drei Jahre zu verlängern (Option)"}]
+  option_years:
+    value: 3
+    evidence: [{page: 1, quote: "die Mietzeit zweimal um jeweils drei Jahre zu verlängern (Option)"}]
+  option_exercise_months:
+    value: 9
+    evidence: [{page: 1, quote: "spätestens neun Monate vor Ablauf der Mietzeit durch schriftliche Erklärung"}]
+  deposit_amount:
+    value: "14058.00"
+    evidence: [{page: 3, quote: "Bankbürgschaft eines deutschen Kreditinstituts in Höhe von 14.058,00 EUR"}]
+  deposit_form:
+    value: bank_guarantee
+    evidence: [{page: 3, quote: "eine selbstschuldnerische, unbefristete Bankbürgschaft"}]

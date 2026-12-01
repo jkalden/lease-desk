@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q31:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "c05328d1dc02fa328647d4ec69bd7ec5d929fe9bf65d6ba4f676301872ed4e74",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Es wurden keine Quellen gefunden, daher ist die Anzahl der Pkw-Stellplätze im Gartenweg 7 nicht bekannt.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Es wurden keine Quellen gefunden, daher ist die Anzahl der Pkw-Stellplätze im Gartenweg 7 nicht bekannt.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1154,
+   "output_tokens": 104,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA1QbZfxS28YZk8kY5c",
+  "latency_ms": 1663
+ }
+}

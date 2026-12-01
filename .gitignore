@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+.env
+*.key
+
+# Local data, models, build output
+build/
+models/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Private data for real contracts never lives in this folder
+private/
+
+# Editor and agent settings
+.vscode/
+.idea/
+.claude/
+CLAUDE.local.md

@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q20:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "21f55faac71aafe7f5453757c4fae18a15fb63e43ccb8273d809eede402386c0",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"nein\", \"answer\": \"Nein. Der 1. Nachtrag hebt die Staffelerhöhungen des Mietvertrags ab 01.04.2023 auf, sodass die Nettomiete bis zum 31.03.2029 unverändert bleibt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos.\"}, {\"source\": \"S1\", \"quote\": \"Die Nettomiete bleibt bis zum 31.03.2029 unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSqQoKEAgUGAI4AUIIdGhpbmtpbmcSDCNwlU6uFWrileBJ8RoM3cYmHYEe+ytY3mc3IjDRLTDiaDteaH3E7uOMWkb2RGP8JBLx2p1e6eFuZQg9UmPFkvSFhYM1f59Wn/3Fb/kqxgl0WCD5YS9I0AOGpLJSLhrzDCxT9ETqH/eSBNcZU70MmfYP7Nligt8ubF8rmyx1CbLdTz1Fx3LBRCp5C22KYZ9lus6HJiDsrBIJc60z/dEk7PupQRUoMLEjdqQ4TFMWJTRl/R8T+tXFt7bVSY4WzgTp6aVMIYukLMSOPUEUrbsggn932LtEERm6ZSde6kcqrOrB2RoRlNArEOZYXBsK9w9nMKsSf8iH/ZJkGXprPt2RZPKiS4UCWIkzLbAV+vYefuFIBpAO6a5OLC2cLSwqiuH1cu515xMJVggBhFD4VIXC1DBa7dIQqaQ1kYEqsKpODRyqhB+fNKFzemg6QBgDyJ6UVSh7Kb4rP6x3L+VKIS0CIXIC+64NcKsLodUfqE59aGojW1BoYCKH/QqqLTiSd0rJy9ByMzMcNv734U/DOhkI1qeMVWQ5IGBtO5LscdJsiqfJGg2c+yszkbDJoyYred08XJkMitczDHGNVy+QE8e+UY6P/NR5iRj8DX1tmQENKDlWUWq8fes1d/GrNJh9UOJ+kK3mzQHSkVxma1mB5wHEt5twfm4Gqx2j2ieQ6dU6GsJzsNlh1AZLpdo8vwvCCXaJxdbY18q1Aey7Eieq7dBIbo44lvjR1Kf4KZEql/l2wLlF156EvTh0/SbKd41Vpg9Lkhr5ovQr995tdOSyGMgP+zdOKTn6nWlOsr09kny9f1BjyrF7+/WCDUqJ0eOHDGKL7pm0vu1iiY5PcN4+YSXKS5OiUrwHMwAsZtJgEqcHH7LG/G5TkRboxyGi1StpG2VJ/GS9ujIWlvaM9a335m37qxXygiCp9lHXn+b56Er6Y34NQk921lYPrKP2c+02qI+FKyHLktlUEUtHJIuhdwpDSpM2t8uJIA+Tomn4FRoPmcv9XveLU2hJWoyq9xLwLQ4cLGSgo+4i8mJr3ch4sVfXL6soq0Dw0GYuWzID93R2DedGGTu5/NWMzsersHlDGaLdnDAU4t/9NTL3QMEZVaaSCdJINSrQ1MCW2EnPeriatzKovSW0sQCoDFDCnx5L9YT82Y3shu6A2vjWVXosu6B63zbI0kp7Bg5qE0LSlfaxmPUVzOKKER3BJWUWNOUPXDV8Yp6uEs573/OJMdjcShzYAkiMv7M6YjAfPmeEQQdrKJhq6r4rXCrU8ZRd82VH1pNkW7wjBOaJdKFcINA7L9FDlRqR+rH+wqSKtWxlpbFIcZitepFqtSmSHkiHkO6x3HAZWeerfpFCFL+0+N1rTGxISlEweaydSKlgDVx57bMDwEHWUxF1y14IX0Y3052E0R8Sijg9dxUW6Opbverl/I86tstH2FKZowZ2qZzHv9iIqST50rDlER36xMtqBB2WSWKCd3gP3rtf912APRM4qo5wDkVFioX0H/99FtEOT7dhaOi+sJZaxdLlrnvp3U/P0CEJfLuF/R7mowH1YPu/LBPIgu7cJX2Zs30ishMRm4phyHZ3jjikppYYZzURjkrVR3TS0wKtOWJl2gZZcrarmfyyVH6HQn7lkfAwM/Hf/qpWf+766B5vbM2dtNlW2pds5+CwMK8g1kNxm3bGHt+hFE3V9jknPzzXMwH2b+lWdsMyJvOQT7VEGjXZJVtwiBOAVJEBRPgtjTKGGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"nein\", \"answer\": \"Nein. Der 1. Nachtrag hebt die Staffelerhöhungen des Mietvertrags ab 01.04.2023 auf, sodass die Nettomiete bis zum 31.03.2029 unverändert bleibt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos.\"}, {\"source\": \"S1\", \"quote\": \"Die Nettomiete bleibt bis zum 31.03.2029 unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4727,
+   "output_tokens": 552,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAFZidPVEkJKcBN3VPd",
+  "latency_ms": 3286
+ }
+}

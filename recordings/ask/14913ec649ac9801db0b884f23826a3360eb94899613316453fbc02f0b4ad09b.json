@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q04:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "14913ec649ac9801db0b884f23826a3360eb94899613316453fbc02f0b4ad09b",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2024-03-01\", \"answer\": \"Das Mietverhältnis über die Wohnung Lindenallee 21 beginnt am 1. März 2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"2024-03-01\", \"answer\": \"Das Mietverhältnis über die Wohnung Lindenallee 21 beginnt am 1. März 2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4720,
+   "output_tokens": 148,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbALZDWzHcFJLL3EjX9L",
+  "latency_ms": 1762
+ }
+}

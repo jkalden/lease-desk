@@ -1,0 +1,33 @@
+{
+ "purpose": "agent",
+ "label": "Q16:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "0608cc76e50a3bd18315dfd165947e22947ab1d31e4f94cc2b015061be37ba4b",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_017aJhYCJxddJowskXr4aTP1",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D03",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 72,
+   "cache_read": 4992,
+   "cache_write": 311
+  },
+  "request_id": "req_011ChbAzgwAcGpZXns1tHwXa",
+  "latency_ms": 1872
+ }
+}

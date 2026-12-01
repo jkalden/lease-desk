@@ -1,0 +1,105 @@
+id: D04
+doc_type: lease
+title: Gewerbemietvertrag Ladenlokal Marktplatz 5
+render: text
+signed_on: "2021-08-30"
+traps:
+  - Kuendigung nur mit Verweis auf das Gesetz, keine Frist als Zahl (fuehrt zu § 580a BGB).
+  - Keine Verlaengerungsoption; richtig ist "nicht vorhanden".
+  - Kaution nur als "drei Nettokaltmieten", ohne Betrag.
+  - D10 (Bild-PDF) aendert die Miete dieses Vertrags.
+
+pages:
+  - - title: Mietvertrag über Gewerberäume
+    - p: "zwischen der Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt, vertreten durch den Geschäftsführer Jonas Beispiel, - nachfolgend Vermieterin genannt -"
+    - p: "und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster, Marktplatz 5, 00000 Musterstadt, - nachfolgend Mieterin genannt -"
+    - heading: § 1 Mietgegenstand
+    - p: "(1) Vermietet wird das Ladenlokal im Erdgeschoss des Hauses Marktplatz 5, 00000 Musterstadt, mit einer Verkaufsfläche von 128,00 m² sowie ein Lagerraum im Kellergeschoss."
+    - p: "(2) Die Schaufensterflächen dürfen von der Mieterin zu Werbezwecken genutzt werden."
+    - heading: § 2 Mietzweck
+    - p: "Die Räume werden zum Betrieb eines Einzelhandelsgeschäfts für Feinkost und Getränke vermietet. Ein Ausschank zum Verzehr an Ort und Stelle ist nicht gestattet."
+    - heading: § 3 Mietzeit
+    - p: "Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit."
+    - heading: § 4 Miete und Umsatzsteuer
+    - p: "(1) Die monatliche Nettomiete beträgt 2.560,00 EUR."
+    - p: "(2) Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen sich jeweils zuzüglich der gesetzlichen Umsatzsteuer."
+    - heading: § 5 Wertsicherung
+    - p: "(1) Ändert sich der vom Statistischen Bundesamt ermittelte Verbraucherpreisindex für Deutschland (Basis 2020 = 100) gegenüber dem Stand des Monats Oktober 2021 oder gegenüber dem Stand der letzten Mietanpassung um mehr als 5 Prozent, so kann jede Partei verlangen, dass die Nettomiete im gleichen prozentualen Verhältnis angepasst wird."
+    - p: "(2) Die geänderte Miete ist ab dem Monat zu zahlen, der auf den Zugang des schriftlichen Anpassungsverlangens folgt."
+    - p: "(3) Eine Anpassung ist frühestens nach Ablauf eines Jahres seit der letzten Mietänderung zulässig."
+
+  - - heading: § 6 Nebenkosten
+    - p: "(1) Die Mieterin trägt die Betriebskosten des Grundstücks anteilig nach dem Verhältnis der Mietfläche zur Gesamtfläche."
+    - p: "(2) Auf die Nebenkosten zahlt die Mieterin eine monatliche Vorauszahlung von 384,00 EUR, über die jährlich abgerechnet wird."
+    - heading: § 7 Kaution
+    - p: "Die Mieterin leistet eine Barkaution in Höhe von drei Nettokaltmieten. Die Kaution ist bei Übergabe der Räume fällig."
+    - heading: § 8 Instandhaltung und Schönheitsreparaturen
+    - p: "Die Mieterin hält die Mieträume einschließlich der Schaufenster und der Eingangstür in gutem Zustand. Schönheitsreparaturen führt sie auf eigene Kosten aus."
+    - heading: § 9 Werbeanlagen
+    - p: "Werbeanlagen an der Fassade bedürfen der vorherigen schriftlichen Zustimmung der Vermieterin und etwa erforderlicher behördlicher Genehmigungen."
+    - heading: § 10 Kündigung
+    - p: "Die Kündigung richtet sich nach den gesetzlichen Bestimmungen. Sie bedarf der Schriftform."
+    - heading: § 11 Schlussbestimmungen
+    - p: "Änderungen dieses Vertrages bedürfen der Schriftform. Sollte eine Bestimmung unwirksam sein, bleibt der Vertrag im Übrigen wirksam."
+    - sign:
+        - ["Musterstadt, den 30.08.2021", "Musterstadt, den 30.08.2021"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent:
+  - staffel_steps
+  - term_end
+  - renewal_period
+  - notice_period_months
+  - notice_to
+  - notice_waiver_months
+  - option_count
+  - option_years
+  - option_exercise_months
+  - deposit_amount
+
+fields:
+  landlord:
+    value: Beispiel Immobilien Verwaltungs GmbH
+    evidence: [{page: 1, quote: "zwischen der Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt"}]
+  tenant:
+    value: Feinkost Sonnenblick e.K.
+    evidence: [{page: 1, quote: "und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster"}]
+  object_address:
+    value: Marktplatz 5, 00000 Musterstadt
+    evidence: [{page: 1, quote: "das Ladenlokal im Erdgeschoss des Hauses Marktplatz 5, 00000 Musterstadt"}]
+  object_unit:
+    value: Ladenlokal Erdgeschoss
+    evidence: [{page: 1, quote: "das Ladenlokal im Erdgeschoss des Hauses Marktplatz 5"}]
+  usage:
+    value: commercial
+    evidence: [{page: 1, quote: "zum Betrieb eines Einzelhandelsgeschäfts für Feinkost und Getränke vermietet"}]
+  area_sqm:
+    value: "128.00"
+    evidence: [{page: 1, quote: "mit einer Verkaufsfläche von 128,00 m²"}]
+  rent_net_monthly:
+    value: "2560.00"
+    evidence: [{page: 1, quote: "Die monatliche Nettomiete beträgt 2.560,00 EUR."}]
+  service_charge_advance:
+    value: "384.00"
+    evidence: [{page: 2, quote: "eine monatliche Vorauszahlung von 384,00 EUR"}]
+  vat_applies:
+    value: true
+    evidence: [{page: 1, quote: "Die Vermieterin hat zur Umsatzsteuer optiert."}]
+  rent_adjustment_type:
+    value: index
+    evidence: [{page: 1, quote: "Verbraucherpreisindex für Deutschland (Basis 2020 = 100)"}]
+  index_clause:
+    value: {index: "VPI Deutschland 2020=100", base_month: "2021-10", threshold_percent: 5, mode: on_request}
+    evidence:
+      - {page: 1, quote: "gegenüber dem Stand des Monats Oktober 2021 oder gegenüber dem Stand der letzten Mietanpassung um mehr als 5 Prozent"}
+      - {page: 1, quote: "so kann jede Partei verlangen, dass die Nettomiete im gleichen prozentualen Verhältnis angepasst wird"}
+  term_start:
+    value: "2021-10-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit."}]
+  notice_statutory:
+    value: true
+    evidence: [{page: 2, quote: "Die Kündigung richtet sich nach den gesetzlichen Bestimmungen."}]
+  deposit_form:
+    value: cash
+    evidence: [{page: 2, quote: "Die Mieterin leistet eine Barkaution in Höhe von drei Nettokaltmieten."}]

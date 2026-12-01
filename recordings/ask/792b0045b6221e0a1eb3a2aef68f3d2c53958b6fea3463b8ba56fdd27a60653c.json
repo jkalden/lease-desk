@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q35:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "792b0045b6221e0a1eb3a2aef68f3d2c53958b6fea3463b8ba56fdd27a60653c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Laut den vorliegenden Unterlagen ist nur der Mietvertrag D11 (Physiotherapie Wellenreiter GmbH) umsatzsteuerfrei. Weitere Verträge sind nicht enthalten.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSvAoKEAgUGAI4AUIIdGhpbmtpbmcSDIB7L0SI7zsuybSNRRoM92IQo8IlcRdeT00uIjD5KBLPAytAEtbb0XVqWs6RCW+kXcDXuvcjR9yC7byamLS4BOSilssFBsoJXZ0Vn3Eq2QnxlXQu/mfHRjngXr1i3Ow3kI+ei86dhchFTM/3z21VFE/hbGR9Hd18qAA3Rr01Xl6Y77c+dPk7ejcun1easGbNGtnPv2nln4uNhW7S8SaPjQCwXvj22o0WYgjJDHSUDxDWNfdKh0FGz+Ez2uZt1a8/bbbGMG3N8MvnE2aTbxvN9jSGAWQQI2M6xTPo9Umo0YXz4ZuWMNrvmJRbQ8ls2lKtmolIsSRFAFMAXMkTDsaovrLRkGscimd13DqTzG0fOHmH1iU1joT9xA4iFmXeyXuNClRwHwWj8qT5J1f3IeQZZj0gt2XZn+s95FsL2hmFVS+eND6eevog9FCkO0qtalc1u6zrRm9mNRKBpJYxLqDUs7lEsTdtMcsRZSiPnw17EkWHcnsohGVMhVgQq9W0ekFpb52rtRC+jOcWzvtJBUs1cHCu7tVt1PLntDYC/w6AcO66n+o7WmqelIuKOHvDdnqQyElUXy//d49tafLayHnKXZOOedYo8L4SeCNuQXPJbfGVwC0YOaT6dID15LTrcKU8ym4L7nB3srmLwy4eMziv9I/w4pMtGvsG2pQWbsxMY4+dNrSyNdh5+UYxcH/yIXdOU/A2KnOfJTnRVmvrPiTB1s4UYfqg6GLRUjOfIK0gUj3qvu1amd9gVmJ4rX79iSxEf/fZDM0yywIR561PyZWagFAEdhKAVZh9i5tWCuIuiiCIjNp0YGa8k7QSG/FkrJyXIWAGh0v7QUwxErqHTvclnCf70/PJR4kGwi8as+PSgJ72Hhud5hDsjIr+KiaiReyDsMgKgbT0DZSrPkxCRcUL08HdfCh+2cItNAV9Vn3kpSIEhK+tdnXrxB+DwQfg0mXKVlxjKPkbT4Ikff6J1PSwW7yaXoiiE4NtNCIGxMZh3oB5hHWlfkbjQB32xtoD3R5FUYbfFnDFdiSGo49g5XeKSiEfwh/msjWaO+3m+Mtr3SM2C5VfDEFAkf1aczdayRiC7zvQmRyFjab0l4tNh8kbMeFf5vh5CA/6BVT4t0ZH8OWjFp/Y4y6tDNpGNzKE1ExyhPT3GSGl2PyLXhRpq47+XX15JKnIHyc61vOaa3Vh4jaFNQT2i6KpQckH0nk92CPPOMpyGuZmqhNxy9XSK2FhTtVcwNDM5YZweCtWheGT0hYt3A07rrAaPktOvwSlzqB7lwZH0IwARSZT+GRsnl8J2wmkFEvwlazmMGo8oupCvDmelMz1EMQnbhAgjmLTNdh0KCJ2haRIdWz0ZPL5Dauv3Gffn1lV79rgQym3Hpf/wm19UzfJdgIzHZq+Su7ftwiZm6dZ0q5z2YGG3k0yAb5XjfSLcBAWmSjc67x11drmLFQgEgO0RxzNASN4hlfuP0RqgdN5hES+mrFKQFf9Cs7Zp2sCMHIbShu4k7X2xJoz5YAJV2a9/tlSl/+ybaajGzR3MzId67LId5w58tV5RfsiI64xpWr3JH4ptP3fJLynxaL7umhSXdp/rRTu5nN0lnuSYbmtXrp3cB34gBag8OkZjdTHl6XWTAP3edKFdLrQh45Ncz7B1XAgQedoAycgr5XsDZC47AuumbUTqlKZdk4wTtZQ+KtbjMTfoFcLYpQBxRDLtWsFLAOJLK/x5I6T3YfXGK1fxvR7zocTmYH3fUtur9xdHoCY5PKxBBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Laut den vorliegenden Unterlagen ist nur der Mietvertrag D11 (Physiotherapie Wellenreiter GmbH) umsatzsteuerfrei. Weitere Verträge sind nicht enthalten.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2075,
+   "output_tokens": 502,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA1w1uw1WQcmS7TDwxw",
+  "latency_ms": 3279
+ }
+}

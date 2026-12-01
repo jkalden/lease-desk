@@ -1,0 +1,65 @@
+{
+ "purpose": "agent",
+ "label": "Q11:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "c7f163e01fb2e050f968796ac6ae115a96d9bd20c1b0222edc36b6fa5ec61a73",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSjwYKEAgUGAI4AUIIdGhpbmtpbmcSDEsfSxsjSW2j+1jOVRoMKO43poxmT1MyUnbQIjBfPZY+Hmj/Jx1R/QzipTJjcxk1waCw1b8Ey86DINzTc/UmFp5j9Uw40AoEJ4KYZ8AqrAVaKzCuoxHXFHH2+ANuGpyFtiFqVwnj+9Gfmpo+lgb1jG8wsOam1dCrnlCL4QTQrXtoUr7ZjfyjliuDDknRiJmcK3graC9WFPV+xtOp7G7RgnLFYRAlwkI0jLQIjcxllUzwUKc/WOvOAnKeyVqXknxExu+0Mf89hgjBZQfOBmQOi+newcm9HeGBc4WhPVc5M6dq+Lt0nWxSx4Sc9Vqfkb2iaiV4Itu5/BA6Ndj8wtEwD7rTP+GLIwi4kyKxU6iSPwsA/TV4pPlNYk+6fDGcOsYOW8NxwnJ3KcLkpDMIODFfi9Uxg/ujSLW0oshPAtEc6Mc7R4tClMvQLvrd0yQ689Kh1dTYeq0q2ml60TlD0RmCcSosDoiTFzuLCL62ROYwrEBbxGTOBNlpi2jP0JkQ1tCXfWIMzw0W/YY7GxIBEjiawI/gGZMMeQUhRYzNefvPhu6rkpe0eDIB9PwNIemcf2J1QMomonpW+TGSU3ZI3Q1wkSs7SV5hvOobMlVpgCMK9Ur14I9bsqaB3Y/symmf1LMxMeVNqrBg35jdoYfmSAtPx20dK8NfESQHO7ONh8OMC8Gr4ljGZ5rHnArhoOqgFeZhPDxSGITGpsYeOuW58CyBG3clP18b02JxngFMBBIEjhYjE3LW5JwSlvhI0PqqMAQ87uArNzgJxje2ey5mtBfcCJvM/dpFmc5BVASNMFvPuDPOA59K/g+pBdBXkutd0Sm4iGIDmEZgehxI4bdeHvVt9qRUmeY/KlStoD8CAWGxI7nAnxGOffmtsna3SmM2w0gLL8E1wmLn9xAV6ODAQDYwn5JGlUtsbwxxbXmCDCDgWx3ROnECwtHDer4tHoG9PpG5wbd5LYGiy8RFd7D9ficTu/PHHf+t2WG/5Gq4upyIYt7dCtDtsW0F8on9eKYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01X1yZzWpohUSi167H1kZ4mJ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "deposit_amount",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01MYJRdGt2m5jGCoQzzuBcov",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "deposit_form",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01BWVv2NLAa4VmZJvTSP6iw7",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D10",
+     "field": "changes",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 328,
+   "cache_read": 0,
+   "cache_write": 5035
+  },
+  "request_id": "req_011ChbAwL7SU8nUaieXvRcKh",
+  "latency_ms": 2702
+ }
+}

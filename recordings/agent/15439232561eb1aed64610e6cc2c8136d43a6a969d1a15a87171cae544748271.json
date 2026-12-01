@@ -1,0 +1,45 @@
+{
+ "purpose": "agent",
+ "label": "Q31:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "15439232561eb1aed64610e6cc2c8136d43a6a969d1a15a87171cae544748271",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01W3WCJxGUpGCC1LonNTRfU6",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_018v7i8GRBctWoK1yXB5kijF",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Stellplatz Garage Gartenweg",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 154,
+   "cache_read": 0,
+   "cache_write": 6138
+  },
+  "request_id": "req_011ChbB9sWfG9MmPdqR2x6pv",
+  "latency_ms": 2211
+ }
+}

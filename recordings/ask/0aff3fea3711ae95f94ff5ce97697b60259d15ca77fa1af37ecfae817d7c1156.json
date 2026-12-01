@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q01:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "0aff3fea3711ae95f94ff5ce97697b60259d15ca77fa1af37ecfae817d7c1156",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die vorliegenden Auszüge des Mietvertrags für die Halle 3 in der Industriestraße 40 (D05, Seite 1 von 2) enthalten keine Kautionsregelung; die Seite 2 fehlt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSkAoKEAgUGAI4AUIIdGhpbmtpbmcSDKhY43w3M422kGC1rhoMKUuuFq9SOC+HePGgIjCA9lBZt3c2T9pufFC8cTqQnna++K4EKq9RTy9L55uU3seZJ3f68PQ2Dgmp5vJohxMqrQksjSwPZXUevgvl1zM8ozGnBAxkd06PmSF/uh2Tf39IrNDmw2+dwAh7VEg4eBYFW90VTNrejkW06dzuQqyzFkdfFBbXgigOCVR+TkiJlpH0zup+LoqLMbUEK8lf2MtxdAilSyIlEM9okYx2s9+ui+fd+F1yi6S8Au5FZkd1oddXZr3Uu+GDMhzPfXcKJpFzpb7ZoqxHj0OCMkx5sKUMdExA+36dMb9PgoJ5jIG8W7Ch+rjay+qoLoUZme6W2uk0M9tql7oDeAgDdzjPWjrYFpChXMHm17H4Z0xGi7uu4tmIUU3/QbHQHAw9ohcTkmdoCOZ8oyhzDqWEYjd2tc+4hiQEBQoEZGMlYbdAQ+llRciKPJSk7j0DFDW/xNtE6uiqX6jnNMSi7JxePT6ro5umCNJ1uaDKiIzblJ2GC3hSDjaHwORjaK3zNOyjzlpNOqiIXlztI1tZ0VWGYFKFW1WWiSoqKbnlZbHidl7mvGIPP79uDiiifTKlBjer13L172va+/4BnV8KbeAoOqZvVSPwucyDjj4r9f/vpctFcy67tnhR4NbpbKoQPhQSJjvqU1RtUkdJpDHJepFaexQTBrYfcCL6wT822fZGS4+CsZQ8fMn3a9BEkqdI1JwUIu5FBigYbtmdPg92iqnPK/f6qUoPax7WeBeCx5Cwrrg3L8O3ZLNJLx5CkGu8a1MtaAw1E6d7TAOiEoB5xY1/W7UMYMzNFtDNxHyWmlvW0tTVMdpbm6UA2yumpQt+Vm5A0kJ9zdgOCD84utoXjhmo3HwPyahemPKGI3sCJuZhuObzcP02nRtLNxZhHNNWrFtvHydCL71ZUa2j3BJitGhE3fATTJlQGnGcxN3o7MzqcBeKL9eOPnTaWZq5B3NOmIDlkdAVPwbz+TunDwEyBWCdJfr1MFtcl1tRD50ET7rj7VR7F+8uNak/ZAA1jyjxuo6uQ7Zkjey8n2EZ5nfGm3xJdFrSWrl5kkXIsRaP4qBWshhrlQxciOky+LtQRjMJlFuI+4oIEZE4/kAj19EQhDffHiGAbSlriWIWuWvahIGDNo+d6u8Mlv1XI5UIMVvspyiIIA1mFpi+K75kI4lEbBK/mND8KtE7Qo+if808EGleti9OPyCPsuioDWkUnFUIUAtcnlJoylnJK0ymuHk2vsW8lxgMhSDwxkdyiJa1TFznrzkIbTO++MAIGFaxo6NE8tF8dRLqLw5CgBOwrJRRclHYCesAY86LbKYsWPHXlIkK/9bHgAuUucl2NzMy5IVZ9WKZDLWAAR5euM4CSK/oC0BIz31/Gu1oKsonyBrgbdpdigyOsNJryNnHMO0zbVxm6rm9ccEg7n2Cn6zkoWgyNKx3K9tkLAfbw8KwxU1yY6mkc7XZ56xTO+BKDNJg0jqVLEKD69oJH3rDv2/PYaC9Tcw0YO5clkzan6pKCwahsAlXcjUbLY/DpdlcFN+t9MQ4BnQpEnT6203nG80kTofZQx2EH8nsPLHkdkKdLVmIYybVww/GXQc8oFS0A4FBA7yYQ/oqPpgrrqkNN7+dxgMXNKLfiqDjblHvrj/Gm5wF2I2rceabkUVRuStxWNOWmc2xxszhN0r7HmQYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die vorliegenden Auszüge des Mietvertrags für die Halle 3 in der Industriestraße 40 (D05, Seite 1 von 2) enthalten keine Kautionsregelung; die Seite 2 fehlt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4479,
+   "output_tokens": 438,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbABTNHcuvXbQztzWXDT",
+  "latency_ms": 3191
+ }
+}

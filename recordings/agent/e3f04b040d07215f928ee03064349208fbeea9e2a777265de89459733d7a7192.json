@@ -1,0 +1,62 @@
+{
+ "purpose": "agent",
+ "label": "Q20:r3",
+ "model": "claude-opus-5-5",
+ "fingerprint": "e3f04b040d07215f928ee03064349208fbeea9e2a777265de89459733d7a7192",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSlQUKEAgUGAI4AUIIdGhpbmtpbmcSDF1xfdD5LEl1NIqzwBoMhxJQ/I1e0GkDPRqNIjBAprOWf4NOxwTxSEra8mSl6kbzE42IRYZ+I/Qq72u+izfQg0E4rYDuIJ8q+DWw8LwqsgSpkdCU1Cww90Mb8LNEuctb0DDcuaF5yA2VRqpdgOxdZm302/BI56AUXl2M3VqoM87Gfgqqt6zRerDXJFqlSfk+2joCjMuhha0gsIiYxWkno4DWsJ9Xlav3VP/tsYAU9wLakS7bxA9bCHsAhKLzKUI2zflWv8xjnmxo1arvGujh1sAI7bWcQn6X+dOuYxvc9CS7QhzXCYMZp5NZk3V0TxkYbYIeAHwX91ZS4oWVL+jgPErlMMyNEpmfU/XthNu88WLwSbN4xbZ2Yyi/toRqbF3wEAq5eV5WzcAoUvLnhLNOcFIbl/+7dcEbkrWw3uQ6OUIwEnhuUJnIclVCDHNG9O7kbSY4Nsce0cJbNKmXy56kOcQ1c2P/tnRBd586604mreqSI2Cf4ydIJWS56YrSKOsIB+4k7Dx8niz4pln9VxlGrneKFEFa/DRuZ/Rn7X4tJo3UvDkuQNhztXRM11BZ3P9CE23jeyuqQ5gjgygwIt4RgqQQL84ba0J7sw/ZsI4tVEVeusk6g/ukAheT1dJ3ew1xGri7mW7ZWD3X+4Huya0pJ+R30WFvTGfW81McJPfE+rhOf//JM2/l403Vds+kuCUUpAh/JWbnU9hviYQM8QMeJl32YoGzn3ILkw7EqDhBcPqb2xuuC0/BXffyYPsc/DKoZcxl63Eb87QhMUD7Hia2NI14Xo/I9NDk7bRpJP3X0D1GXfRLhZ31e1eOw1DHT1WFCOdim6IlCYg5k2hTNqobtFUQGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01TLwxtsG3SoLWj3aPTGC52M",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D02",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01WMJNDpvtTNuYpDcxBwyfNL",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D03",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01WshyevRgTn5bUneGnJsHjk",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "page": 2
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 228,
+   "cache_read": 5006,
+   "cache_write": 649
+  },
+  "request_id": "req_011ChbBTi9atiQAET14B2N9p",
+  "latency_ms": 2012
+ }
+}

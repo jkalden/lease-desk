@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q35:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "4f4f761d64e6061465b82501885a9cdf091f2f517f04c168347e9e53f7ebe14f",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"D11\",\"answer\":\"Unter den vorliegenden Verträgen ist nur beim Praxismietvertrag D11 (Beispielstraße 14) die Miete umsatzsteuerfrei. Bei D04 und D01 hat die Vermieterin zur Umsatzsteuer optiert.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\\nHeilbehandlungen erbringt.\"},{\"source\":\"S2\",\"quote\":\"Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen\\nsich jeweils zuzüglich der gesetzlichen Umsatzsteuer.\"},{\"source\":\"S4\",\"quote\":\"Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die\\nNebenkostenvorauszahlungen jeweils zuzüglich der gesetzlichen Umsatzsteuer\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "signature": "CAQS7AUKEAgUGAI4AUIIdGhpbmtpbmcSDGoYYsnYpOawJuYIABoM++h+niZKuOnIzPDoIjDe7dzGqueS6FjjHgBwUB6epglKTZx8u8rV5UoJwi43FEKxyq0QyKKo5PTUmspbx8MqiQWgqnGb2AmnqlyjEscXQMY/yirYrunMvO9+cQLQaBiA0Rq85l2/tPFq1/tME5wlXsQqei0ZTJKuOvmPw6vSWT+lrcSHzHJMhnO/PSda8uSH/Gah10Fx+FTrv9aYqrsCqwvn/wBCBwV/9g2RJd4817nMB/2xiXSfFmqnP9yEbPLoeme3ltVtoY9jx1pclGDbtjghMBw3JVJAizf4F25fD0xYOzWEYQYnKq/h4gVQ5HjCT+2+mcoa9L9krRLrBgFr0NsbGwb1Lyj/7C8QE6m840AT5AYOj5hxVhwxpUZB+IKf0eo5RyuzGYt3U+9enBa/gFKSRYvyGwkakwZRqeH+xqkdATEi6LdEId4YEffZiqty9DSEBbkd1Xwsvq7l8LVF5gqqn6Vdk2+MGg5IPBorFEpjS1LhYoHms0WRC3Piai5HLudKx7Nh6JDzAZH1dkirxU1yaOgCW84x/kKEhK1Tc2PWKJhSyl8+Ahlzb7vx+sBVn+xHsvgYDVV3WB6Ky/IW1j091yDvZjuwdSowpW8qqvjPGVgVw7ot/a56yUiL9ztErtw5FaZatDFfgKLmNB0yiEe5opgsk1dxA1EYMvQ/gZmENIheHsaFLNKW5VzaBZo0ucZugScfTjm3Yg2VQlnKqZ5hlQsKUN2PbLEPbusHM9WemrNiSlZ6c7zFPCy+jjn4X4EdU2MyPGcnw1zVk8EpNDsmedlda1IQmaQIzvFwSvuxuofV20mG0D7PFUKfK92F+dsdvcVXVOQt+u3NjPtTJ0fwqbNAKJ35hhRBXYEwnIkG8r8WCQrhYAbb8ohDFmst2G8kBgUMJce/JFqcuvHeD0yhfmBg3i37zWNuXEwXlZYdl9ezcD7A4itIGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":true,\"value\":\"D11\",\"answer\":\"Unter den vorliegenden Verträgen ist nur beim Praxismietvertrag D11 (Beispielstraße 14) die Miete umsatzsteuerfrei. Bei D04 und D01 hat die Vermieterin zur Umsatzsteuer optiert.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\\nHeilbehandlungen erbringt.\"},{\"source\":\"S2\",\"quote\":\"Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen\\nsich jeweils zuzüglich der gesetzlichen Umsatzsteuer.\"},{\"source\":\"S4\",\"quote\":\"Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die\\nNebenkostenvorauszahlungen jeweils zuzüglich der gesetzlichen Umsatzsteuer\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4846,
+   "output_tokens": 477,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAejQSLw1Scyq8npE5J",
+  "latency_ms": 4674
+ }
+}

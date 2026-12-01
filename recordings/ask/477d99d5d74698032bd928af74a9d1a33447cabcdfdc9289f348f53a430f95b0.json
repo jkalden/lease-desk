@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q02:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "477d99d5d74698032bd928af74a9d1a33447cabcdfdc9289f348f53a430f95b0",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"146.00\",\"answer\":\"Die Mietfläche der Praxisräume beträgt 146,00 m².\",\"citations\":[{\"source\":\"S1\",\"quote\":\"mit einer Mietfläche von 146,00 m².\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"146.00\",\"answer\":\"Die Mietfläche der Praxisräume beträgt 146,00 m².\",\"citations\":[{\"source\":\"S1\",\"quote\":\"mit einer Mietfläche von 146,00 m².\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2073,
+   "output_tokens": 108,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9vPaf7FkQpeinUiDMn",
+  "latency_ms": 1597
+ }
+}

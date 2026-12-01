@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "suite": "extraction",
+    "created_at": "2026-12-01T14:33:03Z",
+    "git_commit": "d62382a538e34a7a9db28cc39b99f0c656d6d92c",
+    "git_dirty": true,
+    "goldset": "goldset-v1",
+    "corpus_manifest_sha256": "8df2d77508814defaf302378e59adb8fc13aa072b3e41cf2ec399d16effe7ee6",
+    "model": "claude-haiku-5-5",
+    "llm_mode": "record",
+    "effort": "medium",
+    "prompt_version": "extract-v2",
+    "prices_checked_on": "2026-12-01",
+    "max_usd_run": 0.1,
+    "budget_total_usd": 8.32,
+    "ledger_before_usd": 3.488249,
+    "ledger_after_usd": 3.489132
+  },
+  "extraction": {
+    "fields": {
+      "n": 196,
+      "field_accuracy": 0.9897959183673469,
+      "auto_accepted_share": 0.6479591836734694,
+      "wrong_among_auto_accepted": 0.007874015748031496,
+      "review_share": 0.0663265306122449,
+      "not_found_correct": 0.9824561403508771
+    },
+    "fields_by_doc_type": {
+      "amendment": {
+        "n": 12,
+        "field_accuracy": 0.9166666666666666,
+        "auto_accepted_share": 0.6666666666666666,
+        "wrong_among_auto_accepted": 0.125,
+        "review_share": 0.3333333333333333,
+        "not_found_correct": 0.0
+      },
+      "lease": {
+        "n": 168,
+        "field_accuracy": 0.9940476190476191,
+        "auto_accepted_share": 0.625,
+        "wrong_among_auto_accepted": 0.0,
+        "review_share": 0.047619047619047616,
+        "not_found_correct": 0.9821428571428571
+      },
+      "utility_statement": {
+        "n": 16,
+        "field_accuracy": 1.0,
+        "auto_accepted_share": 0.875,
+        "wrong_among_auto_accepted": 0.0,
+        "review_share": 0.0625,
+        "not_found_correct": 1.0
+      }
+    },
+    "review_reasons": {
+      "ocr_source": 4,
+      "quote_not_found": 2,
+      "value_not_in_quote": 7
+    },
+    "doc_type_correct": 1.0,
+    "instructions_flagged": {
+      "D11": {
+        "model": true,
+        "code": true
+      }
+    },
+    "transcription_cer": {
+      "D10:1": 0.07540056550424128
+    },
+    "documents_ok": 12,
+    "documents_failed": 0,
+    "cost_usd_total": 0.020723,
+    "cost_usd_per_document": 0.001727,
+    "cost_usd_by_document": {
+      "D01": 0.002651,
+      "D02": 0.001171,
+      "D03": 0.000864,
+      "D04": 0.001973,
+      "D05": 0.002257,
+      "D06": 0.00194,
+      "D07": 0.001907,
+      "D08": 0.001163,
+      "D09": 0.000976,
+      "D10": 0.001388,
+      "D11": 0.002001,
+      "D12": 0.002431
+    },
+    "tokens": {
+      "input": 47830,
+      "output": 31881
+    },
+    "replayed_calls": 12,
+    "live_calls": 1,
+    "served_models": [
+      "claude-haiku-5-5"
+    ]
+  }
+}

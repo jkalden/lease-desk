@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q26:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "40299a2f311b6d0e983d1ee145052e6c068ccfc7c380b19a283f947f12209e7a",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keinen Mietvertrag oder Hinweis zur Bäckerei Morgenrot GmbH, daher ist die Miete nicht ermittelbar.\", \"citations\": [], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSygcKEAgUGAI4AUIIdGhpbmtpbmcSDBuZfcXx3muHiD8H5hoMDRpQOy8Zbwr4q74PIjCXNUv2rLfrnc2KmUBB0wi0HfccifoBy8QSUk8Zsf+SwqFzt44sQkXMWoEF1Ldp7eIq5wafP40mcle3PCuVsRWpWAjkwt8jhcHzgp8iEzEQvk0ch/PyVAlSSnra4k4TdWFrIXP0NTI46sxbx/poxcxMiioWSa78cRSFuCB5jx+mBzv21ua08FpU+WoTlW/QMqHJfxot69VKs406xv8+xVK1ihU7nVirPkrH2VYIxbkUF9FUA33aMt3cLR8umGCljMBHCiOqltCmTCvlKXCHESoYp+3Kqvu1shD0CZUAZhtidXd5pFpXkjMhG17WUp8iARUXk5jw69VVadjOE0EBhpJ7RLoHve6UGLLsKCXo0gGezmDTQm35YeZu2ou0MzFuvhE2MwEgmfshC4tm+s32eemes+pCRLxMF5zgEktXSF0bTnWRS31ImTudnWcWUhUGFQDFU0P0SkfUIByKmwPPwP9agVwwc/6YcGcDLEi/Wps6zyBwzZMrL9vCh3yyfSpqPU8O7ibFBfgSsHXQqeYeX47cbOCkTefS2TWyCDvTv/D9kQOagYHYw/XXYON71GtJipDHIPxtIJoC75gEfKFJJ2PZs6/1TIv+L5/A3MCwDhWGg6fQjkYj90cLwOqJ8wmfMJkJUNwAHORHH+HjJEFr3OFk8TqHU/Bt8KxAEmbVf/ZXdfW0rCzyyWeh75m5jOC5Td5lbCulWDCZv4C5OPjkX4ZBeDdHUHTnSsXtr2bUlP81+uQ4hYPlSXESP4KjokArWoRsn+J7COT/XSn81jyrW/UBvYIPvaiWXIxSyeRErEbM+2r7zqOW1azUwMvYRnnPb5h8dUWsBeXBCLjQTzvFFGIjr6ymHvucsJymm4gpAuwbjYBqESoebGsD7MiBUp1g1CfrNWXGl0Ci6ihGVSmhplaFl/huamB2uh3T0lAcY4cudBiMKkE2RJgoc/F/VD29bphsAS5mM04iWVjHEg+KYLw20mqqIqsfu7gYQHVW4P89F3BHXWPLe8w32II4ac3NcvJb+U83EQsXG0sc1oIl1AnvSJHF6NLMFNZn7Vy37goFHcP8bEXAFEk21Ymr+v/OIwBT1bYNJgUQsrbfmzYyAhom7gMYQW5815/VBrtB7Zsz6n1/vaJ4hGiaClaPK705xrSyLrVC90gNXDeE+vO9wYbo2MK4f+BDhzjqbvr3VfGF0A3ckbFS2jTFLqYMvA3euobynSff0ztssIH9GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keinen Mietvertrag oder Hinweis zur Bäckerei Morgenrot GmbH, daher ist die Miete nicht ermittelbar.\", \"citations\": [], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4064,
+   "output_tokens": 239,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA8dMULTus8U3YmmDba",
+  "latency_ms": 2199
+ }
+}

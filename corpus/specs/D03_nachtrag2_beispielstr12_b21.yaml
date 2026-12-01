@@ -1,0 +1,53 @@
+id: D03
+doc_type: amendment
+title: 2. Nachtrag zum Gewerbemietvertrag vom 15.02.2022 (Einheiten B2.1 und B2.2)
+render: text
+parent: D01
+sequence_no: 2
+traps:
+  - Kette aus zwei Nachtraegen; die aktuelle Miete steht in D02, die aktuelle Flaeche und Vorauszahlung hier.
+  - Unterschrift am 10.06.2024, Wirkung rueckwirkend zum 01.05.2024.
+  - "Keine Mietzahl in diesem Nachtrag: 'bleibt unveraendert' verweist auf D02."
+
+pages:
+  - - title: 2. Nachtrag
+    - subtitle: zum Gewerbemietvertrag vom 15.02.2022
+    - p: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, vertreten durch die Geschäftsführerin Erika Mustermann, - Vermieterin -"
+    - p: "und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt, vertreten durch den Geschäftsführer Max Exempel, - Mieterin -"
+    - heading: Präambel
+    - p: "Die Parteien haben am 15.02.2022 einen Mietvertrag über die Büroräume der Einheit B2.1 geschlossen, der durch den 1. Nachtrag vom 20.01.2023 geändert wurde (nachfolgend Mietvertrag). Die Mieterin mietet die angrenzende Einheit B2.2 hinzu. Hierzu vereinbaren die Parteien Folgendes:"
+    - heading: § 1 Mietgegenstand
+    - p: "(1) Ab dem 01.05.2024 umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von 48,60 m²."
+    - p: "(2) Die Mietfläche beträgt damit insgesamt 361,00 m²."
+    - heading: § 2 Miete
+    - p: "Für die Einheit B2.2 wird keine gesonderte Nettomiete geschuldet. Die Nettomiete nach dem 1. Nachtrag bleibt unverändert."
+    - heading: § 3 Nebenkosten
+    - p: "Die monatliche Nebenkostenvorauszahlung nach § 6 Absatz 2 des Mietvertrages beträgt ab dem 01.05.2024 1.083,00 EUR."
+    - heading: § 4 Wirksamkeit
+    - p: "Dieser Nachtrag wird rückwirkend mit Wirkung zum 01.05.2024 wirksam. Im Übrigen bleibt der Mietvertrag in der Fassung des 1. Nachtrags unverändert."
+    - sign:
+        - ["Musterstadt, den 10.06.2024", "Musterstadt, den 10.06.2024"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent: []
+
+fields:
+  amends_doc:
+    value: D01
+    evidence: [{page: 1, quote: "Die Parteien haben am 15.02.2022 einen Mietvertrag über die Büroräume der Einheit B2.1 geschlossen"}]
+  signed_on:
+    value: "2024-06-10"
+    evidence: [{page: 1, quote: "Musterstadt, den 10.06.2024"}]
+  effective_from:
+    value: "2024-05-01"
+    evidence: [{page: 1, quote: "Dieser Nachtrag wird rückwirkend mit Wirkung zum 01.05.2024 wirksam."}]
+  changes:
+    value:
+      - {field: object_unit, value: "B2.1, B2.2"}
+      - {field: area_sqm, value: "361.00"}
+      - {field: service_charge_advance, value: "1083.00"}
+    evidence:
+      - {page: 1, quote: "umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von 48,60 m²"}
+      - {page: 1, quote: "Die Mietfläche beträgt damit insgesamt 361,00 m²."}
+      - {page: 1, quote: "beträgt ab dem 01.05.2024 1.083,00 EUR"}

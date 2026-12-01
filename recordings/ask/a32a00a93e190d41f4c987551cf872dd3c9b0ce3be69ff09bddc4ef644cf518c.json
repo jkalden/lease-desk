@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q04:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "a32a00a93e190d41f4c987551cf872dd3c9b0ce3be69ff09bddc4ef644cf518c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2024-03-01\", \"answer\": \"Das Mietverhältnis beginnt am 1. März 2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"2024-03-01\", \"answer\": \"Das Mietverhältnis beginnt am 1. März 2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2007,
+   "output_tokens": 132,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9veGwekd2oXiJF59uG",
+  "latency_ms": 1620
+ }
+}

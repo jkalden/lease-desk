@@ -1,0 +1,43 @@
+{
+ "purpose": "agent",
+ "label": "Q25:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "3201613f7597bdf368024c712e386b3914d3bcf8b4278bd0033c0edeef9d8da1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01WtdPc9JpEDPJpvabPSug34",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "rule": "option_exercise",
+     "term_end": "2033-12-31",
+     "months_before": 12,
+     "end": null,
+     "months": null,
+     "receipt": null,
+     "notice_to": null,
+     "renewal_years": null,
+     "not_before": null,
+     "party": null,
+     "handover": null,
+     "state": null
+    },
+    "name": "calc_deadline",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 309,
+   "cache_read": 4999,
+   "cache_write": 664
+  },
+  "request_id": "req_011ChbB7AVHerpCYfBKZpBxp",
+  "latency_ms": 2603
+ }
+}

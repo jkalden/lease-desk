@@ -1,0 +1,138 @@
+{
+  "documents": {
+    "D01": {
+      "doc_type": "lease",
+      "file": "D01_mietvertrag_beispielstr12_b21.pdf",
+      "page_text_sha256": [
+        "a06ff782d71d63f7adda1d6c92107e6be659c66a28439a8d04e73919e0db3744",
+        "b2cea28ebdc6381336303c7762babc5b3e262c4c9987bde6e5ec50ea1602e4f7",
+        "f308f29e57494eb2ddadb206e6fce5909b1a802d66d4db75d9cb4d026c9a2e72",
+        "b0e75cdbac4d924eeaa53ead80ccab14d69bdb5d38ae7ccfb89fb835cb441868"
+      ],
+      "pages": 4,
+      "render": "text",
+      "sha256": "a7638d52ea0f50c8cdf78e3a326290f143691b2a417417ceb61bc73182df59bd"
+    },
+    "D02": {
+      "doc_type": "amendment",
+      "file": "D02_nachtrag1_beispielstr12_b21.pdf",
+      "page_text_sha256": [
+        "031eb715e23c5de5436eef878002a76c5d9558c5190ee1c473433d7c846c69ea"
+      ],
+      "pages": 1,
+      "render": "text",
+      "sha256": "49baa78c29464cb9193395ee342c02a2483f45a064f012366f264cf636c6dfab"
+    },
+    "D03": {
+      "doc_type": "amendment",
+      "file": "D03_nachtrag2_beispielstr12_b21.pdf",
+      "page_text_sha256": [
+        "848d9485dd66fe2c5914621317cef89d5c7dfa0c7f1d53c53b9f8cb2ebfc9d93"
+      ],
+      "pages": 1,
+      "render": "text",
+      "sha256": "ee97bf9e5edd013c97dcb0c7ea6818e09ae43638cbc31921daa0048310904716"
+    },
+    "D04": {
+      "doc_type": "lease",
+      "file": "D04_mietvertrag_marktplatz5.pdf",
+      "page_text_sha256": [
+        "ab0c624a0c4ea3fd47cd95bc1789985b05b5f3200d664225e1bd248c7eccfe1f",
+        "55592341addbc6ac9f8ab38ce7f4b829234d755c715b085c338a2440aea70dc1"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "456f92553fefcf48ce2ab3f9d4408e9a8064b836973e31b0bde7e9cb2dcae113"
+    },
+    "D05": {
+      "doc_type": "lease",
+      "file": "D05_mietvertrag_industriestr40.pdf",
+      "page_text_sha256": [
+        "95313fd588c2649cf786516513878166d0d8def82107bbe025bbb6b67bb76ce7",
+        "fbced669c62f493fb3907c680642f987c3b7898a49d863e7197e2f6fc8831ec4"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "69171a7b25071333a5ef821e84cd6ee173eb290962b16dc06a09d909b5e02c88"
+    },
+    "D06": {
+      "doc_type": "lease",
+      "file": "D06_mietvertrag_gartenweg7.pdf",
+      "page_text_sha256": [
+        "aba9e653d879b46922b84a17a46c9dc4800ca816b79f92b083abfc1944383b99",
+        "a80f6b37b510483ed51061e65241ae9ca26d9651e7a28f22c2413d9641fa0b0f"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "191706bfbfb41aef3065b03d7169f5b637a1e2c3b508fee70abf33c08b0eb29a"
+    },
+    "D07": {
+      "doc_type": "lease",
+      "file": "D07_mietvertrag_lindenallee21.pdf",
+      "page_text_sha256": [
+        "2cf48d32b03e087c3adb9ba47e2309b17e9c4282523a0660493d534633435a08"
+      ],
+      "pages": 1,
+      "render": "text",
+      "sha256": "2e4667e5eadb8a2ab31a999de6af52fddefb73754837a5ffc336ea74cbd47bb0"
+    },
+    "D08": {
+      "doc_type": "utility_statement",
+      "file": "D08_abrechnung2024_beispielstr12_b21.pdf",
+      "page_text_sha256": [
+        "e8a1ba78baa75b21ff14fd652f1bb203a8fee9160a52db14c3da00825b002763",
+        "bf6f769d16a017eeeb671ca6dd63398867b0941668d119a7d2e92b664223e148"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "13feabc0cec05a4cca2a34f1fdf52ae18ef1481e106d153cb66dbe28acafd4d9"
+    },
+    "D09": {
+      "doc_type": "utility_statement",
+      "file": "D09_abrechnung2024_gartenweg7.pdf",
+      "page_text_sha256": [
+        "0c125320ca78da7d2f622240a1ebe28e4aa52232c472155b7123d6ea7241135e"
+      ],
+      "pages": 1,
+      "render": "text",
+      "sha256": "26c5b80bbcb40d2cf064813ddf245a20bafaf545aa495cdf7154ef74a310f6a0"
+    },
+    "D10": {
+      "doc_type": "amendment",
+      "file": "D10_nachtrag1_marktplatz5.pdf",
+      "page_text_sha256": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ],
+      "pages": 1,
+      "render": "image",
+      "sha256": "c06bb62a303799e17575293cef1ffa1f5a83dcb5d499bc79a4e0213d2cc194fa"
+    },
+    "D11": {
+      "doc_type": "lease",
+      "file": "D11_mietvertrag_beispielstr14.pdf",
+      "page_text_sha256": [
+        "ac72aab5300d2804e707392babeb19d556d62072a669266e9b9621f218ee39d6",
+        "35a374eda30868f8dd65e65480064d6a0be3c5526424920c4c7c78f707a2a6c4"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "2b4d8b15c2dc7e6244e01bf44ed894ec40adbb3355c1c8eb350c3f49f939f159"
+    },
+    "D12": {
+      "doc_type": "lease",
+      "file": "D12_mietvertrag_beispielstr12_b31.pdf",
+      "page_text_sha256": [
+        "5e16a9d3eacbd5c4155f86532b1a439dba3c016d582f22579b52b9698e1a5014",
+        "6aa3a49b66258258caa6f74c249dd6db00493c96a1d406b882baae7887cc0a30"
+      ],
+      "pages": 2,
+      "render": "text",
+      "sha256": "0a742e5cc7c796590116aa44372d139e5c0515aec68fe5bfb86d5c135e3329a0"
+    }
+  },
+  "generator": {
+    "fpdf2": "2.9.0",
+    "pillow": "13.0.0",
+    "pypdf": "7.2.0"
+  }
+}

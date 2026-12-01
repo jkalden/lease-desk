@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q12:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "955c02653c69b44ea095c91f8168b3f1822ca39081f979b658b668a3ec1fe35c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angabe zur Umsatzsteuer für den Mietvertrag der Kontor Nordlicht GmbH (D01) oder deren Nachträge (D02, D03). Die Umsatzsteuerklausel in D12 betrifft eine andere Mieterin, die Kontor Nordlicht Beratung GmbH.\",\"citations\":[{\"source\":\"S3\",\"quote\":\"und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt, vertreten durch den\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angabe zur Umsatzsteuer für den Mietvertrag der Kontor Nordlicht GmbH (D01) oder deren Nachträge (D02, D03). Die Umsatzsteuerklausel in D12 betrifft eine andere Mieterin, die Kontor Nordlicht Beratung GmbH.\",\"citations\":[{\"source\":\"S3\",\"quote\":\"und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt, vertreten durch den\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4726,
+   "output_tokens": 887,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbADv4SQoSmUTEFWwRKv",
+  "latency_ms": 5042
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q06:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "35bdadda948957ccd5e17da474f2272f10e9631b999172c6e04433520cd33cd1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"266.47\", \"answer\": \"Die Nebenkostenabrechnung 2024 weist für die Kontor Nordlicht GmbH eine Nachzahlung von 266,47 EUR aus.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Ergebnis: Nachzahlung der Mieterin in Höhe von 266,47 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSlQoKEAgUGAI4AUIIdGhpbmtpbmcSDKcsKYnXKp2W288cpRoMRz8VdHL1cw1nM8/6IjBlo3Q3jjK9K3hqA0n1sDV4CmWcPKUB9b4asXvOuRZZSH8yUhKGsDc3CN9eZd3KW/oqsglo6u9Di0nl07O2jogGythQn6n/jx5KSznxNGfsNox0odRLjqqaugDWTh2hdCZ743YVUQITMMGvtP2DiDmp1IpQzMzulQlAgvP5O+eo6C0FGa9YK61hmedEPqNVV2XRqelTninsSzD1Jz9EVsOAQypKXEC/o8bDCdxCjPKxsFbSfCWKGOKa80hYHbs1ot4J8CNWKCAEwEJofypT2jApkGZsQlaLp6Xwx/WEqmHadrFhpy3L+JGlrdDamr6E24dpSAv7H9u8yjDlgZfG+vAw/7v8PhBE3sU4tw8LjxyBg4isTnjstKXUPAhgsC6/3mvMwVLfuSmzGHEEqIuEAOwahgbGlgulcoOQaIym+O8LxdfonYGsZ3aYaJLG2AySALlLUwlz/ujYcGItGDbZO1WKlSVCoaRuyMdxqTkNhrAzfF6tStrZGtrHYqY3FBfZaJClZ/+Yuspg20dyyPcjB6Ab/EuzF/PTRcE/CV/KuVKyljZIdSe7VStim1mfJZqSljlmC0L1VadWhmkzUESgc2prDZeiG5x9DXNlz37oq+CARjT+nGNQhE8Z/Gi5qUd4uDwaGa3WpqfRKtlvKUTFmkMfkd8GCEEfCfGDTZ4maotWAhmgdAdZLRPVs4n3WETQxPbhqCQ7FGn4DE+Z3UZmFH88d5D8l86rrykxkilDO6XXEMcKJ9mgL7cq9qpcgJSZp8xaM1GsWoA8PJgtlY34i0N9STX96bEIYBNYk9V6nkgNectKC8AH2xtuUEWF/KMSBC7gdYPzgjflIBQ0pCXMlzoE1Fw+VIPnzLE546afGZonJBe126CrhYG1jQaVaOgJZkSoTa8AxuBXDhU6bLhYvSIB6s+e+PvNGwCEXCmOVEyB9bXFEIZCtjdlOgSufC0bjAVtBFi8H0gyYWU7n3rZrPyXD83HNkKJPVsMne5qTsorxiuw5hFOb+RYywMY472Ud2Vc71ZXm44xmr59XlRqWNA7Wyz/OSIgYAUYTYALH86OkY5gYwgfS/8Uy0wu8BbyzPBfVGkzQBKhcg8oEkneUy+/c5UG8SNAf4ml1tq5HEwHy/euDTSmMPdKFdb09U9z1gNWTn5NxGlmUNYVBZ6Rawle6XCluGA/sj3mjEoxOX0hms4keHA26bremje01C/IDwzZplLlcQfZewM6qcRazxDa6S00bLzoZ9yvPa7untjQFHtugJZ4Cp+FRLF7GZVQmcOmj0QfXFPqZMdkwra2Lcm/9xTgq5pGBRQY/1EZixTjjqeCZoY9mwuuh8WxC2uDwIDOn+0jCLUtUAqY19NQ/qDXUZFVHvzMuG60REUVUYSbxnuAzn1oAnuJGqrHA8vs2kdOOoqePFyws32xUsGAsmDGyCgfopqHVvZzsO0uX/kyMkalZ4xExnNq3agc9Khqt0b+p/OkiOB5Np/n6Z7pVfMkxmBpKQUJAYGfFXCQI5bNFr/X4Td31AqhRjI7Lgi46U+gj6ceOIAZWLf6Fim4FhhKBn37Xr7vLNNpGbA3EfTZ0+ZJ8vfJpFiunEVQI1OB6fSVychgjvajAsvCcqe695AgLAvczmEkLB3ywEThwsUEAoFhNO+TS08+4pONTHZqRB/QEDK2phgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"266.47\", \"answer\": \"Die Nebenkostenabrechnung 2024 weist für die Kontor Nordlicht GmbH eine Nachzahlung von 266,47 EUR aus.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Ergebnis: Nachzahlung der Mieterin in Höhe von 266,47 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4711,
+   "output_tokens": 479,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbALvPyZuUZtPaX5DFzN",
+  "latency_ms": 2903
+ }
+}

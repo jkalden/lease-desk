@@ -1,0 +1,30 @@
+{
+ "purpose": "agent",
+ "label": "Q14:r1",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "4fa9246bff84e04612209440e3eb4c1edf2516edad6f2f8c5926b49962255fbc",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01Kp7RZ8U4gvt7mf12oJSYCv",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {},
+    "name": "list_contracts",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 28,
+   "cache_read": 0,
+   "cache_write": 3113
+  },
+  "request_id": "req_011Chb7NUu1VHXsxkzK7Kxux",
+  "latency_ms": 1970
+ }
+}

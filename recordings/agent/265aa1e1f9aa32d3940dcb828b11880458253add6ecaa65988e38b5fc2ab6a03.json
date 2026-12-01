@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q11:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "265aa1e1f9aa32d3940dcb828b11880458253add6ecaa65988e38b5fc2ab6a03",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS/QYKEAgUGAI4AUIIdGhpbmtpbmcSDN42QCdJ8SqF7fgVVhoMW74bwl4yR+zRDs/7IjDbEMoCA0+mw9ZCz2cgn7G0tqB7b7EHLmFUYOf+Q28RQtZ0AJyRcdxANuDwksJEWyMqmgb/0ZSYo4hMKRPvIQ5/ur5QoG1GTsqOYIVAHOWT/JmsQAvMJmMaZ3VP+D0yNa7Rc1RYHqoLsLip6kK1M5CfdvnEUIy+7QLL4WhETRGoDpJGX2yXWQcopfq66E13KTd9YZEJreA8Tb/dNY4azEEXGeJatVg7xZ9K2N64QElKModYx9NwE4e6D/s2Z1lCeqt19/CR3QVt0g/Vwx9/57djXdKTFlJqJsLr5xqoKbQi+NisBZNf7LuImastjLd9TFXadn9O8BThDn/f5c6FUwj9UZ9Tl6/edyOt/SdVclegwqMyTLp0vrikfriHGfmIKNejYgl7KqxsBpJXH6EkZZSNMFjG3mvQ6wDaZsfWIaxUC3T3o1tl8TW9E46hiom2OddHcDxgyCQSPKCivo++EJbcOzO/Yn2g04/G5ikHEpNfUCc4ZrUqf3zt3BtA64ay0rSQlYPKL1AXjSwLSt5tz2HjYzhl6bIn95LaB35a9Ry8pbLiY3kMG0gtIT/ASX3UB47rLhf493/+9A/NuPr8c+K7ONETdFohLJ4bsfyHuAHd7M5eJRKzuhO8V0pTCu2tqkkPqvqop2qij9TUkkNnIJYrW5I377QJAnmjCXey/o/UmloEKaYKi+hpMaTTtUZH0jnPDPMH+aSGM6JaOKJz+Gm+iz37w/cGdJ3GXoYuEBBJJASz+15z/c69eWKXCuQJZcKwUm8KYx/v48BH2rgTWWEjd/Gfit9mkLxE9UD7gpeTGT0WrlLCH6e1UoY3NETnljD9viwKTFAugMVc8WN+hE8+nbGlEwFVCYv2LkmM7ox4XGeZJzU2s9zL2c00M47fsglEv0sqZNo08P6Mjay+SciwnhPajjr5HHLt/lkHn/KCYWqJYoaiJfMh/eA9+dvMLJjVWuCgmHQGVb+Jr+bY5ttN51HGvj89XSlre4aPJb/uj2bvz9hlsRVgXAK34IMR51CeWGjizxz5K6obq4vSy1OA5YJJTVRacwmtQHDUtQBy3WjZoB2i1xI7CxSE3BUGIqdYtW+QXwICrZNL1IdErMc1XfClxCWO1hOaq+4tKBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01E6KX1xgWwx2FS6Qh1gJ3rL",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "page": 2
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01NdksRkyXvgmBifybyqJPZM",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kaution Nachtrag Marktplatz 5 Sicherheit",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 238,
+   "cache_read": 5035,
+   "cache_write": 730
+  },
+  "request_id": "req_011ChbAwXjwGsGmbAs65crqW",
+  "latency_ms": 2552
+ }
+}

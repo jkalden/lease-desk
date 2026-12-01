@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q01:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "588d7aedc0aed2d0819b8d0ce8c1e108460f0845b71a0c7d3e7ceb42c8008609",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"36000.00\", \"answer\": \"Die Kaution im Mietvertrag über die Lagerhalle in der Industriestraße 40 beträgt sechsunddreißigtausend Euro.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"36000.00\", \"answer\": \"Die Kaution im Mietvertrag über die Lagerhalle in der Industriestraße 40 beträgt sechsunddreißigtausend Euro.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4071,
+   "output_tokens": 158,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAKwNjvDx9MdpWK857i",
+  "latency_ms": 1723
+ }
+}

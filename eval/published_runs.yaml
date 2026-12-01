@@ -1,0 +1,12 @@
+# Runs whose numbers appear in README.md (eval/readme_table.py) and in the public export.
+# All runs use the neutral corpus file names and the shared transcription of the scan.
+retrieval: 20261201T141629Z-retrieval
+extraction:
+  claude-haiku-5-5: 20261201T143304Z-extraction-claude-haiku-5-5
+  claude-opus-5-5: 20261201T143325Z-extraction-claude-opus-5-5
+answers:
+  claude-haiku-5-5: 20261201T142849Z-answers-page-claude-haiku-5-5
+  claude-opus-5-5: 20261201T143126Z-answers-page-claude-opus-5-5
+agent:
+  claude-haiku-5-5: 20261201T143857Z-agent-claude-haiku-5-5
+  claude-opus-5-5: 20261201T144458Z-agent-claude-opus-5-5

@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q28:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "417f0cc40b5a88b19d8ae1f7a0014627a10a0d6bcabbf9e3623646262bd8e256",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten zwar die Kautionshöhe und die Fälligkeitsregel für die Wohnung Gartenweg 7, aber kein Datum einer tatsächlichen Zahlung.\",\"citations\":[{\"source\":\"S4\",\"quote\":\"Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR. Sie kann in drei gleichen monatlichen\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten zwar die Kautionshöhe und die Fälligkeitsregel für die Wohnung Gartenweg 7, aber kein Datum einer tatsächlichen Zahlung.\",\"citations\":[{\"source\":\"S4\",\"quote\":\"Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR. Sie kann in drei gleichen monatlichen\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4026,
+   "output_tokens": 184,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAS4Hsg6cPcehocenEW",
+  "latency_ms": 1914
+ }
+}

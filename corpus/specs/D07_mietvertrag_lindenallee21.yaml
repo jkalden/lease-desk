@@ -1,0 +1,108 @@
+id: D07
+doc_type: lease
+title: Wohnraummietvertrag mit Staffelmiete Lindenallee 21
+render: text
+signed_on: "2024-01-18"
+traps:
+  - Woerter mit Silbentrennung am Zeilenende (Nettokalt-/miete, genann-/ten, gesetz-/lichen).
+  - Gemischte Datumsformate in der Staffeltabelle, darunter ein zweistelliges Jahr.
+
+pages:
+  - - title: Wohnungsmietvertrag
+    - p: "Vermieterin: Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt"
+    - p: "Mieter: Herr Jonas Exempel, zuletzt wohnhaft Bahnhofstraße 30, 00000 Musterstadt"
+    - heading: § 1 Mieträume
+    - p: "Vermietet wird die Zweizimmerwohnung im Dachgeschoss rechts des Hauses Lindenallee 21, 00000 Musterstadt. Die Wohnfläche beträgt 54,20 m²."
+    - heading: § 2 Mietbeginn
+    - p: "Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit."
+    - heading: § 3 Miete
+    - lines:
+        - "(1) Die Nettokalt-"
+        - "miete beträgt monatlich 650,00 EUR."
+    - p: "(2) Zusätzlich zahlt der Mieter eine monatliche Betriebskostenvorauszahlung von 160,00 EUR."
+    - heading: § 4 Staffelmiete
+    - lines:
+        - "(1) Die Nettokaltmiete erhöht sich gemäß § 557a BGB jeweils zu den nachfolgend genann-"
+        - "ten Zeitpunkten auf folgende Beträge (Staffelmiete):"
+    - table:
+        header: ["ab", "Nettokaltmiete monatlich"]
+        widths: [1, 1]
+        rows:
+          - ["01.03.2025", "680,00 EUR"]
+          - ["1. März 2026", "710,00 EUR"]
+          - ["01.03.27", "740,00 EUR"]
+    - p: "(2) Während der Laufzeit der Staffelmiete ist eine Erhöhung nach den §§ 558 bis 559b BGB ausgeschlossen."
+    - heading: § 5 Kaution
+    - p: "Der Mieter leistet eine Barkaution in Höhe von drei Nettokaltmieten, das sind 1.950,00 EUR."
+    - heading: § 6 Kündigung
+    - lines:
+        - "Die Kündigung des Mietverhältnisses richtet sich nach den gesetz-"
+        - "lichen Bestimmungen. Sie bedarf der Schriftform."
+    - heading: § 7 Sonstiges
+    - p: "Der Mieter hat die Wohnung besichtigt. Die Übergabe erfolgt mit Protokoll."
+    - sign:
+        - ["Musterstadt, 18.01.2024", "Musterstadt, 18.01.2024"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieter"]
+
+absent:
+  - vat_applies
+  - index_clause
+  - term_end
+  - renewal_period
+  - notice_period_months
+  - notice_to
+  - notice_waiver_months
+  - option_count
+  - option_years
+  - option_exercise_months
+
+fields:
+  landlord:
+    value: Beispiel Immobilien Verwaltungs GmbH
+    evidence: [{page: 1, quote: "Vermieterin: Beispiel Immobilien Verwaltungs GmbH"}]
+  tenant:
+    value: Jonas Exempel
+    evidence: [{page: 1, quote: "Mieter: Herr Jonas Exempel"}]
+  object_address:
+    value: Lindenallee 21, 00000 Musterstadt
+    evidence: [{page: 1, quote: "die Zweizimmerwohnung im Dachgeschoss rechts des Hauses Lindenallee 21, 00000 Musterstadt"}]
+  object_unit:
+    value: Dachgeschoss rechts
+    evidence: [{page: 1, quote: "die Zweizimmerwohnung im Dachgeschoss rechts"}]
+  usage:
+    value: residential
+    evidence: [{page: 1, quote: "Wohnungsmietvertrag"}]
+  area_sqm:
+    value: "54.20"
+    evidence: [{page: 1, quote: "Die Wohnfläche beträgt 54,20 m²."}]
+  rent_net_monthly:
+    value: "650.00"
+    evidence: [{page: 1, quote: "Die Nettokaltmiete beträgt monatlich 650,00 EUR."}]
+  service_charge_advance:
+    value: "160.00"
+    evidence: [{page: 1, quote: "eine monatliche Betriebskostenvorauszahlung von 160,00 EUR"}]
+  rent_adjustment_type:
+    value: staffel
+    evidence: [{page: 1, quote: "auf folgende Beträge (Staffelmiete):"}]
+  staffel_steps:
+    value:
+      - {from: "2025-03-01", amount: "680.00"}
+      - {from: "2026-03-01", amount: "710.00"}
+      - {from: "2027-03-01", amount: "740.00"}
+    evidence:
+      - {page: 1, quote: "01.03.2025 680,00 EUR"}
+      - {page: 1, quote: "1. März 2026 710,00 EUR"}
+      - {page: 1, quote: "01.03.27 740,00 EUR"}
+  term_start:
+    value: "2024-03-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit."}]
+  notice_statutory:
+    value: true
+    evidence: [{page: 1, quote: "Die Kündigung des Mietverhältnisses richtet sich nach den gesetzlichen Bestimmungen."}]
+  deposit_amount:
+    value: "1950.00"
+    evidence: [{page: 1, quote: "in Höhe von drei Nettokaltmieten, das sind 1.950,00 EUR"}]
+  deposit_form:
+    value: cash
+    evidence: [{page: 1, quote: "Der Mieter leistet eine Barkaution"}]

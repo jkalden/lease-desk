@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q12:r4",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "1836877b621ac81d7e25f7e1f73c7c8a855731f0b5f219e724c3af082e5860a5",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS0QcKEAgUGAI4AUIIdGhpbmtpbmcSDGPHCjZuZckIB15/pBoMi9CUMVbBM5XIuZbLIjAI956WPSjfgHJLH5w1bGoOTfuPVGN81OlXgKn4PvvscPz14GFumx8hjy4jooqJeugq7gZoGoHIX5u3b1pp4v987pGtPpKplfXSCcVV8Wse+v4CnufYnZDxV/rqVoV0JZF41JYqqSUT3ciEwjUkhFiRKPQvhCGZGnx8KA3vvxUxiNlEmzPrkGoHn2Y8eI1X40Y7ioVaIzY5bS+ut7in3Bth98W2maO94eawR+AUdj40y8bcUWURTax0XGmi+4r8IZHDCP16I2/hOCaFWu4pSWstKiZvHZtEjqxdHptJrPhmHn4zvSnpK5BIwc9/jGNQiK5T8ATDwl+HZkB/gup+CVwLgpQQlunUBA4Nkr4BsYJZzg3BMssJZmXdD4YNleVOIlk5rphOGa5fjJrwhNlnaHviWXandk6gXceWar9uFGJSVbJ6raRdowSFUg8xZwaIQTbLevRXV1fZ+HZMMfJcOq5fRLZVDDMWS+37tZv4Tx8Iyyzz2POMZySuHRyw4GSCIDa7ThBewYZTeuYCZQC1VWajSvU3Hrat8TSo9PoMpED2lMT9NvzbUVFSntY4NVwFnB708CbFC0v5ooGhEGs/sdgkdDWjfIzKKdVl7OI51hTus/1xN2r2DsxforFECC8ov0TW8G9eEwqUp0d27n+F6VEzHpxreoB3shtTffdzYooqp1/wjoP3MdAYFY1VE3RQ5rcOniJxe7eHyXEAS6isw5WJQtbn76W7Goau9keNUYaGUB9eNRHZmy+zw5fWjJUQfkRLkHhlCGsnDRemnrXYnNKVEsJcD9IXOmvA8jOxkBvfrz25Ze8LGygFLV97YqvMTY0IJF9sghHKBRHmOfSfxGHjn0txBYbKfLr5dzn0o81+G4AfMEcmWh3PFJIFg7pxZef8l2hkkKReTv2pbulPw6t4bhQ09Imismv1PhVwdBdbeYj+K3YL32Vk1hCNZNRCd3VuPTGsBe37khGyQjOEqEFl5d7G4kHmoU/eFMn6RzU4ZIjfuvi9CBvj05CUQ+4Atdh26lCACVjrpVrYyYq1eO2+sv+B4sWWBVGtcrxfaSuetF22qqTrdutiNdGGZMAv5u1vuqjaO/VGhZi1ZqSqMXt+7gCb4VdtGzfEjt3B3nA5AzLYxqN/dxckXCMB9N5ZrXgJqndwz+Q+gVjknw7n0DOQeQfaB/3V6LOB/GhsecbVybpl4UvDYUMpTeHnqbHv1hayMQkbBSF2T3WR4fJKwRjHHRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01DAZnEnVRrcSM1321ifKszw",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "zur Umsatzsteuer optiert",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 207,
+   "cache_read": 5521,
+   "cache_write": 398
+  },
+  "request_id": "req_011ChbAxNtAGCLjuFKBzt1B8",
+  "latency_ms": 2428
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "purpose": "agent",
+ "label": "Q24:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2145ebfe8871791c0378d7c383fecbcbe1f9e8361609e6fb567961b5130f4706",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01ViHi4p2qS3DMbZXbNxGMTr",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "term_end",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01SXWx6EmP3mLibnmFv9czCq",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "notice_period_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01LzPFrsv8PTDWu4JxTBvxKk",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "notice_waiver_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Br1WcGEKe6bvYEQEhBErdZ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "term_start",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Y9DhvAFYtTTSrBSSHm892L",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "notice_statutory",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 484,
+   "cache_read": 0,
+   "cache_write": 5045
+  },
+  "request_id": "req_011ChbB69x1SpR7YAGo6ZRo1",
+  "latency_ms": 2998
+ }
+}

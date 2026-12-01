@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q16:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "9b3c6893370899b030485db2c57554c397d93232055c107356b49ccd239fc0ad",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"361.00\", \"answer\": \"Am 01.06.2024 beträgt die Mietfläche insgesamt 361,00 m², because the 2. Nachtrag ab 01.05.2024 die Einheit B2.2 (48,60 m²) hinzufügt.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Mietfläche beträgt damit insgesamt 361,00 m².\"}, {\"source\": \"S2\", \"quote\": \"Ab dem 01.05.2024 umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von 48,60 m².\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS9wgKEAgUGAI4AUIIdGhpbmtpbmcSDC2r7qF9WHXfAKkpMhoMmmyMPW98PknknEP9IjDsjp1xdEsdW5xipH0y2ynQZermKy2QCWytJxlMV7iCk3OwBHY3B0sGit4u7QR7y2QqlAivelYA5awY8ds9J3gOgKAu8ivvb9OBJlp/HVLoelOPtnOpODdTAtAFVJ53n7bP4aAanflBT+XFeH5M8fzAE6k5gFF0Ras/KTLNKWiAXuznayXh6+yrFV/Tg8zgrock3IyTVqNerYyEMWSvlTi4RNj30pFDp/02rbJLHlB96Lrc5NjDDb+0cawrZxFzR/r0iXr+WO+S/LNGjTgWU4X14zKAs9u1lI0ReC7t23okKbDfRN3xtczjfTHzAccxd3/dOY+RK3vCnY3ih1nyCmkOqqBaxpDMmei8mIImTVKqtp0ThvfBSpjwkOmBN/Mf5CXdL+J3gQ86wt/xkTx1P5I9BrYVcAvx+IkBEgDctM5H82WT8MA8bQDp0FDAXeYKC2OopA2sqhj72oQPlAd9o3AAtVTLov8K7Zm80htEBYXQVkw9GHNIros76TD7q2vWDq/WAi9cxaY++1yzk0e2wKGOt11xkqekvbOwFQb483EDOZlh3oCelZyRGt3/PxUW19OZcbRHILqpj3phgyvvp6DwqAlBD2Ti35ZBCdcHQ6cW+vZVTXzOnlQLDNwuOnHBLpAfDdHzjrV3LRH8TM4Aq1PSzVHkFm38sOywm+qLpuFfmKwzfkqc65Eu9aepw3fi4i/X0oqhaQ/WveEdos2GkCVXx6YXZwf7V44lVWMCCr+iQUDzEeSftTIotaCNFRoOwOq2eSr1NFqSla4sskuQ4su/xKWOg9KcDmOs6cGKf1BBGce6ywufw0a4+F4GQTj7iD74hKPNwEIfhXzc5V10/HdaHgkmokhBHiWBb92LqSWzFbYLxKcuSRlCb1Q1RWP77WkYui7LC3zilUmGZCoZdCoabuXGX7zfbRVRbJXiXgIsWQp2NEcXIvntzClK5JIBx/lLrMLSkgnsPKpdrIAF9X9ZPeac4d1moJjRs/0w0P7agTjAXakE67Wv5wCdU+6BRN91A4hC3SbrQZBiLOkigwChhb0X/pKXgNUwJnxPiijpO8N/wU1syrEt5N7bvSvb3bPatl9MtY8dVFc5v5ySsuPHuRZLRNmZ9FutaT5pilxQoXB9LTY5PC6durwrr7fHMYXJl4c1apT7MU0fk3p/Bpl5I3LBJqc2TphfFrvesWkMGzglUEXJ9H44sBBXvnODupzovIMXxig+3pxNMnXKxnhs6KtkkOyURF+PH7MnJEXc3LcxMZtkVErK+HWLD7i7AD+uYHK/zQ1QmMImx4vYjDx3hrZMJhSh9o6nPGm8LAYGnaFiKMHMtb9OGis6scrQf2/z90xVcx1ueyWg1+MXZT44fsukLeaWYursKBQYwnFBwdMlkpznVzQlGVJwdWwx345GlgMjQJMDd7Red43miQAx1le5vnZ1GVS3wsNUMQ6nejgOIUAeXQoYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"361.00\", \"answer\": \"Am 01.06.2024 beträgt die Mietfläche insgesamt 361,00 m², because the 2. Nachtrag ab 01.05.2024 die Einheit B2.2 (48,60 m²) hinzufügt.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Mietfläche beträgt damit insgesamt 361,00 m².\"}, {\"source\": \"S2\", \"quote\": \"Ab dem 01.05.2024 umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von 48,60 m².\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4667,
+   "output_tokens": 500,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAEsNkTgYs1c98QN2ez",
+  "latency_ms": 3097
+ }
+}

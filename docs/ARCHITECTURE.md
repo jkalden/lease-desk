@@ -1,0 +1,51 @@
+# Architecture
+
+## Data flow
+
+1. **Ingest** (`store.py`, `pdf_text.py`, `chunking.py`). pypdf extracts text per page. Pages
+   with fewer than 20 characters count as having no text layer. Each page is split into
+   paragraph chunks (a line starting with `§ n` opens a section, `(n)` a paragraph); a chunk
+   never crosses a page, so every hit maps to one citable page. Lines repeated on every page
+   (footers) are dropped. One SQLite file holds documents, pages, chunks, two FTS5 indexes
+   (unicode61 and trigram) and, optionally, vectors.
+2. **Transcription** (`ocr.py`). Pages without text go to Claude as a PDF document block. The
+   transcript is stored with `source = ocr_llm` and indexed like any page.
+3. **Vectors** (`embed.py`, `vector_index.py`). multilingual-e5-small runs in onnxruntime:
+   tokenize, run, mean-pool over real tokens, normalize. Vectors are stored as float32 BLOBs
+   and in a sqlite-vec `vec0` table; an exact numpy index sits behind the same interface.
+4. **Extraction** (`extract.py`, `schemas.py`). One request per document, structured output: a
+   flat list of proposals `{field, value, quote, page, not_found}`. Document text is wrapped in
+   `<page>` elements; instructions live only in the system prompt.
+5. **Verification** (`verify.py`). Code decides each proposal: the quote must be on the cited page
+   (shared normalization with the index), the value must follow from the quote (amounts incl.
+   German number words, dates in several formats, keywords for enums), the page must not be a
+   transcript, the quote must not sit inside an instruction aimed at AI systems, and no other
+   accepted value may conflict. Outcome: `accepted`, `review` (with reason) or `not_found`.
+6. **Contract state** (`amendments.py`, `contracts.py`). Proposals are assembled into terms,
+   amendments and statements are linked to their lease by the contract date in their reference,
+   and staffel steps and amendments are applied in date order.
+7. **Questions** (`ask.py`). Search finds paragraphs; the model reads up to four whole pages as
+   numbered sources and must quote them. Code checks every quote; an answer without one becomes
+   "not in the documents". Deadline questions are not calculated here.
+8. **Agent** (`agent.py`, `tools.py`). A manual tool loop (at most 8 rounds) over five read-only
+   tools on a read-only connection. Every response block goes back unchanged; the conversation
+   prefix is cached. The final answer passes the same quote rule, and a date in it must appear in
+   a tool result.
+9. **Deadlines** (`deadlines.py`). Typed parameters, results with steps, assumptions and legal
+   basis; holidays from the `holidays` package.
+
+## The model layer (`llm.py`)
+
+The only module that talks to the API. Each request has a fingerprint over everything that can
+change the answer. `replay` reads recorded responses, `record` reuses a recording or calls the API
+and saves the response, `live` always calls. Before a call, a budget check assumes the worst case
+(all `max_tokens` used). A response from another model, a refusal or a truncated output is an
+error, never an answer. Every live call is appended to the cost ledger.
+
+## Measurement (`eval/`)
+
+`check_goldset.py` validates and locks the goldset. `graders.py` compares typed values,
+`metrics.py` computes recall@k, MRR, accuracy, abstention and citation rates from rows.
+`run.py` runs the suites `retrieval`, `extraction`, `answers` and `agent` and writes
+`results.jsonl`, `errors.jsonl` and `summary.json` with the commit, goldset version and corpus
+hash. `readme_table.py` writes the README tables from the published runs.

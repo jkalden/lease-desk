@@ -1,0 +1,78 @@
+{
+ "purpose": "agent",
+ "label": "Q06:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "028f031f862bc152ce4307fd981ac18c15bb5648eaea36b6a563cbf50318e438",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS7wUKEAgUGAI4AUIIdGhpbmtpbmcSDLm43CbKSNbW9C4vIxoMXVn83/XhOoT8mad5IjBV6K99XsJ1d9PP291KvmsNpXSOGaDEDpKvYeCmRNqQxp6jvKb9uuNyod4OjPc1QZUqjAV0qcIHhAZVsXYHgUref2CCdLK0WhCoI5XX7A33xptsn4KD6i9tmuaMJ8NkRrfwmalb0gW/vIqnSraxi6NSm/+yMiSmJy9QJwGtHdB9tQcFWDoFecvvUMgwidjmrYUMMtKWtS2SKxDZvz/PbrAqqlBrATLC8mDfWjK3mYQlU3mARt6FtaZk3o3bZcZvnd/8Z95flLZHq8Y21YC+8qT8rq7+rwHku0KrtX8LrDuCWmgEJm/VMiMsS5KE9WGKxp25rL5sXsrntnA0EcSQT6GGYpSbeAMQzX3b78qnc4YD0flFizAbdyyL5WWDmRSeoWVWvhdBXHFfxwo5J6EU6VQC5P98dcCnvCMI6cbtDaXXBYazKMVQzkDpQULWuXAEMLIhnX1ePk9hEFlGc2JEz+bmMmpqsgyhvN2/25F6JZCkNOcYjgTftP3Ahp2S/y7wJxvBczhTOvtwVG1ZegE3e4ztM8Om9kW0by7qJUL3nHE1JnI6D9ocK4r489w7j6So95XoUIa5go/PaiAM8bAARcUJTe5xqnDoNqXfusZow6yAiRHKAC+l5rlsWe/EhLUr7sfI+VjK+NqLDryrDgPYly9l8BqdvibJWjGfTgSeGxVbRWgHBzdPLsjrb6BVXPI3ikJKQCpG/Pcwuf+hFHJw/1ZqgdrdzutxJtiOMXMgKcpVbUAY7t8UoabO0QSxxG0KpWlTJfhhdpV3k1EMUdF/Db48JMpzLC9QgEjCmD/lK8LLT0tpvMYaT6rXxP+fmVcFXHSZi5kRMZIUx7w30RvwFnBtDiykCf5LFkK1nNFTUh2Frg0CB1oe8pHhOJRg3Mwjet6AJjpXhPiPZxpoXI0jG4iAtlLGI2gjCohXHxXRgAYoGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01SqV3XAndpcDAXscm5R8oBr",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D08",
+     "field": "balance",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01LAh7xtCQvuqAd7mdEZ5ujL",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D08",
+     "field": "balance_type",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01NhgvJy9Uv5H3pZNiCVg4Wn",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D08",
+     "field": "total_costs",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_011AKUDwuakJFnKYk5NSbXFH",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D08",
+     "field": "advance_payments",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 448,
+   "cache_read": 0,
+   "cache_write": 5002
+  },
+  "request_id": "req_011ChbAtXisB1UHtXTefirBR",
+  "latency_ms": 3045
+ }
+}

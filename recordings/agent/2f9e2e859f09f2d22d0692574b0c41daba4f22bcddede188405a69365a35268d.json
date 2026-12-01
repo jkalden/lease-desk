@@ -1,0 +1,45 @@
+{
+ "purpose": "agent",
+ "label": "Q23:r4",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2f9e2e859f09f2d22d0692574b0c41daba4f22bcddede188405a69365a35268d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01SFtoYUEHo6vAKT1nrWGU1j",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "page": 2
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_013sqwZkTYP5yZfUAsMyvpKf",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D10",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 141,
+   "cache_read": 5944,
+   "cache_write": 1856
+  },
+  "request_id": "req_011ChbB5PRbgQJadZsPX8PM9",
+  "latency_ms": 2108
+ }
+}

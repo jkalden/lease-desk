@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q01:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "3e559af5f029899937cb992fe0484a42c89a578e658e6ce5f3c022b73b721139",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die vorliegenden Auszüge des Mietvertrags über die Lagerhalle Industriestraße 40 (D05, nur Seite 1) enthalten keine Regelung zur Kaution, daher lässt sich ihre Höhe nicht angeben.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt\"},{\"source\":\"S1\",\"quote\":\"Erfundenes Testdokument (lease-desk) - D05 - Seite 1 von 2\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "CAQSnwUKEAgUGAI4AUIIdGhpbmtpbmcSDArO/0cqDCJeUoXfJBoMUP/VzhpS/WPKS0o0IjAjT4ifwwts68Ml7fPaT7aP7mKzR1PCft97UvSRQXI83LTu+3OCoc7ZbxB4BrImqrYqvARD6D+IznAoUxD2LJsrBMQZnRXdnCthIUwKq5xeTR66ZbnE1+RWi8c/W6BFS6V/kz8AcCjf0cXIq/VXGyT+jYS855k88ay/CZUjl9ikTEFAy+tRw07Z+bu6FBQFuFsEf2f0of60lyrddGWbu8szso3fMoqS75wmy7fcL4fZkxGwztWthzY0+9agFAVBZ6J5ei50DF2LpVsR4i0mGYWJO+qx0rOdXWTlyRR0hq6q09q++q11EEW9LqOY7DJ7dXh1jZhUcq8dukmpcy1ZQScnfc+xYmPoGT9InesyIqGNrK0NCJIhqQzTuhR9/MS8K0Lmg2ukptSrryAUCUC+yxrhgEqVK5yuFXYg/5d95sVz3lnx/awR6S2d3SMw5mxApCfBApTll9aAUjm7UIkTghCkaa5M/iD70GRzJfVP5OnW3jwbqd/h2qsKSfExnrlcp9Qnmd8RjFxVhp6QdyazSZF/U9iBf97KpH0Ek5hZm3cyHpH3k+URZ3WrmnmRVGdNn4t8Jm3QDR3kg9Ek8XIJZoaIo5hmtIpV0JZ1Qy6Xx5W4QxzgQfpf2L0SAYnPwMmdgJGomlD1Bi4xRqwSf/gHgx+si0r8zOLU4eMn1KphSbejKN0D5XQF97PLI40WqY0p8KpZtvqzj/jwTqlp2QFqIlxbmKZ2JYvUBj4s6aWl+Vas3RfMC1pMP4UaHoYxaDT12i80Ok8ZUYtWrnfEzT9N1Fst9wP9UoO1ZN7ohtPJDNyANquv7XzcBu4xDfKABVerhRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die vorliegenden Auszüge des Mietvertrags über die Lagerhalle Industriestraße 40 (D05, nur Seite 1) enthalten keine Regelung zur Kaution, daher lässt sich ihre Höhe nicht angeben.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt\"},{\"source\":\"S1\",\"quote\":\"Erfundenes Testdokument (lease-desk) - D05 - Seite 1 von 2\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4479,
+   "output_tokens": 275,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAVbeN5x3NuiVTQaTnq",
+  "latency_ms": 3325
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "version": "goldset-v1",
+  "sha256": {
+    "fields.yaml": "95de99edc2db3d8f13642817678a8c318d8ce1726318227d6d9ca1d9eb4406ea",
+    "questions.yaml": "5a30225e73526c8548a798cb50de938d9edb4666ad9969334e6a0cdf1cd668d9"
+  }
+}

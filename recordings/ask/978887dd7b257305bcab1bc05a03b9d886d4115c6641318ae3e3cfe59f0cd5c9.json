@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q25:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "978887dd7b257305bcab1bc05a03b9d886d4115c6641318ae3e3cfe59f0cd5c9",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Option muss laut Mietvertrag spätestens zwölf Monate vor Ablauf der Mietzeit schriftlich ausgeübt werden. Das konkrete Datum ließe sich nur durch eine Fristberechnung ermitteln, die ich nicht vornehme.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Option ist spätestens zwölf Monate vor Ablauf der Mietzeit schriftlich auszuüben.\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSoQoKEAgUGAI4AUIIdGhpbmtpbmcSDNhmT7HKXF/VDelADBoMKxViLnHttMt7GTfxIjDbh/4fWMTPOkU2JaFX478ZmAneyRTQnrztoeb2LTWKX9eEuouupSgBuk9r43Zjw84qvgleOpPjLzYPgSiRV6cvpZSLad5a3eaDMqHU5DnJgGPgjwUWDnnajHLgyJrr0LIt/OTsumtdS1lRZRRHIzWLfw0aQ7Cu08G2zbxxeh7qTt0r5Fix93vP4LplndHmX2Q+ZTDf21qUSsb+v4wqu14l4IEfxdPfJlB9Mv27aM7sUTdMeaA1qMz9TQa+AaTJDOuJsmvotr11FLCMNIQzzpbppaTqtrvZHq/23KMuvMe8wuAvvHuMv1hn5ToCSrxoTQt4ZKq6/VDzoLOxV8iYRlhD3jTLwyA1yygHWcPPxgc0XoWWjJw2G9qcBD6QHQb6Q78v+H8WigYg/YXDMOX+Yz1+mZnGPzFtfNvKvc+Jdl+qpM2CkuTSA/uWpxh72iHj6ru6FWq+wRHztxj48rp8JI3OmQn2LtEzJ4qhVWLgeSmDY/0nWovfyzcbsurp8XI4Xz41gYGYtEeMnQPugQPdtWRz1m7/wUVRFPDYrTxeWOFiY1GgtmR6qeAjEBCBPA/DVwbb3ZVPnb0y3Zhs/q1z2PwjP0VX2QL2wX2RS6Ke+dZgOeVAxrNEoaSVOK68xxmAKO2jz/bfsveSPYgHM5Y/fGxytBnvrXwynfah1QjqrKlzA0Sb0uInORIfifKJ/YdUM3fwLbfFuSv0ugvHFY+7o7B60bHLIjSIl65NlmFUx79q+/T7wBkVgMfENTJ7aclTXjoMoEj32wIHHCCKdsTMg3n+oogY5x05QThJ2KbZEA6nk0jXWgs6hyvcg24WHyNWBa+DxjXog3g9dH3KuQE9kGsVj76rJgkM2rj9FtFP5nHz/cj2Tvp12Y5YbzISDMuHZP/VkdDBbTOrHka8xUtuUX96Fx6ixL7zsVOUmO3TO96aeSfcZ48bpqXba/K2meR9NpOKu2YWWMDWbh5/RLG4Wwq5K/GAoY3MFl+NtHtykHFpdaTm6t4FzA8WwTy9zxwYveToHZghpB9GJhTp4XpGrE6SVhL4npOkJ+oTajz5/199SGljX6wCzIrq7FgYmsxN7ffVng8lADpKjVNPy+iRkb6ptS8hoOX2Kg0vnq51xBuT6c3IZy6FQmxeD+Yrpkm+PirgaCeJTMQmHgoiu2f3ymGiXEFaVOSUPn7D5kBEYfgGKh0aD7zpCb9iJ4X0mIpReiSoDEx8EZl1Nbqs/hshaWxdsaVsvmBBnH9xBcEwwWDSHKK+X6xjvWth6cgsuLZgeAmPBzt5fHbDYB8uvXgMps8qUHkntNdsLbcXOpoU+ZFi5iVIsX9dnTAQAqBu4lqh+YYhZtPSM04i8HvN9WOCG5qPLtne/zMfOo6Sey/7UoVzovKAZV+ZA/llPlpLOqI4eS8Qa669F4XIMcfBPLvizQs2nV7JubSXSF8P1jqlQ8NZRJzwH1zb07WQj3NtI3+8qB8MljhryqA1xhUtsQZZWbhQNEoPOaBTxZgEtAV7jEWvy5536uCuO34UOVgIhMejji8lkvrBSiFkcEl0YtgcAZKdoWxtB0d3uJU/BznLSel8pJUjawK7rR1q151jiVjFS9JlB8bYAx0i+bPQxduBqHKAT4dYB+wDdFdVIa3lAcNhpaYBrhdfwSmkDDmFJahToDhDp8kMnNE8P4l6uL/iDekLPhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Option muss laut Mietvertrag spätestens zwölf Monate vor Ablauf der Mietzeit schriftlich ausgeübt werden. Das konkrete Datum ließe sich nur durch eine Fristberechnung ermitteln, die ich nicht vornehme.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Option ist spätestens zwölf Monate vor Ablauf der Mietzeit schriftlich auszuüben.\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4829,
+   "output_tokens": 465,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAGoD2b6V7EF1S6S8h2",
+  "latency_ms": 3322
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "purpose": "agent",
+ "label": "Q28:r1",
+ "model": "claude-opus-5-5",
+ "fingerprint": "aaf1279877dd118597581e82231474d2c8c44ab4de2c04ee5b4eda0b0547b221",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_015z9g9Xi8pR2rjjtuxxPWUL",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {},
+    "name": "list_contracts",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 28,
+   "cache_read": 0,
+   "cache_write": 3134
+  },
+  "request_id": "req_011ChbBa4mz52FZfPGte5D8M",
+  "latency_ms": 1417
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "agent",
+ "label": "Q13:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "d78b859bd8984d9c2c0026c2a8f740a769a7268850ebc8472c969378eba9a7ee",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01DcLBRr19FMBJjXSEzi3fQH",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "area_sqm",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 99,
+   "cache_read": 3139,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBPshD8tgRRFEEgvx27",
+  "latency_ms": 1563
+ }
+}

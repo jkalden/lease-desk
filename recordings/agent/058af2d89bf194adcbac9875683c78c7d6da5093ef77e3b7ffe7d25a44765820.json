@@ -1,0 +1,60 @@
+{
+ "purpose": "agent",
+ "label": "Q25:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "058af2d89bf194adcbac9875683c78c7d6da5093ef77e3b7ffe7d25a44765820",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01BvjhReQ4SbKRSPJzMf8TNQ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "option_exercise_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01RHxMivaVQQMiR3k5GQxYuT",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "term_end",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01GJUjL7vkG5gbp9bbLbrFnY",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "option_count",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 289,
+   "cache_read": 0,
+   "cache_write": 4999
+  },
+  "request_id": "req_011ChbB6yLZhv1dAYvH2wthP",
+  "latency_ms": 2596
+ }
+}

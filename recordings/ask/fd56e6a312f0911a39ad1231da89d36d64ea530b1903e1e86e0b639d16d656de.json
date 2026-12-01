@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q14:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "fd56e6a312f0911a39ad1231da89d36d64ea530b1903e1e86e0b639d16d656de",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"Musterhaus Grundbesitz GmbH & Co. KG\",\"answer\":\"Die Wohnung wird von der Musterhaus Grundbesitz GmbH & Co. KG vermietet, wie im Mietvertrag D06 festgehalten.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"Musterhaus Grundbesitz GmbH & Co. KG\",\"answer\":\"Die Wohnung wird von der Musterhaus Grundbesitz GmbH & Co. KG vermietet, wie im Mietvertrag D06 festgehalten.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4285,
+   "output_tokens": 191,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA5t7PvvGmZcBj262ny",
+  "latency_ms": 1831
+ }
+}

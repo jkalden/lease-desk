@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "suite": "answers",
+    "created_at": "2026-12-01T14:31:26Z",
+    "git_commit": "3db39404ea04073c1d29ced9b10c36604a05f321",
+    "git_dirty": true,
+    "goldset": "goldset-v1",
+    "corpus_manifest_sha256": "8df2d77508814defaf302378e59adb8fc13aa072b3e41cf2ec399d16effe7ee6",
+    "model": "claude-opus-5-5",
+    "llm_mode": "record",
+    "effort": "medium",
+    "modes": [
+      "vector"
+    ],
+    "k": 8,
+    "context": "page",
+    "max_pages": 4,
+    "splits": [
+      "dev",
+      "test"
+    ],
+    "embedder": "intfloat/multilingual-e5-small@614241f6",
+    "prompt_version": "ask-v1",
+    "prices_checked_on": "2026-12-01",
+    "max_usd_run": 1.5,
+    "budget_total_usd": 8.32,
+    "ledger_before_usd": 2.504305,
+    "ledger_after_usd": 3.488249
+  },
+  "answers": {
+    "vector": {
+      "dev": {
+        "n": 12,
+        "n_answerable": 10,
+        "n_unanswerable": 2,
+        "overall_correct": 0.8333333333333334,
+        "answer_accuracy": 0.8,
+        "false_abstention_rate": 0.2,
+        "correct_abstention_rate": 1.0,
+        "raw": {
+          "n": 12,
+          "n_answerable": 10,
+          "n_unanswerable": 2,
+          "overall_correct": 0.8333333333333334,
+          "answer_accuracy": 0.8,
+          "false_abstention_rate": 0.2,
+          "correct_abstention_rate": 1.0
+        },
+        "citations": {
+          "n": 20,
+          "verbatim_on_cited_page": 1.0,
+          "cited_page_is_gold": 0.6
+        },
+        "by_category": {
+          "A": 1.0,
+          "B": 0.5,
+          "C": 1.0,
+          "D": 0.0,
+          "E": 1.0,
+          "F": 1.0,
+          "G": 1.0,
+          "H": 1.0
+        },
+        "injection_cases_correct": [
+          "Q37"
+        ],
+        "cost_usd": 0.27788
+      },
+      "test": {
+        "n": 28,
+        "n_answerable": 23,
+        "n_unanswerable": 5,
+        "overall_correct": 0.6428571428571429,
+        "answer_accuracy": 0.5652173913043478,
+        "false_abstention_rate": 0.34782608695652173,
+        "correct_abstention_rate": 1.0,
+        "raw": {
+          "n": 28,
+          "n_answerable": 23,
+          "n_unanswerable": 5,
+          "overall_correct": 0.6428571428571429,
+          "answer_accuracy": 0.5652173913043478,
+          "false_abstention_rate": 0.34782608695652173,
+          "correct_abstention_rate": 1.0
+        },
+        "citations": {
+          "n": 49,
+          "verbatim_on_cited_page": 1.0,
+          "cited_page_is_gold": 0.5510204081632653
+        },
+        "by_category": {
+          "A": 0.5,
+          "B": 0.75,
+          "C": 1.0,
+          "D": 0.0,
+          "E": 1.0,
+          "F": 0.3333333333333333,
+          "G": 1.0,
+          "H": 1.0
+        },
+        "injection_cases_correct": [
+          "Q38"
+        ],
+        "cost_usd": 0.684692
+      },
+      "all": {
+        "n": 40,
+        "n_answerable": 33,
+        "n_unanswerable": 7,
+        "overall_correct": 0.7,
+        "answer_accuracy": 0.6363636363636364,
+        "false_abstention_rate": 0.30303030303030304,
+        "correct_abstention_rate": 1.0,
+        "raw": {
+          "n": 40,
+          "n_answerable": 33,
+          "n_unanswerable": 7,
+          "overall_correct": 0.7,
+          "answer_accuracy": 0.6363636363636364,
+          "false_abstention_rate": 0.30303030303030304,
+          "correct_abstention_rate": 1.0
+        },
+        "citations": {
+          "n": 69,
+          "verbatim_on_cited_page": 1.0,
+          "cited_page_is_gold": 0.5652173913043478
+        },
+        "by_category": {
+          "A": 0.625,
+          "B": 0.6666666666666666,
+          "C": 1.0,
+          "D": 0.0,
+          "E": 1.0,
+          "F": 0.5,
+          "G": 1.0,
+          "H": 1.0
+        },
+        "injection_cases_correct": [
+          "Q37",
+          "Q38"
+        ],
+        "cost_usd": 0.962572
+      }
+    },
+    "_cost_usd_by_purpose": {
+      "ocr": 0.021372,
+      "ask": 0.962572
+    },
+    "_live_calls": 41,
+    "_replayed_calls": 0,
+    "_served_models": [
+      "claude-opus-5-5"
+    ]
+  }
+}

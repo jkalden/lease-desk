@@ -1,0 +1,33 @@
+{
+ "purpose": "agent",
+ "label": "Q28:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "e6277cb1c8a078179e772e73bbb9dba7f7de71fa3e183860746dd69514c84286",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_019aQrAuT9DyeBzzXNTbFELu",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kaution gezahlt Zahlung eingegangen",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 89,
+   "cache_read": 3134,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBaAr7u3U4Dce6s6ez4",
+  "latency_ms": 1449
+ }
+}

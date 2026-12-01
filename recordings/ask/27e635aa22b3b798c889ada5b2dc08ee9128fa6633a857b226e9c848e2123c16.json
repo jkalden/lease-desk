@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q10:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "27e635aa22b3b798c889ada5b2dc08ee9128fa6633a857b226e9c848e2123c16",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"438.00\", \"answer\": \"Die Physiotherapiepraxis zahlt laut § 6 des Mietvertrags monatlich eine Nebenkostenvorauszahlung von 438,00 EUR. Eine Aufschlüsselung nach Heizung und Wasser enthält der Vertrag nicht.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Mieterin zahlt auf die umlagefähigen Nebenkosten eine monatliche Vorauszahlung von 438,00\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQS2goKEAgUGAI4AUIIdGhpbmtpbmcSDOFNiUUFquE+PlDooRoMzsXNkE1yeY5eGCZpIjDXdKqFFdzxrTbB7S81dVSrxFRQdzlqnsRI5O1QDX3C0mID8yB3kEOxm8d896CiZ0Mq9wlkDL7D+cD8TgcRO1Q1zw1laSD4+VXHqXf+/qeyMGqbyCNsOtsxnmSFl0vA+9nPjhgXi+nuM8n4bLhhhzLZ5rKJ6szVsaHEz82gcsAf+dt+ASfk4ez4tWhf5VgcQmjiUCn+HzE+oE3H5gZ/AEtW0uvFz/AQ/tRWzHy9XT2nN3y6KHUHnfK2IYUc0+5g3vP+3SzCtIjaibsO4wLyPqr+rz9PUr4vA3E7/qDaM64E6t0uUyfUmOFoaH6ribp8Z81SHZy79kn24gqds54CQM0vepOE7/0R0ImplixyhipLHMkmihzRKk69qaGqyEHw8C9oihJAdD3ykviLo+qyKF1ptfQWt8niApRXFhGboNHdQYspord+ptjket2shmDMJHZ73teT01jWS56Ihjj7t9HKo0b0yx+ZX2nm1sm1kq6s024HvbmGkSWZGn72JTUZSvl1zj+sgPb7aIxKLygwEC9NHIZslXOWbL9TYIsGfAXIEoGgnJ75pZCvQP5U0Ga0Hc9aGgkFPH1XNuc+mWpS5Exjv3Z997Rk/63121S2APFq4it9HRmy0sA+6rKDrucjLLjqqZL0WwnaEkYFGYbv3m4jJAeK7+zvtDic2VoGxTCBP03Ec7spsDhq5AvzvdBQwGddQEIzFHhNsTl9LAt8WfidTz0L3QgLH3S7p+8h/QOz6Vm58+0ci/DTr+BVcsNvRSMAg4qopLny+5LNY50YG3TJ1KHEY+L6Cgtly/7s7vUn7MLRHRajfFvJCh1i42r1/m2pZDlDJdbtHrc2h29pxfvEQ11m2MVbm0bwXL+He/97ZyCniTmf7u5jFX75Xc/WZ1qgodC29vuCJJarYe/BcVj2V3aHg45Wgokw/nUq5cw2JsgIjDOdsR7F+SQJBmAhp2vloVWzP0jzfKKODXVyhGyQ7zfe3t7k1//lxH9DSfWANYzE7nkumoBsD62H8ACfaQ0qYVFhukIpaRDYv4JiKxnaOERxKuAEPatXfJOxVKBeNyVKaruxTSpiFr+aCV9Wla8jLQ+n8FMabbXZMh2N8z8vYRoX3YjWf7d+o1uuzmzFJ5NdguNCZhWMRO3kK263fCWrEFefm1umRNC2yajm0mYsKoq7VLViXWV5xO0pxt+HA8LnqYzhF9gppS6QPI3lj/FWywijCc56Xgwr/gmU6b0Jzu0q3Mb/jYG+sulmSGhLUfjq7/fR2WlEsZBtxxWKG4h2fSRifhNQVHZ47voQH3i/p3yO52ebWzQfEwVLl3BfDPm4TIjiTDKWoVtKzlLH8kQELS6eF7beXe3cAP/hs/+FJwnDlOyvsiMIJygFoCtZUKNEyJQXWggy9cNIfDwo7mvhxw4cKRea0l3m664cZtZ4Mc/NJ+rirUBD4bgrM9YQNBNTvZGYva62N3ARKibXyS+2DWNGzNs4xoVf0Zorox9okJD4hIWbTIIbdJyuJhzpzpdlBSt4kKFskif9nS2ATk36/fFGsPzSNtANrhwsivGaOwLGOxKAKhD0vkeMsjIuo2LG3dWUDBIhMY+BGRDIGmwjX3Z6sov2JnN4oKoSVyxKtXHjaBB17dHa4Ob47qVuxaTWjn3UgIaQHmAdsMDSB9jRfbtm9TjSvhYLcY72j6v1omdnwCuql28fTfOK+5c3zAuC4MYgRKh+4FsIUpIc9MVwchJzYQ5j35cPnlzICXAh6HulO90i43EnoBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"438.00\", \"answer\": \"Die Physiotherapiepraxis zahlt laut § 6 des Mietvertrags monatlich eine Nebenkostenvorauszahlung von 438,00 EUR. Eine Aufschlüsselung nach Heizung und Wasser enthält der Vertrag nicht.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Mieterin zahlt auf die umlagefähigen Nebenkosten eine monatliche Vorauszahlung von 438,00\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4767,
+   "output_tokens": 519,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbADThgTi8mphvk8HPVT",
+  "latency_ms": 3218
+ }
+}

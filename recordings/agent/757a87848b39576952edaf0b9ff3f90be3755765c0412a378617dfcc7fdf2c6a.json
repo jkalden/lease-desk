@@ -1,0 +1,59 @@
+{
+ "purpose": "agent",
+ "label": "Q28:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "757a87848b39576952edaf0b9ff3f90be3755765c0412a378617dfcc7fdf2c6a",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01Lx2Yo2gUZBFN5iD4G3WYaQ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "deposit_amount",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01MrXxjyrFf9sXDt2EDuwmAd",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "deposit_form",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_014QZWYCC9D5GnJAeuoYdLZK",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kaution gezahlt Eingang Mietkaution",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 282,
+   "cache_read": 0,
+   "cache_write": 5057
+  },
+  "request_id": "req_011ChbB8Qa9Mc9m94HKDcAc3",
+  "latency_ms": 2516
+ }
+}

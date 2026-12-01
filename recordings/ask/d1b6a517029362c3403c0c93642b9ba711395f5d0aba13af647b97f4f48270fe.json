@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q23:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "d1b6a517029362c3403c0c93642b9ba711395f5d0aba13af647b97f4f48270fe",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quelle enthält nur die Kündigungsklausel, die auf die gesetzlichen Bestimmungen verweist; das Enddatum ließe sich nur über Kündigungsfristen berechnen, die hier nicht angegeben sind.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Kündigung richtet sich nach den gesetzlichen Bestimmungen. Sie bedarf der Schriftform.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quelle enthält nur die Kündigungsklausel, die auf die gesetzlichen Bestimmungen verweist; das Enddatum ließe sich nur über Kündigungsfristen berechnen, die hier nicht angegeben sind.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Kündigung richtet sich nach den gesetzlichen Bestimmungen. Sie bedarf der Schriftform.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1854,
+   "output_tokens": 192,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9zJzgmSTeKXBHGJadb",
+  "latency_ms": 1931
+ }
+}

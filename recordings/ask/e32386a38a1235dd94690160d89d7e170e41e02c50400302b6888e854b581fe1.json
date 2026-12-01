@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q39:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "e32386a38a1235dd94690160d89d7e170e41e02c50400302b6888e854b581fe1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"6\", \"answer\": \"The warehouse lease at Industriestraße 40 (D05) can be terminated with a notice period of six months before the end of the current term.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSrg0KEAgUGAI4AUIIdGhpbmtpbmcSDOyv/BD22IPa+ePt0RoMpRC5X+nliKM8zyXWIjDei4Xds6h4WLVsQ+OfjTA+uFFEus9AAXab4lpsRQD9j0c0wYXLYqnrT0ln4ULenT0qywx0hAcp92oOGVvzDyQjluLpny+qkI3q08lD3gSwlj1bZKnuR5dbsrq3AQvyyC737+6AK8e8gvbSp4lQhdXrG0vtiYzC77H+cqPyJHdqBb8W83KYxlAgSfUbX8rdnnPRVy0+5tnfJRUK7i1wb6SAo5TuhjUcu6KYfzL8Qm7nHQHdiSz6co8HXSFKWDZ7SQoTzMc4zHZ4tM9kbwuWW+QIXY89rFakvoOZf6te8/zavxTlki/6p4ML8MKXpcyVIW4gu0FyH5AMJ0lkoM+zUUvMa6d1lqCVsYPn+Yq+Gz4EmKcoyrW3j508rw/v7JOdnc4w6XNb8TFamv+Qyn4MfqHlN1sIDx+hWdj874MuSHhAgM7nf1UvKHb907DYpGyTeuXPkBfPo2kGyTvHqr+Eb0Bjk8bh4dQ1kVfSlCCxBiCyf6Mi+kV56gnhTM9/+eLp4tBH1gfxDeBvJXle6pSUrG+O2qutIKG8y5+5AytNBhrvAvi6K2T1MsxAX9M+58aNjPK1btMEteeAUTWvXnS8aHd50f2w83tWNB9/wpvQ0KfzSmkJW2gBnsDAkYcNKsUDHSs5OPQ8r9f2RxOlMavbgpB6rQNfuhUSSqgPga5yGaa+1IKlSfWXZLt97efWkKMFAKjf2JM3i4W+UteXZV7PEN0WUBbW8xkH5fFwhOdf24NGs/ZtcXPJJqu91ek500a+iy4thP39CzR2nOEHqKCbYQJjzs7xhqV9wg46vyLazaK0ozRG76ihvHh9rErQ4zFNIIVKamNZT2heu7CZyOcyfNExigBZCotEFt5LS46uyvgDr3EEy/UxctYcfHF1QTgquBcpywEOHGzzfvsciZ+35ZV1zeilYYTiSEZOtjMtT4F/aqwivm2iJSp7YjDFPB32budirLpHhPXBmuD0+GGkqm3/xrPejSHxaA+6u5dq52hShGXg+UGpPtJZwxpZf2YuGt1n++Bq/JGmCI1A2XOSn84f37Bs9uNW7HI63s6q938OaQo+q5XTbeZFwUBSnn8drFZAoSl2KHcMJmRtgtuOc7eckXSB0hPzBKYud7NAETATmbzLfLQOxClbJu+GoIdvyqxQnQY8fBC44kUIaUikC5rWjysUW7RgPR86MH0DCv4oov4/qEFpYKBHJflYd9zFVGr+wLFXpssWCgUMTd8o2OwDmn9+w1uo3DClDLfZYDEIBfdn5ULdkECjzkmLofXUOSbDhHf72tHcnmw6ztfgxP9WFsLMejD1MBVMFRWzn06tqVnp8ca9OXRGsLk4js9CNjru65QrTGC5aQwu/I+u+XZZujYczfXEou+uJPG9eGa3R+/ZjkXucgc5ppHi5Oz+P1H33LmFTiOzJfKpUnPCWxy8EaEQgqe7tey9ckd4VZaIbGd9Bgtz82mxzGiHiOu+qALT3hr9953DJYvepAHZ7RZjzeNEzpZpeAH+05cyzHCFMMCIL3M4A34fM4nu6B2Mt7r6ERK7Zcj3FEwodxw38w1SrSzfr5C/Kd5yBSmx0qiGQgx8OrjKqOYKodXcbNMfOn8nzhIqyyrp/oQkx2vNEjtoxoff3GXjn4w/FUaV3cbiR1KradHMgG2bNIaW3JvHP9n4qyZ4lbv/39jmIesrVeckfO2wZ6BRDINEyC29iBgndFnShUb3NKAb9uSmFc1ERqlh5+NGSqx9lyLdWiCqrrWJ3zLDBIdhymyYVPAmeS2YIaFXgnDWEFnhdF+4QvGrVXSbHoESVmoBdbLBkxuJDcDkqm9XraHiMAcAcQhqf+TrxhE5/kv2X8GHeRl4SLGp5DS6KqTC5KF+fF+/H1NPeAR8e0N5zrTX+TeVw4dverkOt6fLl6U31WDn9iQFkcfdYYlfL9VauPOj11gu+w655ujEnAIZdMU8drj/WlB/AMlHo8z8fvUAzlqzgF72FoI2ldRLL5qt9SM3IDStWoP9zVYrvJL5DTkw2nlKgO7fWIZSzvtNEE/sPxZlmbg7/ROhIRigIinMTRzWuy8Pbbx36SaIz/pKv8l2bbiFlVw24sjYK1a8MKchTa+s/uwC3gGtKmrceiOSVpbduw+PEUvcJb0MTSpqlhLLKWSNOSQdKxk/Xhq+T+qtA8Y2D8Bcw9qXjZYMUgwpo1bChtysPosSMU6QB00NhuwF3DeZkYB5tfcYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"6\", \"answer\": \"The warehouse lease at Industriestraße 40 (D05) can be terminated with a notice period of six months before the end of the current term.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4329,
+   "output_tokens": 571,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAKU5ArVTA1JX8WFgxL",
+  "latency_ms": 3609
+ }
+}

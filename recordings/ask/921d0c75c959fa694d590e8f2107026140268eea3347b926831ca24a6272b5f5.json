@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q05:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "921d0c75c959fa694d590e8f2107026140268eea3347b926831ca24a6272b5f5",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"2028-06-30\",\"answer\":\"Der Mietvertrag mit der Kontor Nordlicht Beratung GmbH (D12) ist bis zum 30.06.2028 fest abgeschlossen. Die Nachträge D02 und D03 betreffen einen anderen Mietvertrag mit der Kontor Nordlicht GmbH und ändern diesen Termin nicht.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"ist fest abgeschlossen bis zum 30.06.2028\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "CAQS+QkKEAgUGAI4AUIIdGhpbmtpbmcSDLSg9c5+/rNLcZfZnhoMyITdf7n54YZjZNc4IjDFylAukOunkq2CeK2+oop2mmfTeYtI47KedehnFGyXehwSr4PFPB0dgIyyUF10BYIqlgm0WuH6bnrrq2+ne9xemSXyf7VFsWNnCjchmz0WJZg6Ft14CTFAfMmDpiEOiktJxXzlC0YGPqbwtq6RNarcjAWzAb8YNk8iCP1RBbVmwa32/TbsUiPaNDwWSe9PCeKXybucdCK/RQ558bHLSEvmT08+2lPjHP/XmjzJ5GXPcL1bl0dAHjcZdxlA3H+uA4jtc72lpmpESljswM8Ld3Z+PrTn7z80lmWGwwyJY/w0AiOXVjqBOqTpA8+9nIbRgjSd7k6FVNskX7jMlVEsDfTheeEKy7p+Roz8qcxpFB/rslZCZ6E57JwrsP60Z/MyTzdv69KsctytrT6h+ofH/8JSxsnidt+sHQHUsBDvDwFwfEKVuFTFutLyGV9XFvAxqd6xTskYqTsYvPBTVgQH12tMmXijbhzi59ilddnBAeH3nA81Yx+0kMl9kM/rqnQ9oRV6/5E+aZVuODwlTK3+ghfeIOPw9LE48d3eHzjP2tKas/CX/GRTYKq0A0yy9C5stXeKbEoUK30Oz89jUFPto9zm8cNhT5gSxLp4ShOkg2l0tpmn3xK9nAAs6AJybaRb5pLKG+hPIAFNIoRET29/FzY4LPXlihYW3bELdbr2vBzg8IZxto3HlEBeiatN+WgMOh0Al+Ze4J2V1oDvnlNbSu1binP7YGAsmXfExocs95DzBtasfUorkR/ilhAJajg/Ff0DzOsYJ6NVPkWhW7XKf55E00k9MZRFeFsH/OUWXdKLMap1shFv+rR2YlqdC4BDbazNKTgB5J9qfSqDYTuwnebX5j+IZk3ynX/ItaHbfVseGQ59yLgdwSM6AWly4eRX/f6LgfpDX8q1uTtdHuVIHSxxdfBoFsvXPyabwUq3Blf1tScBUEBpSEVCmx5do+D0sQLzeie7sIoXEQy0zuhAEX/78gtKAkynb5MKE10N+7O6OFiXX0q3MYrtWmX4XUgWmgSLV1PrAxRus3CMdMyUcI1HRmbYi+zqC+qxoV/tahkfpi+ekZhxnaAqkwngwr0DfSQKDE6QEasCjxw1YZkjU0DYrWKgJBigIfcZCKPPMuUc/SRldZnY0JOa4XG+FW+RGDNHzaNqsSpCwhLieC/bBeeoR9PvIqzURWXhEisSIxNcrxoPYDKGy7IHxtpJA9MCj4iCaHDQHRKudUNjhJT4eKpdELBTT3VtZ32FnkEKppmH6iz642PB2ZRNzAiA6P2x0vx/ytBToBGaaulQYsuqPhNbDxFqJsd9cpy1+qJJU57gru5/Ie33rNY0ZrXswIW6XjE/8npFreHsI7qAFs4hOVjh+GXNApBerQCVfi4S6QHmchCrnnjf4xX5rPWxoFV4++bDgdFR9N5G/IMJvcnLlhThcYL4ZTzORWE5F086yowjFJDmriDZd9tS/s0+nGYoIIm94jorfOisSGb3+m08UsVekNKWjVWkNFNbr3dISyCfm59bjypfGVaybybnGleVt5vPk+Ff1k9Y6zW4Uc/kJAbMjhSctlNv7PPSV/mzS8wvBYGosMlZDgw+fuz5+TlWHyQXc5e009ezpaQaKLXBJU5Aij4i0N0tJAsgGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":true,\"value\":\"2028-06-30\",\"answer\":\"Der Mietvertrag mit der Kontor Nordlicht Beratung GmbH (D12) ist bis zum 30.06.2028 fest abgeschlossen. Die Nachträge D02 und D03 betreffen einen anderen Mietvertrag mit der Kontor Nordlicht GmbH und ändern diesen Termin nicht.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"ist fest abgeschlossen bis zum 30.06.2028\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4726,
+   "output_tokens": 512,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbALgovKpBcFbYLWxiZh",
+  "latency_ms": 3160
+ }
+}

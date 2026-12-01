@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q22:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "a3beefd61bee895c962de14c989a8f6f92d3042566f2c904fd941ef125cd52ef",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Mietvertrag nennt eine Kündigungsfrist von sechs Monaten zum Ablauf der jeweiligen Mietzeit. Das genaue Datum, bis zu dem die Kündigung zugehen muss, muss berechnet werden und ist deshalb nicht direkt beantwortbar.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"nicht von einer Partei mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSpgoKEAgUGAI4AUIIdGhpbmtpbmcSDESaocTkBpfCtbukXhoMFvXNrN21bh7mJ5iLIjByzBOIeZKpvCSVoj9fp46o0zQ6qS+ZH2CTJ64+SKIa49NznPrXAMgeOwNtNIvYlZcqwwmG+twIaSgJF/EL2cPdEufyuN/2aA50AhcTvEF8HZh00Rcd24r5CSUHr/W0kJDF/bIbgK7al4cQ60/jl9PA9ngJ8Io8OQKh8nDYg03kZhE48qvJeBy2lhMDnvpMtEDeU077qxhfPdGloYMPg/iUwtPVI9YiMXSvfFDXnFBiWfl9ExI4gseOq8fQ7LAUib3Mlw+W5Tw7afcmIiX6fJLTkyDYj6bXoWpBHw6f5jehw4Lr5JcU100x97/tmjVvnDq8Vy8EHKkSiFlwlXIdWcGhKVpOH4iDolutUQs2+M/oyqGsUlo+cUv31qH+mQX4w7l3E3ymoP/AlIhgBQBhXkYcqOMgNoabf36fo63AWxN1RTqfqbh6iYUZMAVwkvvo89rhCv+iullS6Wa1zeF16bjtsqqXgT0d2hNUqKzYlPupGqRpXrKcbvl2CrUs1yd7tFu5aGxoacd52LIlOii9Cs0OUil6YfrV6Iqa4xHvGFRSjsJINaHQLXblyLwkEMS1qXfbjwge6CElvFM6gP7D/PNVxP/HCaNEB6RZ0RIzqXWVC1K212Dl/rJTBPpVxuEjUwBuPk9Eq33+08J8oXAk+mu7dxicWSg1nL11gF7PzgBJNvQWWheRJaZV/cqTsm/iHZPOfWHYblSqe6mmsPmQoODBOw30rmFYOaY5VomQwNHSKhhfrMv4w/OxKJ6LREGuxv+VYkbhlMBISYiwxL5FMjxYGRU7joaDqM/p+cqYqN/ww5YGeiGomnc8KIGkpfqF5+ny821Pb+cFBk+HfVOha3L9TlVZvHo1frr2BhhxUpwoBr7n50vy7aRXWYUJ0f/3eL3a+w+uKMJRnN1s0C2p1ONnQl7IdkAS4OuM4Iz5ebSZ+ofYzrbv2dU3oEQaUh6c0cF4l65QZWXcBB5ULbVX71kOhtpeVxh9I6lMn/VvEebtMsnyT92Yej95MrHKyO9u1JZL+ONUH0OkdEqB6EBLFg3PJYGX9h7i5LywB+dBIF+VPA3Lq1D16cT5EH3E6uqM2CA8AL/gC5aTUTRW01D/J21UhrsjfZvT2joy+vLcqtTwJoOKwZ6kkYKG2HsH8jW8G9qGq87FtKIfjo9AD1etrXKm9wvYOxGPKUOY59h6Gj8qbz5mWB9ymiZXOSrc9XNoDCxy+FGeg5Xu35fEWqh6Kj8sYCyDz53gDy5l4Le05KKTkROxSCdiV/kmX5e/LFml0nH1r6lPIWZI4UqR2dvw6pwfFORIAwCDLKG6vZPn7Qjza1InYKlHc++8nZaqvlSnFrqUVvVJGNPqHH6awwB5xz3N4txdxbOV3K9OqxTkPI29/hZc8oJQr87K3Bpbm3fgVTVrn5TWRd+d67c8/tweDXhAiXjB0cty0ssrHPcstBVh6IcEajJsbiWtBfnhIMyYLpqem2GHt3vVIQ5ffuQr5UOIcVXL3K/c29aZa1WelahH5z5Eb78204FL7QsKNbZJfzOvD8lGPk/0SoXqfYqsZh8wyfHfAV0fu2kaf1LPA6qyC284q9SzoXOOYINShTq7kkQ1HOtch+BxB0dVjHGD6cxeNbUfDPtKOViY/PTUn7g7/lJIPX1edt4jXTdsxVlVnfQFp6nAk6FwvkoJG2Y3pyepKUTe0N3fGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Mietvertrag nennt eine Kündigungsfrist von sechs Monaten zum Ablauf der jeweiligen Mietzeit. Das genaue Datum, bis zu dem die Kündigung zugehen muss, muss berechnet werden und ist deshalb nicht direkt beantwortbar.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"nicht von einer Partei mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1993,
+   "output_tokens": 449,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9z5Gh7MZYbVLXQsmQg",
+  "latency_ms": 3195
+ }
+}

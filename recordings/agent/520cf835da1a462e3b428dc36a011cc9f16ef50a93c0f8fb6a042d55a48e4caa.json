@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q29:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "520cf835da1a462e3b428dc36a011cc9f16ef50a93c0f8fb6a042d55a48e4caa",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS8AUKEAgUGAI4AUIIdGhpbmtpbmcSDNa/CGudjQjyfN6KSxoMrv5yxonfr5i1VjNBIjAQEg4f18sw+bnfA8XJ3t9/UcABiIcxs8cqVl3xx+CbSTWAgumuX0itOm3prmaDXxQqjQUOOkn4PK/gUvR+bbDrp53ItCj68rXp0KnQqUdRNaX4qHt1p0NeagWOcpuVSFOrBRr09zw0oLmtCRUcfTEWQjyChc3xDTdssAY1ThgaFJcAGfrmlw62EZ1VYLIK+I0ngL3Bxe/eVEIM/yfeCNNK+GrkkSU/QxkUz8TovROisrG5+6DZMRkpMmJmxKtewpdk+1LmjnNeZ2qrlDOLK2WRLhwYvkt0Vo7Y8H21meZzZZtd8nhO6Zzk9f+2s41PR9aq5jUqTYsIblriLv6MYuBkuMFlheEMp8ey5Q6KKAVzgsrJp2uN7UFuCw+SOmlqadtuCBNN4mj/8e0qUJRiqAN84V55heYkevr2TqWat9M/clrnMRiv/tnAHXaUBb5FDA1Kru2OtPDx+soGgxq8HPsJB1nTGGRYzfVgP0ltR8tS2XxdjAd8VO/CD3UWMY60kABRs9uBaYwpN6574mB4toi6T+pGQKeCjXJ5U+OQMrmZUavs6BnEnrhWkY9HIjX/3oA4ibnQJquyy52lee2gTY5904DWHw4AdRU9a3HZaPbMh3lB983fxhEPoEpRKKR/Q8oIwOzpbIwE4wbW+hvuv1M3yeL8m+rwKj2r+EfJ7LUtIxoD/qvMvzlcWzVo6UdkYgFu1u1l191FtVrIlg6yAKuKSgm/oagNYjdk9DNLVvfnNGxQw8GCjobvHYGknFAS5fYy9asXb7/a8beiz2By+DAdOu1rEr8pNEfnQMnN34FYkyykqVGWjN8+k4y+zZwA6VwxCSak1PeMr+sT2UWgRMlaNji8tKvfTfkh0Lo4WhTc8yh5gMxWCOQZogPEgC6iiNfKOrXWF92Sv1j1yYHnollOiuPlFAlNwd06xg1PKVqpyhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01DMZ5c7rCiyPcT34SmSsCas",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Telefon",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01TDkhAsfY7F5kGF9gHHn8Vw",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Tel. Rufnummer erreichbar Verwaltung",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 191,
+   "cache_read": 0,
+   "cache_write": 7150
+  },
+  "request_id": "req_011ChbB9HZjcYJCpED96qNFY",
+  "latency_ms": 2276
+ }
+}

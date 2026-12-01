@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q14:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "12eedab9bc79f4a3f920c2568692da48c564347efd632e0e8b85118ef78dfdfb",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"Musterhaus Grundbesitz GmbH & Co. KG\",\"answer\":\"Die Wohnung im Gartenweg 7 wird von der Musterhaus Grundbesitz GmbH & Co. KG an Herrn Max Beispiel und Frau Mia Beispiel vermietet.\",\"citations\":[{\"source\":\"S2\",\"quote\":\"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, -\"},{\"source\":\"S2\",\"quote\":\"und Herrn Max Beispiel und Frau Mia Beispiel, bisher wohnhaft Ahornweg 2, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"Musterhaus Grundbesitz GmbH & Co. KG\",\"answer\":\"Die Wohnung im Gartenweg 7 wird von der Musterhaus Grundbesitz GmbH & Co. KG an Herrn Max Beispiel und Frau Mia Beispiel vermietet.\",\"citations\":[{\"source\":\"S2\",\"quote\":\"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, -\"},{\"source\":\"S2\",\"quote\":\"und Herrn Max Beispiel und Frau Mia Beispiel, bisher wohnhaft Ahornweg 2, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4703,
+   "output_tokens": 275,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAZAAYVQbpJSFgCjSXo",
+  "latency_ms": 3132
+ }
+}

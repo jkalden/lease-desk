@@ -1,0 +1,117 @@
+{
+ "purpose": "agent",
+ "label": "Q33:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "b573e98d24389a45c8b340a561e95bfacf13bbf005d0b4065477c23da5df578f",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS+AUKEAgUGAI4AUIIdGhpbmtpbmcSDPbkvkMA4qF9cNINWhoMW5GX6syuS3BK1ZFFIjAbSyhuXIRXkbnbbYS/PfKT/Rbp3zGAJGKuOtKIiip8ZBfrX9QibQZOFjdSHcORe3oqlQUioFRf2x3VMpm/q+7dSGSq+fzZjYjJ60DxOmYXvegzTvgBaQ1/IuufboutHAAwRPN1JYI3eLK7D5Xl5+0z2AEnEFV99fP/IoSFFyjVXNcd3RU2Gj8VJowSEacR1/tPUfKrIboCEzMi+QQb6OcnN+MG+g1jNLuY4AoZF59lQbV8TqAkLbmchi/dKG4s5uG9kq1mI2/Y4ZwsURUQbZ44VjvrD4VCcagWdolnGeXwF1alYJy/eXskFNjlv1qdufKIhquEQy+GPk0bKtGVDvXvxQVDrPHkBbiSTlYflvgErsldbdVGd4bOU9i9z5TrbtrFmqw0xuyowFheKe3BMCYulKreCT0KDYfRZ01Ir/jp2wB4VZ0FV50Rncjlm4LzFhDcVNHDD9KMshlsJum/ppEZsDyz1OR0WTfhOG/yA/JxCinl/vCI7NUEhdp6WE2YPRKYr1Dmr6xJo/+Ll03qvx41JBEaFrQhmGdFl8hqrhtRzeINobupj5QPMNcG4oGfliK/SzPGcSGALcGvkn5P0iHqhYt380gNOmUSNmjVMsvyi3ymdJP7nSUcnEofxHKNUiO6DFM7t0oCRrW4dzZpRH1rDGnMg211M7mv4W2UGak6eeZqVhY4XttnAGKlnHN2ihIYS5Q4whbzbHe3KNRk8SY0Yt8pmosHoeFOH/7q4AMUPUwNGniEI8EVx3+fQjNcYYVXMNcGfuJT3WUJg0neqMK+ya4V8fNhJl6FOjNbeplNxCmlPF7QLSRv/K6Wq3R+w/Jm031xcvvEvLZQ3oaOzfn3UeBKnp4OEXkZJiNxGEU19j9uRinmD/KEIRMGGxWKpBrS895RlfZhAiq7lfoaQjsUeDe8pprYAZnjnaz0sY04LFA08lowZBZaGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01ENLSXDL6pRkKZDv5cSME5p",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01X9dQWteB1YqEiNY9x5UEeT",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01APLMcafEsX13voURgW8k8p",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01N9pjRk3H7Nwp39Dt38765V",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01KPVSiidtnwd3G6wywxQGFW",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D07",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01H1k4KVFLadpWrrKWfXHjP7",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01VvLrmGMqfMNsa1LZrbMBjj",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D12",
+     "field": "index_clause",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 708,
+   "cache_read": 0,
+   "cache_write": 5003
+  },
+  "request_id": "req_011ChbBB3A7f8SMmg7Hb7khx",
+  "latency_ms": 3649
+ }
+}

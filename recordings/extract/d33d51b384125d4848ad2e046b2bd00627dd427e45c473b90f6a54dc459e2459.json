@@ -1,0 +1,25 @@
+{
+ "purpose": "extract",
+ "label": "D02",
+ "model": "claude-opus-5-5",
+ "fingerprint": "d33d51b384125d4848ad2e046b2bd00627dd427e45c473b90f6a54dc459e2459",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Gewerbemietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2023-01-20\",\"quote\":\"Musterstadt, den 20.01.2023 Musterstadt, den 20.01.2023\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2023-04-01\",\"quote\":\"Dieser Nachtrag wird mit Wirkung zum 01.04.2023 wirksam.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"term_end\\\", \\\"value\\\": \\\"2029-03-31\\\"}\",\"quote\":\"ist das Mietverhältnis fest abgeschlossen bis zum\\n31.03.2029.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"rent_net_monthly\\\", \\\"value\\\": \\\"4920.30\\\"}\",\"quote\":\"beträgt die monatliche Nettomiete ab dem\\n01.04.2023 4.920,30 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"staffel_steps\\\", \\\"value\\\": []}\",\"quote\":\"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Gewerbemietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2023-01-20\",\"quote\":\"Musterstadt, den 20.01.2023 Musterstadt, den 20.01.2023\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2023-04-01\",\"quote\":\"Dieser Nachtrag wird mit Wirkung zum 01.04.2023 wirksam.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"term_end\\\", \\\"value\\\": \\\"2029-03-31\\\"}\",\"quote\":\"ist das Mietverhältnis fest abgeschlossen bis zum\\n31.03.2029.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"rent_net_monthly\\\", \\\"value\\\": \\\"4920.30\\\"}\",\"quote\":\"beträgt die monatliche Nettomiete ab dem\\n01.04.2023 4.920,30 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"staffel_steps\\\", \\\"value\\\": []}\",\"quote\":\"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3408,
+   "output_tokens": 515,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9jmsHpBsXESiPJNn5z",
+  "latency_ms": 4528
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q17:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "65b393f4c3a2e2e6a9c35fde2b4bcb355562afdebe03a386b49802b3fd96e920",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"2029-03-31\",\"answer\":\"Nach Nachtrag 1 ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"das Mietverhältnis fest abgeschlossen bis zum 31.03.2029\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"2029-03-31\",\"answer\":\"Nach Nachtrag 1 ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"das Mietverhältnis fest abgeschlossen bis zum 31.03.2029\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2017,
+   "output_tokens": 140,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9xvNdRZAmvk96HnRu2",
+  "latency_ms": 1705
+ }
+}

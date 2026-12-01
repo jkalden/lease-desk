@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q17:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "7e9168ba01be979bd10206bc566e1cd6acb6d12c99b21b78116fc127bab00a11",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2029-03-31\", \"answer\": \"Nach dem 1. Nachtrag ist das Mietverhältnis fest bis zum 31.03.2029 abgeschlossen; der 2. Nachtrag ändert diese Mietzeit nicht.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"2029-03-31\", \"answer\": \"Nach dem 1. Nachtrag ist das Mietverhältnis fest bis zum 31.03.2029 abgeschlossen; der 2. Nachtrag ändert diese Mietzeit nicht.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4730,
+   "output_tokens": 173,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAF6fhnMxCBejb6W3V1",
+  "latency_ms": 1846
+ }
+}

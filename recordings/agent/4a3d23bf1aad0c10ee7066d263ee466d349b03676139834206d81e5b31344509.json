@@ -1,0 +1,34 @@
+{
+ "purpose": "agent",
+ "label": "Q12:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "4a3d23bf1aad0c10ee7066d263ee466d349b03676139834206d81e5b31344509",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01G4U44KGs69Ct9NcKafE4FH",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 99,
+   "cache_read": 3130,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBPRfYBN192GyDxMrKt",
+  "latency_ms": 1299
+ }
+}

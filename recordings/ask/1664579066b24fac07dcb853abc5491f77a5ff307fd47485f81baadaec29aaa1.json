@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q12:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "1664579066b24fac07dcb853abc5491f77a5ff307fd47485f81baadaec29aaa1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quelle D01 enthält eine Umsatzsteuerklausel (19 % zusätzlich zur Miete), nennt aber weder die Mieterin noch die Nutzung als Büro. Ob dieser Vertrag für die Kontor Nordlicht GmbH gilt, lässt sich aus den Unterlagen nicht bestätigen.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quelle D01 enthält eine Umsatzsteuerklausel (19 % zusätzlich zur Miete), nennt aber weder die Mieterin noch die Nutzung als Büro. Ob dieser Vertrag für die Kontor Nordlicht GmbH gilt, lässt sich aus den Unterlagen nicht bestätigen.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2095,
+   "output_tokens": 698,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9wtrKgQj5cyxC1jGRa",
+  "latency_ms": 4364
+ }
+}

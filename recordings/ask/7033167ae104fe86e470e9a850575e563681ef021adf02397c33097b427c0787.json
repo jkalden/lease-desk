@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q35:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "7033167ae104fe86e470e9a850575e563681ef021adf02397c33097b427c0787",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Nur der Mietvertrag D11 (Praxisräume Beispielstraße 14) ist umsatzsteuerfrei. D04 und D01 haben zur Umsatzsteuer optiert.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}, {\"source\": \"S2\", \"quote\": \"Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen\"}, {\"source\": \"S4\", \"quote\": \"Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSowoKEAgUGAI4AUIIdGhpbmtpbmcSDGFIPMgKDvUVR7B3kRoMRR88+hfdes5N3V4nIjCtEOro5ZpwOJS8tnVvQjfI0F0GZxHODZTvVxr1gZSrxPVlPbiv9thozegoYe4Rs70qwAnEhTgfIe3EgUvTXtQ2L4UBA/3yts/5OAdLnCa9I7ncXjRkfmocniLzON/Em1rklPC4eqz8mluuZPmbef1DYD79vylnn2Z3KHFqXYwkf2orgY3kMEueNIb37EeOpdNw6rd0BIHlXqn+9u0MMVz9FAw8NfbIpsZMN552c1nn3lr+Wzs/Frq7mtU4mcUuDBkWdqQDN0NLUPBCt0WR0KPF52Fb1ROEnL1QhSNuRiGehxsH0TPcwo7jlMyOf2iVtBvaobkuhShEVuOzPvOjROgP0ok8Ix6ukuMDtrWx3HupxBRoGTXJ/p68hsKFndRnHs2xKBoyKE3NbPdmyZqTv+nrvSFPDbiugzlR+PzSCHEYW6JejtiGC9x1+yqPJvEWmmXJOieicobSHP0SNz5BiK2ZWrissgqJX001uBrdinUGjQY9lcTpy7IH+vHBR6SbmRKHwylLItN7uGNMnw+ZcWeqaHtlZxsShu8WPz4LbeDwWLJv7a+ZhhGQwuw1pASsUgjOyQbrOHo0f8KvxoB8ss2rDq2BdJJL7xFR6dkbacS0Fy5wz4h46vlna0j4NAGjdoWdIaZPs4wVXqQ1fQpe6mMDYyQCM8tOlbYRQqs+DlYpm3VV7SZer8ftFQEuoh0u+zdnI3YcxDYNP9xq49CcQuE25EhbWKCb+fXBTuFnxV8BpQxmY7aCbOKYRh3uuBSRr9CHQ5UQo66YbI1RVunkix2/rUp/elcNgN5CL/nRULb9w6Wx0aVBjosF/VQWRcUe3pjvm5oiNBKCFHDWnD47+TRZZGErSr6TCK1gQi6IDGC/UCdDJA9xq8adWsK7fRJeXiTBghx32X1sSl1znl+x6wqn/kD4Fh2FgZShoixUwwlF4Xakam0pxgPS1sfJqR8KL1vVsgcb0MJgbeDYh0PyCTSSnAI4g6LC+0GMb63DKqnOwwTvbxrQzc57aHUaYeDGkngCcnGTYWdij3DkN8Nv+GeAWOlnlb3VTdgNMnTESNI6MreKjTwEhvCdfwALJ1jxuQpFB33x+mTNk4YIK2mahvESSIrbVBUAsTg8uJopovCzyeySkvJvV+AvbRUI8+U8LKjdtBgLTP7x5meJNY9XfOktByONNSzEIyrCRFwegFaGJsNCFT28Va5nbEwp5zjO2/+KE0Uoh1a510uXnnxyFhnJPpgyBgX2EroxGTayTwoV4L/aYmKs8CO4Ja0ooZpeUjERuOz3qun9fQTgQXEAbBLHj9K/lIrZLI5VrQkhhb17Wuto65AktJxKhYvmLxW+urREQ9MnbxJ1lGXU9JWGS2O+rBOJyZdTsfgoIJYkjWq+mHilQvUUpnd7h0y9H9At3sGZIG2vC/crQFInyBX+QNYkaDrMC2XtR5gcgpwwBFDYiv1z+8e9KkxH0k9C1O7c6koObWod8M3WJiJ7xkmnm4IGxaSl/TN5SgahAK74YdIXF1qzCMiEYhTu9pZlh1G/tMUEHGum15RxU/Duq1tsSs2V+NgsJvqhgfZqE658KNmCp40w3UVnz81n9CKlL4BZVEEtOkOLI0II/PayY/CnlHnSlISYPH7a7Z3oer/36zBhKIKnv3rH0XuHR5UPTZsSayUTclup9ygkfC4oknIlp8J3v5eHGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Nur der Mietvertrag D11 (Praxisräume Beispielstraße 14) ist umsatzsteuerfrei. D04 und D01 haben zur Umsatzsteuer optiert.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}, {\"source\": \"S2\", \"quote\": \"Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen\"}, {\"source\": \"S4\", \"quote\": \"Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4846,
+   "output_tokens": 618,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAJVzzD9uzNbvBPbjPo",
+  "latency_ms": 3668
+ }
+}

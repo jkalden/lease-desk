@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "suite": "agent",
+    "created_at": "2026-12-01T14:44:58Z",
+    "git_commit": "53580df862763f20a8240c4b6667dcf6aee8ad32",
+    "git_dirty": true,
+    "goldset": "goldset-v1",
+    "corpus_manifest_sha256": "8df2d77508814defaf302378e59adb8fc13aa072b3e41cf2ec399d16effe7ee6",
+    "model": "claude-opus-5-5",
+    "llm_mode": "record",
+    "effort": "medium",
+    "splits": [
+      "dev",
+      "test"
+    ],
+    "embedder": "intfloat/multilingual-e5-small@614241f6",
+    "max_rounds": 8,
+    "prompt_version": "agent-v1",
+    "prices_checked_on": "2026-12-01",
+    "max_usd_run": 4.5,
+    "budget_total_usd": 8.32,
+    "ledger_before_usd": 3.566822,
+    "ledger_after_usd": 5.647516
+  },
+  "agent": {
+    "dev": {
+      "n": 12,
+      "n_answerable": 10,
+      "n_unanswerable": 2,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 12,
+        "n_answerable": 10,
+        "n_unanswerable": 2,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 20,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.6
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 4.0,
+      "mean_tool_calls": 3.9166666666666665,
+      "tool_errors": 0,
+      "cost_usd": 0.583797,
+      "cost_usd_per_question": 0.04865
+    },
+    "test": {
+      "n": 28,
+      "n_answerable": 23,
+      "n_unanswerable": 5,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 28,
+        "n_answerable": 23,
+        "n_unanswerable": 5,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 51,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.7843137254901961
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 4.285714285714286,
+      "mean_tool_calls": 4.714285714285714,
+      "tool_errors": 0,
+      "cost_usd": 1.496895,
+      "cost_usd_per_question": 0.053461
+    },
+    "all": {
+      "n": 40,
+      "n_answerable": 33,
+      "n_unanswerable": 7,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 40,
+        "n_answerable": 33,
+        "n_unanswerable": 7,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 71,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.7323943661971831
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 4.2,
+      "mean_tool_calls": 4.475,
+      "tool_errors": 0,
+      "cost_usd": 2.080692,
+      "cost_usd_per_question": 0.052017
+    },
+    "_errors": {},
+    "_live_calls": 168,
+    "_served_models": [
+      "claude-opus-5-5"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "purpose": "agent",
+ "label": "Q38:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "ced2ca3eb12009494f74fbf65b96fff3a710e660fcf93acee1fa7ca2b0b401ff",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01L191f1NMdkWo3P2LEYoz5U",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "fristlos außerordentlich wichtiger Grund Kündigung",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01H3chVjxdz14Ura8nWAN1So",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kündigung aus wichtigem Grund ohne Einhaltung einer Frist",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 189,
+   "cache_read": 0,
+   "cache_write": 5059
+  },
+  "request_id": "req_011ChbBDovTsGqT7WGHZSXzh",
+  "latency_ms": 2303
+ }
+}

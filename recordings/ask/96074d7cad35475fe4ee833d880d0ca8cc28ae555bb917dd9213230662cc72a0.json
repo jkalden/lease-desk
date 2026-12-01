@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q14:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "96074d7cad35475fe4ee833d880d0ca8cc28ae555bb917dd9213230662cc72a0",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"Musterhaus Grundbesitz GmbH & Co. KG\", \"answer\": \"Die Wohnung wird von der Musterhaus Grundbesitz GmbH & Co. KG vermietet, als Vermieterin genannt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"Musterhaus Grundbesitz GmbH & Co. KG\", \"answer\": \"Die Wohnung wird von der Musterhaus Grundbesitz GmbH & Co. KG vermietet, als Vermieterin genannt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1955,
+   "output_tokens": 186,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9xNMHtYwjSmX346kJ2",
+  "latency_ms": 1832
+ }
+}

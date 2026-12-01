@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q26:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "dcc4b0406ca8631e443915d3af8cd77a764384019146c998585edfc0c0fbc85b",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSigUKEAgUGAI4AUIIdGhpbmtpbmcSDDGGTqIPW4e4x/8YcBoMTwlO6bH1VmkqVawFIjC3uCtzTk4uxybZoRGkyBCOCucIN4LM8RaYrIcTPgwT733EwLNjepgGnqEsSbzRVy8qpwSyxCPK9oAFNzLi6fnw5btc+KpjFBbf/m5UiK/Iw52A/4Pro2qicZwtKa1CnUN7HBbzrExHWNzQkS4BAlJmJMlOv69IZ29UdG6aM3J+bvH6987c3n9WzAs7uA8ThAYeClR8bi1l1cwomjQXsspepXPyfKkb0PpjQNUTzyQSpKyHOrZFDVJon5QoWR+UKkolbnonzHbi1Zufe1AM0v7DvI0kP6v3BQq1wvieO1pMhIQJLKDr0NAUJ1ShuhEZ63fxYMe8VfezfyV1weSddBBfPP12O7edTxldVU5MXOU88EqPImEtYF+ZjrfWYOiyLPZf3T2sgkSKdX+sIHRdLYq6TGG5iK63GwJuzM6Q/yEXih1vTjEaFfuxd5XhHKcH2S7YBcrzzmIRx1/QK0BKcn0Mdw0pN1+d9AsLmtskuIockCdeiTwwXMdY1XFnT/kaKrUjzlwT/++n+74p+xoQoKoTr0FimBn862f7Nyt/nXbSbEmAgzzAmovmW+2gDEXRUkPgfcH7jPUqU8z+ai11UZYZHF9GGn1LsP3U5f10fwKYP6/uknywtGJ2XXqqvbuWqiBGqNkJ7R1+QOzg3kF7Iv3qp6BLdUhnOLaLOU2DpCCNBCXiYxYTiYDeGDWVHlKkXQ24zcuOL+JF4UIpmbRzUdu5eN3rt4RQlVuSKPNAvo65rz1NR9Qusbomc1CMENZBigIMKEVQPrrw4SLeCYVKIW4fdWZ1IJTJlRzIaxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01XLCiRLFNYRKa1VEp4ETHpP",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Bäckerei Morgenrot",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 108,
+   "cache_read": 3114,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBZN7zvpeWr6BYp5Mgu",
+  "latency_ms": 1325
+ }
+}

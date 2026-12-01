@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q28:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "8198aa5a6f30c5727f026f281471b04bbdb2a54423464eeb1be66df8a0215aad",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS4AYKEAgUGAI4AUIIdGhpbmtpbmcSDFYM6fsDUQVy4M/GEBoMGv4nRkyTndtX5Z9YIjAmcDF1V7RJl9xZeqaCBizh9c9AtA76g3KHXm/fSZCwy5LoBuL/bomPmwmJub+wQPwq/QX4aLNNiYAnws4dU53r73YejNyJhHj6H1MbmNCf0/pNR75zE6PnhDr2vl1mFbbKFa812aejA2+Cx7pOQAdXSL2THxaL1Ui61GtHoxHVsI1nsZ1Li6SpeU2EqUiZVPJPrWKFm42Gmxb9xSyZTyEaqjLd2ZBAKngx1QdOzwf9+gxJWsXIVd2QlM7AJBjdZMeHxjFls9lzPJzdxP3GSFHPCciKkV4UWQEam25SDgVKLHNqNy7HfypKgN+nFvfQQ3rJGQdzFmwu6S60zG4vlKb5DIULhBmrcJQQserEczVtGF1D4vXf6QPanyQyaUXbBI/olqnt0k6tBgqHw4ckMDL3fMHb7xGFP6bkH5pmMM/H2LgyvyAOTaIYbxRaStz1zYT6q5e15Bav5y9Nj9Q8doZh2KqwYazmO5DM6dNt3y8vY/rVSq69a3avAYP41UYFbCksqKEGwnT+sOO6+JSln3D7+IZK1aDMpAMzVKFm3ItEHWGBjXlssbT6uy7/vWA9J9VU0LIzJqfi6zVHeHgjSVKMMjYE/HUNEX9MNjblH59MP2SKsPvlnNMQdJzZxuqSzfkt+F5oQbRkkl/7qsU+iSmLaG9RBYrJFzGZn9ZJn4fWHLmc9KX4ZO5+lMEtcn6OBFjHPrj9SgDRRgnAE36MZZ8+E4mTGOL7KfemRf8N3eJlRnsmbMEvOA0FXBzZjeosg6/puPpaZY+6DyvlVa29qMPumZsyZ88eWcbg2DUU4ft/y2eU20kWLqpsVyVuRRKDTB3XPXXavecVxgSA+UwJxGjsnjgHvLQ1qC/TBQxFLqgFCfphdY9KRpdv1sJTiOoETVrPiBuVhRDN90mb2l4TRdqIK2BIJ1oQXZ9kUClqbTW3+Ww9yrq3qnF2wQNRDcc90bViIh444ADnhZsnFc1hWda3QrG6ePKH9MShZZzYn/pahMbESrp0o/wle1DGVL/wPHcLD0zBrP0ve//bFtpCljYEC2tOnvJHo367FMwv4CC2g21jeninri6ZBN6uvPeyRuQYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_018GyxE7KYHPBkQL3xSAEGfk",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kaution Zahlung eingegangen am Gartenweg 7",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01PRcRtp82dBURNCTytn28qm",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kaution",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 234,
+   "cache_read": 5057,
+   "cache_write": 1208
+  },
+  "request_id": "req_011ChbB8bSVbtzYTrYSSijPQ",
+  "latency_ms": 2502
+ }
+}

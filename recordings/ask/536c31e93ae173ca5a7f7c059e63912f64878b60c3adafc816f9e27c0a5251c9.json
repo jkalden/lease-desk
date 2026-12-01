@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q31:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "536c31e93ae173ca5a7f7c059e63912f64878b60c3adafc816f9e27c0a5251c9",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angaben zu Pkw-Stellplätzen für die Wohnung im Gartenweg 7; der Mietvertrag D06 erwähnt nur Wohnung und Kellerabteil.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mitvermietet ist ein Kellerabteil mit der Nummer 4.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angaben zu Pkw-Stellplätzen für die Wohnung im Gartenweg 7; der Mietvertrag D06 erwähnt nur Wohnung und Kellerabteil.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mitvermietet ist ein Kellerabteil mit der Nummer 4.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3948,
+   "output_tokens": 168,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbASTn1ALfTSU5yAuosd",
+  "latency_ms": 1776
+ }
+}

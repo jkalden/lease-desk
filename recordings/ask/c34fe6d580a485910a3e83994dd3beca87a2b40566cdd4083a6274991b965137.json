@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q07:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "c34fe6d580a485910a3e83994dd3beca87a2b40566cdd4083a6274991b965137",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"Bankbürgschaft\", \"answer\": \"Die Mietsicherheit ist als unbefristete, selbstschuldnerische Bankbürgschaft in Höhe von 12.993,45 EUR zu leisten.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Mieterin stellt eine unbefristete, selbstschuldnerische Bankbürgschaft in Höhe von 12.993,45\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"Bankbürgschaft\", \"answer\": \"Die Mietsicherheit ist als unbefristete, selbstschuldnerische Bankbürgschaft in Höhe von 12.993,45 EUR zu leisten.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Mieterin stellt eine unbefristete, selbstschuldnerische Bankbürgschaft in Höhe von 12.993,45\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4023,
+   "output_tokens": 180,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA4UnRJKPCCsuLT1bc3",
+  "latency_ms": 1762
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "purpose": "agent",
+ "label": "Q12:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "24f9ae24131e7340ffc954106a6aeb4e61ee08d23b0dc57b0cfbcf2e716d36cf",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS8AUKEAgUGAI4AUIIdGhpbmtpbmcSDDQzSwIG5XZ6Mc9ulRoM0FrdrhdPt+cKQc9nIjCWGm2lwGGOo6LE85GHI/pK/dpgZdah/FWUohmJVkE4QPviuLr8d7d39C9XmmVCdMUqjQXx+hwlBYQF6QrvaWijCRGMmpr8gg3SB3qfVo16OycAfwVmcOMmfnxEPRurM1EJSjr/zNy8GGbApnSRsWZ8XnHN/OWuUPnG6wv60/M/eoNdquR7R/vc4DVvfiNAYbvvvv3eSmPLeGCxf8ao6eNSjG3Yi0+qWkwDqHps9G0tfU6k2q7Y4TyXcpyNVl7VoW7guQvXPVwoqLwyCppv34z1JRMkM+/HTuuOLRekh4NKck09oITXPsUkuWEfvR6moPhTLZF4t65aV8JnshoQ9prrUANzhO6jv0nUd+B84HMbWgfhu6xaGa5m1THy8Qp3qebsmrJXWLUv4hVaQEiTWPDrK2K3yOf36mhhF/bkRBBNjIQe2EMsYDUPBfwioYXiQi0zFiw/7pN+bh++5iKMOo+KXN+SdNLRFzUrXMBXCW7i+Djoiiyino/CpXr4D60MZQCl1hN1/xemAOkMxByzeDspXJ8Ya2Kk7qFxhZp20V8cY54fzJ5uD1N3rsnHj5nCeUW1wR0Q+0ND3ifli+rE5vIbs6elwG5spg+ofsVWUWNjGkM7Tt0s10g5Jbe7+ObkGTswnmBxVOpKvid1t9Lu6pl2zmUUaSvdc2yrlthvVdOIv0ftBOx/X8DZpBdSehmra1COfXiReQSFmKSFril8MCI1Bov1dK18wkwFVZ4C63CMSovbXaovJ0Ul8V98cwlAJlAQzxtdT1haC9ElqwX5t5HVSLzSjrOOuvUXDsY7KNYCqMNaPBu7X7A0Qs2aR6is8lfjNHnHzDXTzBux+mDZ+dmkT9L7LUJ8UsYnc95UFsP6DBmSxnBtJ2/waKnlCH0QmHTeXEeLUtslfSxzI9T/dIS71V6SSco+0Y7oMQxTxxwQOBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_015VbBNxQS94EVTmj2X1gdaU",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "vat_applies",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01QRfXRz24Hn4PXfFBefgdJB",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "rent_net_monthly",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 265,
+   "cache_read": 0,
+   "cache_write": 4998
+  },
+  "request_id": "req_011ChbAx2v7SLFSbjgpZ3UWK",
+  "latency_ms": 2521
+ }
+}

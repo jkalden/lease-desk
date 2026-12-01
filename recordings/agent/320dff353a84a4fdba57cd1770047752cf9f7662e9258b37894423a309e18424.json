@@ -1,0 +1,47 @@
+{
+ "purpose": "agent",
+ "label": "Q07:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "320dff353a84a4fdba57cd1770047752cf9f7662e9258b37894423a309e18424",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01JfhVZU7rBDg6WvuKwEQCKU",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D12",
+     "field": "deposit_form",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01WAp7SF7B3hE4THb3gtVF3f",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D12",
+     "field": "deposit_amount",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 196,
+   "cache_read": 0,
+   "cache_write": 4997
+  },
+  "request_id": "req_011ChbAtxsSvtVZcxmPB6u39",
+  "latency_ms": 2247
+ }
+}

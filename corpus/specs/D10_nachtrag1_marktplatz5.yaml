@@ -1,0 +1,47 @@
+id: D10
+doc_type: amendment
+title: 1. Nachtrag zum Mietvertrag Ladenlokal Marktplatz 5
+render: image
+parent: D04
+sequence_no: 1
+traps:
+  - Reines Bild-PDF ohne Textschicht; ohne Transkription bleibt die Miete von D04 bei 2.560,00 EUR haengen.
+  - Die Indexwerte sind erfunden.
+  - Neuer Bezugsmonat fuer kuenftige Indexanpassungen.
+
+pages:
+  - - title: 1. Nachtrag
+    - subtitle: zum Mietvertrag über Gewerberäume vom 30.08.2021
+    - p: "zwischen der Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt, - Vermieterin - und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster, Marktplatz 5, 00000 Musterstadt, - Mieterin -"
+    - heading: § 1 Mietanpassung
+    - p: "(1) Der Verbraucherpreisindex für Deutschland (Basis 2020 = 100) ist gegenüber dem Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023 gestiegen. Dies entspricht einer Steigerung um 14,0 Prozent."
+    - p: "(2) Die Vermieterin hat mit Schreiben vom 02.10.2023 die Anpassung der Miete nach § 5 des Mietvertrages verlangt."
+    - p: "(3) Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR."
+    - heading: § 2 Neuer Bezugsmonat
+    - p: "Für künftige Anpassungen nach § 5 des Mietvertrages ist der Indexstand des Monats September 2023 maßgeblich."
+    - heading: § 3 Übrige Bestimmungen
+    - p: "Im Übrigen bleibt der Mietvertrag unverändert."
+    - sign:
+        - ["Musterstadt, den 15.11.2023", "Musterstadt, den 15.11.2023"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent: []
+
+fields:
+  amends_doc:
+    value: D04
+    evidence: [{page: 1, quote: "zum Mietvertrag über Gewerberäume vom 30.08.2021"}]
+  signed_on:
+    value: "2023-11-15"
+    evidence: [{page: 1, quote: "Musterstadt, den 15.11.2023"}]
+  effective_from:
+    value: "2024-01-01"
+    evidence: [{page: 1, quote: "Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR."}]
+  changes:
+    value:
+      - {field: rent_net_monthly, value: "2918.40"}
+      - {field: index_clause.base_month, value: "2023-09"}
+    evidence:
+      - {page: 1, quote: "Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR."}
+      - {page: 1, quote: "ist der Indexstand des Monats September 2023 maßgeblich"}

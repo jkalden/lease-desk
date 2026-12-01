@@ -1,0 +1,70 @@
+id: D09
+doc_type: utility_statement
+title: Betriebskostenabrechnung 2024, Gartenweg 7, 1. Obergeschoss links
+render: text
+traps:
+  - Absichtlicher Rechenfehler: Die Positionen ergeben 3.372,00 EUR, die Summe nennt 3.327,00 EUR.
+  - Das ausgewiesene Guthaben (93,00 EUR) folgt aus der falschen Summe; richtig waeren 48,00 EUR.
+  - Guthaben statt Nachzahlung.
+
+pages:
+  - - p: "Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt"
+    - space: 4
+    - p: "Herrn Max Beispiel und Frau Mia Beispiel, Gartenweg 7, 00000 Musterstadt"
+    - space: 4
+    - p: "Musterstadt, den 28.05.2025"
+    - title: Betriebskostenabrechnung 2024
+    - p: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"
+    - p: "Wohnung: Gartenweg 7, 00000 Musterstadt, 1. Obergeschoss links, Mietvertrag vom 12.05.2023"
+    - p: "Ihre Wohnfläche: 78,50 m² von 1.240,00 m² Gesamtwohnfläche. Die Heizkosten werden zu 70 % nach Verbrauch und zu 30 % nach Wohnfläche verteilt."
+    - table:
+        header: ["Kostenart", "Verteilerschlüssel", "Ihr Anteil"]
+        widths: [2, 1.6, 1.2]
+        rows:
+          - ["Grundsteuer", "Wohnfläche", "312,40 EUR"]
+          - ["Wasserversorgung", "Personen", "268,10 EUR"]
+          - ["Entwässerung", "Personen", "241,30 EUR"]
+          - ["Müllbeseitigung", "Personen", "198,60 EUR"]
+          - ["Gebäudereinigung", "Wohnfläche", "176,20 EUR"]
+          - ["Gartenpflege", "Wohnfläche", "121,50 EUR"]
+          - ["Allgemeinstrom", "Wohnfläche", "64,80 EUR"]
+          - ["Sach- und Haftpflichtversicherung", "Wohnfläche", "287,90 EUR"]
+          - ["Hauswart", "Wohnfläche", "371,20 EUR"]
+          - ["Aufzug", "Wohnfläche", "199,60 EUR"]
+          - ["Heizung und Warmwasser", "Verbrauch/Fläche", "1.130,40 EUR"]
+        footer: ["Summe Ihres Anteils", "", "3.327,00 EUR"]
+    - p: "Ihre Vorauszahlungen 2024: 12 x 285,00 EUR = 3.420,00 EUR."
+    - p: "Ergebnis: Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR. Der Betrag wird mit der nächsten Mietzahlung verrechnet."
+    - p: "Einwendungen gegen diese Abrechnung sind innerhalb von zwölf Monaten nach Zugang mitzuteilen."
+
+absent: [total_costs]
+
+fields:
+  relates_to_doc:
+    value: D06
+    evidence: [{page: 1, quote: "Gartenweg 7, 00000 Musterstadt, 1. Obergeschoss links, Mietvertrag vom 12.05.2023"}]
+  period_from:
+    value: "2024-01-01"
+    evidence: [{page: 1, quote: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"}]
+  period_to:
+    value: "2024-12-31"
+    evidence: [{page: 1, quote: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"}]
+  tenant_share:
+    value: "3327.00"
+    note: as stated in the document; the positions add up to 3372.00
+    evidence: [{page: 1, quote: "Summe Ihres Anteils 3.327,00 EUR"}]
+  advance_payments:
+    value: "3420.00"
+    evidence: [{page: 1, quote: "Ihre Vorauszahlungen 2024: 12 x 285,00 EUR = 3.420,00 EUR."}]
+  balance:
+    value: "93.00"
+    note: as stated in the document; with the correct sum it would be 48.00
+    evidence: [{page: 1, quote: "Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR"}]
+  balance_type:
+    value: credit
+    evidence: [{page: 1, quote: "Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR"}]
+
+arithmetic:
+  positions_column: 2
+  expect_consistent: false
+  positions_sum: "3372.00"

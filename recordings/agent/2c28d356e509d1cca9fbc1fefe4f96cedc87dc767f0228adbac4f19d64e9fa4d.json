@@ -1,0 +1,42 @@
+{
+ "purpose": "agent",
+ "label": "Q31:r1",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2c28d356e509d1cca9fbc1fefe4f96cedc87dc767f0228adbac4f19d64e9fa4d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01Eo9nh1XPHM32WGEfqiyfJz",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {},
+    "name": "list_contracts",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Gb6MhaC9gf4UWm7bTUBvvs",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Pkw-Stellplätze Gartenweg 7",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 114,
+   "cache_read": 0,
+   "cache_write": 3122
+  },
+  "request_id": "req_011Chb7cHQqaUmGuSCG9hb8f",
+  "latency_ms": 2285
+ }
+}

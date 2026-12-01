@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q30:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "6c5c41f6a9d6dfaed6d3e22d0a0387da3cd0ebe6871e236718c94c5641de151c",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Unterlagen nennen keinen Indexstand für Juli 2023: Der Mietvertrag D12 verweist nur auf Juli 2023 als Bezugsmonat, und der Nachtrag D10 nennt lediglich die Stände für Oktober 2021 (104,0) und September 2023 (118,6).\",\"citations\":[{\"source\":\"S2\",\"quote\":\"gegenüber dem Stand\\ndes Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent\"},{\"source\":\"S1\",\"quote\":\"Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "CAQS6AUKEAgUGAI4AUIIdGhpbmtpbmcSDHh3kzHNOqX+e916zhoMB6vE4oIdiqyqbbmPIjBminlr46Ia3qfC9Qu8blSVdVmONp5wGsKv/7sNOLP1ULie5E/PWQhbcRmA4hLqDHEqhQWjtKcC1JaD1NEfNEXd/m6MhKADwZCyxnw1ZYSxmPmwoIcVBmA9b0hs0VAqEalsxa/JSmRNBKywhpneMlFWo5KHsCJ1K29dfSeHHHLD5IERysdMNXpjv4QBpCr3HRzTQtODJeOwHfjcIW88rxG0t/WbL+/1EJug5mXxsRZLFRL+orhnokANOyHkKFSD+ZwehRSAoyq2oTFUq55iSCftU3p9Mk5/vKpyXKvZ6TnNA0YP4M+/z7pUt6tvffHYoNWpVmXwrCmdHuBk0EWv+Oc/gJwHFJ4e15s+admGmJaNCGAXapO18O6W0c3a3zJlbT1muAFej791sFayo57MzjtWtRE4SypsSEILgpUK5zgsi+b6KiKQtRBBMp6StKi2tUZQiTQmNUcF+CfPRHErl8H+8ahuzxXhMoBYrAVRsVjEkIfofZrsV3ySvzGPPGGKbdLioQW4DsV9qQIUo8iciYRm/4G8m8bH3oxrWm7SE6nATqm0qdmtooXQG+xIH44bTv8mXtytcQYs4BbH+eAENLkP6Bkokalw6EUFP3X/id+LXhOQmFmNohu4UStG8HBgVGYOR4PqIDWBI7nr9lioRoHe2mpbxW9sIOOxjzADu6OzXo4fNqoxYLv5eWGxKC3YBTgs+2pb39j285ok6CUPyE9sFTlMsPECKSrTuetumcpiZPimKZ8EsCxvjR2QkcXAQTv3MODAiYiya3VJ9IvWlEOPUpYWAbYLQtv5dB7+y6OrUbGQBZAaLOWxMSXQQIdknTvElAJ5ugybKKUv5uyPigL25wQT0IH9/hdhnNn+3VPgsxulTRO62QU1D60hC4pdrD7WX2K7nBZAL5utFvkDlgGG9CyPCmf9HRYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Unterlagen nennen keinen Indexstand für Juli 2023: Der Mietvertrag D12 verweist nur auf Juli 2023 als Bezugsmonat, und der Nachtrag D10 nennt lediglich die Stände für Oktober 2021 (104,0) und September 2023 (118,6).\",\"citations\":[{\"source\":\"S2\",\"quote\":\"gegenüber dem Stand\\ndes Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent\"},{\"source\":\"S1\",\"quote\":\"Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4551,
+   "output_tokens": 349,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAd6twpohGsfWzhThsg",
+  "latency_ms": 4296
+ }
+}

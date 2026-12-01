@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q33:r4",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "43acf8c27accd694153856d3373a53f04cacc1a8b9f97ac7ac74cbabc328bfd9",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS+wkKEAgUGAI4AUIIdGhpbmtpbmcSDLZw7NYMbOXQ2oU3sxoMb2dVPoBs3lhWrWEdIjAG0UbdeKCJp2FP3jHqhnAFFYz7dEwlzTq2lmFYqg7O37uIgWXrzUOEXTysUiZMdyMqmAmHlxDrEW/X6Dkq7x263Dnn2FhrbGpPbtriUfHvXqhpwbjNNGL7QB/s+0g2Tf6svA/2ONMFZ0DNeHXgGChEP7eVh3ONfdDe9toZ1J29OYB67y//dsA7/rs2FxfM1D6v04OOStrd7ghtkqnC5su7vo+OFwxAOPL99h40A5MOAEC+vRaDEu4wOZ8N0tQStrzkoQ44GlyqAioBeG0ZeiFzPvGjzChItmtHCIWKhConMRDAzLJ31tsOcgUMYYFbBmoOqCDZ5JiTbBJ8hyEuGByzfF3ic6CStJUErHpPaQ2Ix88V7AiBf74rutkYqodhh8RMJUwbTpzvsBjVPGy8caFKsbrw5bEN6msRyTFTZOKaszBIFzDF97DupoRiq44I4IKRsEpIG1N2/jl1jaPs3Zx1jmHAHz5JK+Nzb0LCrXaE086cunGAozm5Qx+xLgq9HgzrTmPJw1rri9KJ2j5ZLAYqmqNx1A5niSbPY9Hg36/bkOHiltw00dN+UWcrKZCmN9HQcrdHm2w14zDdj4cSmkBJm+7d1vDIJ8SBdeRJi9hkFQ2IT7OD0Xxmu5J2gtoLqtwEbqXAfUJb5C2pgdrDixVaXwgOgsd4uNlgPnv0sSB+ZU7iOWIqb5IOHglR7x721wgRCtF1TNfNRSHa+h5ukpWkvI+DuuumzAN6JjVcBx8T7HiLW7x6pY++UhFN7Sh/P9MRdyuBT9WvmTYTZ37lcX2Pblu3juBmgl8yRERicc4y9Y4OzOHci1hBDa3GRjWq02i9PZZc2RZD6W92RJftLqXACb9R+i5PKTeDMdhUrUzeHdJivVpG3oR0/mCxbprQbwbpmguG0gOLN4dUH3ClS9f/JGMcZZ2XA9T4x5E6sVqJD5LxMWJHmFHReEUL12Wg0vOlGMP5KmNGGTSTJg4FOg5ObxB48y9begOrmdQG1Wf8OWu0tDgx4y3RD6c2Tm48oSnuhIL1WThR9ZCIvTJsC3/u1I5itLD9/Fm7kzP2671LBPY2SogVsBH8+j2tAIGpk9AUvZOxYugRQYvAcdb+W7g9cHWYSNcZVH502OK5IJGNzjrkw73Z00PIL4e4DxKc9WQUm89dr+lLeGqz3oKHdSDbzS1YMQPnK5sRhLm6FFTybZUUqaf9buk68Sjt24+DKuIGFpFUMv+ndMHAGo6VzcYeEaskh7Ub7UDmJEX8JQav/tTDCXiQzLZ+kmJkZ1GUOfuUpyphZwY2z0qmANizQCn1IspOTBtasu7aNl3zMtTSu+eUwcSHYxQARigqJutFOIndWHsgmdM3hg6Obj4L7pZr8zlG/FF2yM2w7Hzep/UNqf6/VSK7EWkjq3E5N+/wcCmv5+PnqUyULU0yLypD3e6hev9s9odrtg7ZZoL8NHRXEcof1/t63zPqmtdPv7lzlGWpaC8xt02cvSCpkQMvQtSw0gP34njdsy87NInGzH9iyPANLAniPCO0FYrFH4PhhMinTzj7o124drJfW+6qJc0yCaEL9gbQax+fbcShjK0+k5AaiXMaY5lsB8/ah9HlmxD2Ov4DQ9hSWiW1aq/P7PE7+gruokpi0KlRc+QYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_019qxhXNhRzUASJ8Fo5bMXjJ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Indexierung Verbraucherpreisindex Mietanpassung",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 290,
+   "cache_read": 6459,
+   "cache_write": 1870
+  },
+  "request_id": "req_011ChbBBWrFpgj6EU8zrauHA",
+  "latency_ms": 2974
+ }
+}

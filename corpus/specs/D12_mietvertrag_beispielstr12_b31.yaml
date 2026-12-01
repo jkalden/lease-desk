@@ -1,0 +1,108 @@
+id: D12
+doc_type: lease
+title: Gewerbemietvertrag Bueroflaechen Beispielstrasse 12, Einheit B3.1
+render: text
+signed_on: "2023-05-22"
+traps:
+  - Gleiches Haus und gleiche Vermieterin wie D01; Mieterin heisst fast gleich (Kontor Nordlicht Beratung GmbH).
+  - Indexklausel mit automatischer Anpassung, anders als D04 (auf Verlangen).
+
+pages:
+  - - title: Gewerbemietvertrag
+    - subtitle: über Büroflächen
+    - p: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, vertreten durch die Geschäftsführerin Erika Mustermann, - nachfolgend Vermieterin genannt -"
+    - p: "und der Kontor Nordlicht Beratung GmbH, Hafenweg 5, 00000 Musterstadt, vertreten durch die Geschäftsführerin Ida Exempel, - nachfolgend Mieterin genannt -"
+    - heading: § 1 Mietgegenstand
+    - p: "Die Vermieterin vermietet der Mieterin im Gebäude Beispielstraße 12, 00000 Musterstadt, die im 3. Obergeschoss gelegenen Büroräume der Einheit B3.1. Die Mietfläche beträgt 298,70 m²."
+    - heading: § 2 Mietzweck
+    - p: "Die Vermietung erfolgt zum Betrieb eines Büros für Steuer- und Unternehmensberatung."
+    - heading: § 3 Mietzeit und Option
+    - p: "(1) Das Mietverhältnis beginnt am 01.07.2023 und ist fest abgeschlossen bis zum 30.06.2028."
+    - p: "(2) Die Mieterin ist berechtigt, die Mietzeit einmal um fünf Jahre zu verlängern. Die Option ist spätestens sechs Monate vor Ablauf der Mietzeit schriftlich auszuüben."
+    - heading: § 4 Miete
+    - p: "(1) Die monatliche Nettomiete beträgt 4.331,15 EUR. Dies entspricht 14,50 EUR je m² Mietfläche."
+    - p: "(2) Die Vermieterin hat zur Umsatzsteuer optiert. Die Miete versteht sich zuzüglich der gesetzlichen Umsatzsteuer."
+    - heading: § 5 Indexierung
+    - p: "(1) Ändert sich der Verbraucherpreisindex für Deutschland (Basis 2020 = 100) gegenüber dem Stand des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent, so ändert sich die Nettomiete automatisch im gleichen prozentualen Verhältnis, ohne dass es einer Erklärung bedarf."
+    - p: "(2) Die geänderte Miete ist ab dem auf die Indexänderung folgenden Monat zu zahlen. Die Vermieterin teilt der Mieterin die neue Miete schriftlich mit."
+
+  - - heading: § 6 Nebenkosten
+    - p: "Auf die Nebenkosten zahlt die Mieterin eine monatliche Vorauszahlung von 896,10 EUR."
+    - heading: § 7 Mietsicherheit
+    - p: "Die Mieterin stellt eine unbefristete, selbstschuldnerische Bankbürgschaft in Höhe von 12.993,45 EUR."
+    - heading: § 8 Kündigung
+    - p: "Während der festen Mietzeit ist die ordentliche Kündigung ausgeschlossen. Das Recht zur außerordentlichen Kündigung bleibt unberührt."
+    - heading: § 9 Untervermietung
+    - p: "Eine Untervermietung an verbundene Unternehmen der Mieterin ist ohne Zustimmung der Vermieterin zulässig."
+    - heading: § 10 Schlussbestimmungen
+    - p: "Änderungen dieses Vertrages bedürfen der Schriftform. Gerichtsstand ist Musterstadt."
+    - sign:
+        - ["Musterstadt, den 22.05.2023", "Musterstadt, den 22.05.2023"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent:
+  - staffel_steps
+  - renewal_period
+  - notice_period_months
+  - notice_to
+  - notice_statutory
+  - notice_waiver_months
+
+fields:
+  landlord:
+    value: Musterhaus Grundbesitz GmbH & Co. KG
+    evidence: [{page: 1, quote: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG"}]
+  tenant:
+    value: Kontor Nordlicht Beratung GmbH
+    evidence: [{page: 1, quote: "und der Kontor Nordlicht Beratung GmbH, Hafenweg 5, 00000 Musterstadt"}]
+  object_address:
+    value: Beispielstraße 12, 00000 Musterstadt
+    evidence: [{page: 1, quote: "im Gebäude Beispielstraße 12, 00000 Musterstadt, die im 3. Obergeschoss gelegenen Büroräume der Einheit B3.1"}]
+  object_unit:
+    value: B3.1
+    evidence: [{page: 1, quote: "die im 3. Obergeschoss gelegenen Büroräume der Einheit B3.1"}]
+  usage:
+    value: commercial
+    evidence: [{page: 1, quote: "Die Vermietung erfolgt zum Betrieb eines Büros für Steuer- und Unternehmensberatung."}]
+  area_sqm:
+    value: "298.70"
+    evidence: [{page: 1, quote: "Die Mietfläche beträgt 298,70 m²."}]
+  rent_net_monthly:
+    value: "4331.15"
+    evidence: [{page: 1, quote: "Die monatliche Nettomiete beträgt 4.331,15 EUR."}]
+  service_charge_advance:
+    value: "896.10"
+    evidence: [{page: 2, quote: "eine monatliche Vorauszahlung von 896,10 EUR"}]
+  vat_applies:
+    value: true
+    evidence: [{page: 1, quote: "Die Vermieterin hat zur Umsatzsteuer optiert."}]
+  rent_adjustment_type:
+    value: index
+    evidence: [{page: 1, quote: "so ändert sich die Nettomiete automatisch im gleichen prozentualen Verhältnis"}]
+  index_clause:
+    value: {index: "VPI Deutschland 2020=100", base_month: "2023-07", threshold_percent: 10, mode: automatic}
+    evidence:
+      - {page: 1, quote: "gegenüber dem Stand des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent"}
+      - {page: 1, quote: "so ändert sich die Nettomiete automatisch im gleichen prozentualen Verhältnis, ohne dass es einer Erklärung bedarf"}
+  term_start:
+    value: "2023-07-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 01.07.2023 und ist fest abgeschlossen bis zum 30.06.2028."}]
+  term_end:
+    value: "2028-06-30"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 01.07.2023 und ist fest abgeschlossen bis zum 30.06.2028."}]
+  option_count:
+    value: 1
+    evidence: [{page: 1, quote: "die Mietzeit einmal um fünf Jahre zu verlängern"}]
+  option_years:
+    value: 5
+    evidence: [{page: 1, quote: "die Mietzeit einmal um fünf Jahre zu verlängern"}]
+  option_exercise_months:
+    value: 6
+    evidence: [{page: 1, quote: "spätestens sechs Monate vor Ablauf der Mietzeit schriftlich auszuüben"}]
+  deposit_amount:
+    value: "12993.45"
+    evidence: [{page: 2, quote: "Bankbürgschaft in Höhe von 12.993,45 EUR"}]
+  deposit_form:
+    value: bank_guarantee
+    evidence: [{page: 2, quote: "eine unbefristete, selbstschuldnerische Bankbürgschaft"}]

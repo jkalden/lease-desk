@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q24:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "27b6d395f9b5dede06e57d415123488ad352785b57d5f50431c6b31b34aa0c78",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keinen Mietvertrag für die Wohnung Gartenweg 7. Eine Frist ab 05.06.2025 lässt sich ohne Berechnung aus den Quellen nicht bestimmen, daher kann das früheste Ende nicht angegeben werden.\", \"citations\": [], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSvQwKEAgUGAI4AUIIdGhpbmtpbmcSDPluPzjfTE5c+0HuTxoMazuJN+ROWyHmrx2qIjCd+XJlcIr/JoJmqJ22hivsvHyAFVHGbe5f7Bk+3T0tty76JT11z+2zPVFRtgRz584q2gsV+iXnEvlTKlnOjQhR46Q22zx3n1EsmI9CU4EgQfXdO7YVcwLz5+22z2wIH3xUu6wHNQzxuit774xhxLp+m9T6UFv12WbFrpkG0/88oVm1N1b+llE8E3rknYMAaDliGLXA3fWShLkHvvH4TAbzFqaWWXqRUzR3ZadZqoda4Nls05QCGJpnkuKWuUfk8GDYCdejjwYlkTV9r3qvghQgUCgIR7yHjGYK0WzP3EiRB1phIY9+JE316YujY1uQj8cwtfjaDNkG7rF+RCrkirF6GkFOXGbbjhH7fWO/3+xLdAofhYuslhOgDSFHzatmmcKPy5FpRdWK1wRE9E7X+SD8UPWnOjMeB5jcUsQyl2ib/VzpE41vtd716q7FFoSPDTtH7QTkEXrNDNl5m5Uum8A2kq+LT5IltUuB2pkxZiRprY6OtNuwR9V88vsiFv+bGZlOCHiqeQs+vNmt+7/X4nWQzYwfIO6LtLaYCxaEGrOLGfhDvd/8V/IKXz+T3sUw6Ybc8ho0FYZOY+fm+Jcl2HIuR/GbPHh0PfC/JRQmqbDr+qd66QN8eMhGaGc/cymYzLmmGyLjwhzWg4n5MGedtQxRsifFyGV4Hz1KSWEkpwbgx7GdEYumxgXAHEPhcZd6g9ao1v1vftHR8j8IntVZbi4Ic3OWQRF/HgW0UgguCJ9cUZlQ7wfhMHCw8z2W0kBMjeyH7AALBDC3h8cT1iLkof8ms/QZ/7XCgrrhAJGoQTeetuGrM+wjkvULFAFSxcRFdXS2R1Vlaldm4k4UTivFD6rf5zVaBpIE2/gYmp43djW9DRcETmhPmuUBRlsVgj7aCi19v9t3GNESO1jqoJDVeIJxB5gf5fSjDX8ZvW4I5aEuJrACh6blyhQq7lcglpDGNF2XouFHy6Q3DqBIXN+gci+P10TO13pSiB1I0j6uPgmpaxfsMjtF505kVZ1Ihxmb7tfpZdeLKNVmkb59wg47ptQ9he9JN2BMtBE2HjXIxz3uwyvA/WhF2O1jCnM/O89hakRrVlm6p5px+uNqKtEVUCbse5karGNk3XyVMf4U6wdlR696O+SX3ynKIGY2uAJcWKj0bl/wvzfbUiHFjgnq8HAxnNFbrG6XzfTZoSHX5vwxMcQwAtJ2nVdvnfxGaTS3px5KkXfYF3rBCC8SwazLISy/tgjXGHT7pf9PF3zbh2k6A6gIKHLd5S5FDa7yRUq1xpz3WA3BhZvm0EDJanZYtGEqcN4doyRgT3Gdx2y9pZuBjIbCv0v5FqYsA1T+bbWewdS8PFIy535qqRbsOKvk4qaILi74mhBJz+6mZs6zIXWmoLNusPa7pBwtMeCfxw5AQ6kpFgSjFVxVUZAiWd9PzuTEs5vJldKgB1dCuV2BaXUBUF/8obm0UPvrS7txo31cyJu7bD1pJ4PWMKiqpHGpohKz7xlwWJo3elJuyed552GHoL6aL1z9RqHcqDsw2vc1T29/yAeL7U68Jw9d6502yz/yoNOj1z2lWKAYmp3KkL+Wp7qXMyljirTzQxb3EeqyoOU4BD9919Fxhkw2LlelYRLgwtkdPN7q3pqF9fK/jQufLVzNMpDO/c7jtodAnbTGAP51DWLYICGjjhV4Y5962DEbEOs0sHCgq0bI1CcxbkN/tW7D3q1i4nnspjBWKt6SfI9u8jku2eZolqdwGz7cEGD3d4ifJpE+6v/K22LieEd2XqtNWsV9Ziwfxs+Jan6V3mBKzlHL6uXsSXhNUKkbUioR9xiBoV//mreQTUJ7YWmkuZYhSL2VlRY5/AScOxty7jxzPcpLFYXbIENSXG7a5UCiLJb2L8U12gMU90LW90QU0ffIltR6bLAszacy9MI1sTbHDa3sXNbMPYP7415ZBfor9MAFsQB6GX+EV3gssjUE+BlnxEdb1s94pGC5l+M26FUp5UzekEr5Cz3AEUSNEJFXgGK5WzOgUOfVqOzEXOVhuE460augIvrW1YwdHZ6FkuTzWilde6vk/Gg92hl9GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keinen Mietvertrag für die Wohnung Gartenweg 7. Eine Frist ab 05.06.2025 lässt sich ohne Berechnung aus den Quellen nicht bestimmen, daher kann das früheste Ende nicht angegeben werden.\", \"citations\": [], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4661,
+   "output_tokens": 514,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAGY1Dhmd5eXb83tmmr",
+  "latency_ms": 3555
+ }
+}

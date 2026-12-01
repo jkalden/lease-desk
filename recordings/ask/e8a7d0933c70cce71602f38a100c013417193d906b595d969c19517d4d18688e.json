@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q22:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "e8a7d0933c70cce71602f38a100c013417193d906b595d969c19517d4d18688e",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Mietvertrag D05 nennt eine Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit. Den genauen Zugangstermin kann ich nicht berechnen, daher bleibt die Frage offen.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSwQwKEAgUGAI4AUIIdGhpbmtpbmcSDHJkKg3LQhW8AZ327xoMaw3X+D/lBrJQ361kIjBg6EK2315Bn142mmuUcfnn4RmES8+olGud9Sg5C8UuqrbB0tREKbdaYrqnb2Q7sDAq3gsFf2wUltGTEPxvLuMvK/69UAH6ec7nZD8By/d5+jlP4wtbmU3zHnC7ig1e/ikQrXmJVEEjBQYYdelRKNCOtK5eeDEjjPeEMka469mFNN1IGOXfgKpfwNDxYLHHzccRZwHATauXhnMTx9OiL7ea5Ofq4TDEckuqcqNYNJhforS0X1O9j/N5S6NOC9JB/NUvP8+NrHYF4tLmOh5frA0+1e344r2UZa0U5TAsTfivqNAd+ru0KHJSM2WlTKyQycceIihtwokV2/MuVc/mkMyVOncrXPhliQ6srokt8MG8R7BP3ng3CyQbUMK5xSwj5ZU6m0gzUdqnwb9dOulXvME1PUgl789FgtDBQLdJMlYyWpE8pfRRkQHTmpR69xAWx67Oxbz/h4s8jLdQN+jOV8tGyGf1jy33rL7aL+otua0JQkOaiM07cNzp2uPuyyxZeV9ZoByq1dl+hYPZ3OWTnkwxtJc1nSXMuJ+lZwDMTLsDb1camzho7JhQtU3tbSyK2j3Ma+VVoVZRvUyJ4DO2beq8/sxbf3tQbxfrxrTfHd0tqdHdFsw5Pzgpp/s0HGcF0OpobQ2UXpH8lB7a6M8wwfqlPoY23kW2e6EhcrWxXN2h71N7asjPQnBMDH9aO1BOyv92yTkhdRkIRLVbgZKCfaJ0Kdn828NJ3L/mVNrbAa3zhcTeXAGxABZoEL9P/FJBEylaP1r+iWGSdI7taSyis8udBinlV/+vmI32dea+aWhPGtz2lOpI/cMk+pDaZT09ZHeJv6625NRpP14hd/IE8zVrrYc2Xiiz5hBtklPXLxDF4u9igJG37ITqFZ8rG5hAwtr/opZfrlxOOrDOESSNjsV65FAwwG0BHIaS1SrmrMWjaW8Gq7G/6kDP7ssUeYsBJwKTGemViO5IXtSYuSW/Oq6Mw1FRWsQ0t0nZlfPb07kpkvGaELpgCAI6sETLkeUFKCfUd9PvBcCd511drxPSmSZVBr1Yk+PqJrUB7rJFn0cT82eoALLRlJDAWB7lIUQSCvJSjvy78lf377S7L0Qvv6guxDTGlqo2nxLPqVIDdK+X1v2BuzqUFkxoE0/m+NOcKeZS+W3ZxkqUgIJrxq5tix4+CeEbdj+ff7v1RebDsDjsYq9wpigMktSGLgw2c2o2ttn03We57zqwTCo7Qq9A2N98LnmEDLUDTBX0+zKpDvISZb7UvSKwBqopdFoohpPqRDHCD9JLcdYFVxeaWNtpl3HcL9HonAoy4z3OcHoOrUJt8VfXwF65b5AWNbpQv3xmT242CTBGaZjg2JXndpx+2x5P2vUhsJ4JWxTZnBso8skL9fa62c2FF5g0MOocUtX9/xDy51NHmgYYFpqkUiTFW+q2Xy2c/osISeYvmcvdsimfy7CvwxxsT78v6xD+0r/Rz7VxPJHxmkswX3IeDlWaWN1/GPgFYaJoCZ91wQaBjcCuFI8+IfUmvpnNFTmFoqNkrEyKCCTVDpkpJ89HAql3T3XFL4LsDc/lLZTfENchfDBwvohf0/ExbNu9YIE29il9PU29D7KZmDfhddhdLMTHP+6ds8y8GpD5MkMjV57QxaA9deC6uxnMiTtFmCA2xtezuqTScDY2Wn5uEwERJZpUUtgUdMb3h0icToDwrFuwwDZtJCs+IxYe6A1t7WoKqbHh3gBPY3vAVwtNT/69nNeBEUNjeQ2Qt3oB+6eJ/xG3skQOTSqPgK2jqy29OJiwXoBU4u1uwg3XyLc5gAaVF8FJfrCFIpGlRH0jDHhNyFo6Y26GBFpAZKs6qTaf266v3bFb9X01qyPh2XUfJXA6C1xyyJS5xjBPmWK7XAC6jccyR2H1YZ/3jVao9tGpecQNux/elCNSFXEpoSwU6Y5hJ7zsAXM+rGPGO1/EX+fHreUI0bmy9GrTXPhuuetMbKUh56RV0okUBKhyWWXJ5ldAHiQ+NJuSVnMoEeWEXseD+FJu5+SKqQFmh/uYfnH9JB8ppOlsGAx+HrVRBqIXxrUtn8CyXNQdvxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Mietvertrag D05 nennt eine Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit. Den genauen Zugangstermin kann ich nicht berechnen, daher bleibt die Frage offen.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4668,
+   "output_tokens": 562,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAG8GDq3qNVrQj4Z9wX",
+  "latency_ms": 3567
+ }
+}

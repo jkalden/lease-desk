@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q09:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "92fa96583a765a788f1739d49e9afaa231f8c17a2196c6da2bc6734a52cff843",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Frist ergibt sich aus Laufzeit und Kündigungsfrist, eine Datumsberechnung ist hier nicht vorgesehen. Der Mietvertrag nennt das Laufzeitende 31. Dezember 2025 und eine Verlängerung um ein Jahr, sofern rechtzeitig mit sechs Monaten Frist gekündigt wird.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"},{\"source\":\"S1\",\"quote\":\"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "CAQSowoKEAgUGAI4AUIIdGhpbmtpbmcSDESZ+2PgN9qKPCyguhoM/H4LVhG+/7Mz/9bvIjBi5KZ8iPmqZlzU5DMeMGsDh2PQXYH5CtgE0XERg7gbANRjNgCcUvKJvWPQvNS0yWgqwAlSyuyYSQrfESlg609XyG+UNwylv/WrppkT2kIhlojA1eq2UFVn9DzrOzfZDtj+y/K3Km9Lu/OeZkhqW2nSvUEYM9eBxS08JNRrF2D/gCCl9wI2/GVtOJNLueOIUp4BQexrDqx70Fbn+pKqxg/y3UNMm/iDBCFrua2H+q4E0iTBjfuExV/nxXKhhLT+1scsHbZJCnD0+JIP3Us1n4P7VziNcHjNOyYkqxwmlYYk3EicSNrBwWYDkbzDZsIX5Ryn79OLpkEvfjpj5bu/j1yc9wGYkemio/Lnab9mpYS7o8f9SL0sQiKfDcakBNf7vRTf8puodask8uZC3qi3sE1T9RPS5LR1FvQt+WO1/N7G7gIMzRr5a4+go35gd+Yx/71dy712h33x7LrRdRijYRnLRkoI/MS9KH40eHfrFBUgRhrFxrujm/z1S3nfBsSsmHIMAb/pfstoecgbuh/m3N2iZ43SQEa0oRQiwsQQ4af3V26ecCFQ7X96tWs8Wf9SL6JJm+l2Mj8QUuCvoB/NqWn0WkHQk2zFuHMWvnC3Lgxy/xGUb3DvSF9GTCrAWJVaPa0RCFjkB9hsMObE4ACPp5zUgClsMkdzkUb7GBaNqpfkFTTH0jypkwq5fL8SK3BG11feLYtRYUbNLrjn71dR0h/d1WHQ08OrjfYr9Uh01ryhekVR31KhF3a9a9eVF+Hfg366Yu/rR4dBcimMc34q3dfOgTmW4II9xSeVhajGVYunjm7eUknzqgpqPYsCIb81Cr0/KkpEIl+f9mXva+7ryg41PC5sxH50+U6S4NtG72G9GcDg29tQqEXjDSnMHgiDl0h5EbrEud18KSTVLblIIDP6VlGGz+Qy18aopd4Z0i/COouI3+QF9uWQUSqtJKKnL+jGZHHW9lWdNdC7AF1FWCdIDfHVKGucXSSbgxBbkSvVHoGecxy6PKS8/U5rqgjMuxLvA0SnuyE0nUuEbtRxcwLUDqWcFcXRMeA1KV0cAwPDllLm7vPwDeiR2zHI2UA3SmZsn+1sfrr4OO8t0YeReoy4fGucqKnMT9faRDxzGb68XA0eS0u+wFGE6j4oU4TSjoMakiVyuebsMpK4iQYgkpzR+Z+tzVCTdx0fBouKJXPZEZD1IWbFg0rP9oI9O+/d/ZfA/tJardbtwvwFEzDNig856aTqnIv9xygUrWbCWKQMUPk4Njf794aanh8X1b17f19aQMqSw0inNOuUTh421rUDLrW07VWk+geayITcGwzAySr2D5uJpLATtwgEZK1KX4Uhhmywle9NJYyR6mC2e/EONbAvAyPtdNVjgjRTxO3X9QdeccbQj3oYPvYIE+9fwfztEG0rR4FlKZihy7g+DN04FsOiQs9GdrvNHMUrq0g/iBNDi7+RNWMbrXJYePISG0ArmD9DlM7tYb0aYVuogduCSaSE7N/8VkA1mep4IOvyP8WjjbkP+S+e/QZfPwrpt9ywVxAb8NwvGd88H+hyElCfWzwvcVrpBiEagN3LqaCmY5Zh5f3JIwJqxdXtMqh7VyDDtIYB11FgWHAn6DppEgdcIScljv5SqMcFhwiqqO0SkYC8wpS736/tY1PcNuP85kOB2GF57xFBhxTHj3gKj4u/AD88GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Frist ergibt sich aus Laufzeit und Kündigungsfrist, eine Datumsberechnung ist hier nicht vorgesehen. Der Mietvertrag nennt das Laufzeitende 31. Dezember 2025 und eine Verlängerung um ein Jahr, sofern rechtzeitig mit sechs Monaten Frist gekündigt wird.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"},{\"source\":\"S1\",\"quote\":\"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4788,
+   "output_tokens": 556,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbADCJDvjmgkijJLKAT9",
+  "latency_ms": 3577
+ }
+}

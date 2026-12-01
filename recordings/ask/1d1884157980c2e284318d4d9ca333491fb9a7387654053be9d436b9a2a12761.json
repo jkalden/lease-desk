@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q07:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "1d1884157980c2e284318d4d9ca333491fb9a7387654053be9d436b9a2a12761",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Auszug des Mietvertrags über die Büroeinheit B3.1 (D12) enthält keine Regelung zur Mietsicherheit; Seite 2 von 2 fehlt in den Quellen. Die Barkaution aus D11 betrifft eine andere Einheit und kann nicht übertragen werden.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Erfundenes Testdokument (lease-desk) - D12 - Seite 1 von 2\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Der Auszug des Mietvertrags über die Büroeinheit B3.1 (D12) enthält keine Regelung zur Mietsicherheit; Seite 2 von 2 fehlt in den Quellen. Die Barkaution aus D11 betrifft eine andere Einheit und kann nicht übertragen werden.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Erfundenes Testdokument (lease-desk) - D12 - Seite 1 von 2\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4501,
+   "output_tokens": 626,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbACnUkx2RuguPUub38L",
+  "latency_ms": 3844
+ }
+}

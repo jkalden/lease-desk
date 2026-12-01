@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q29:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "a7c34162fa3172ac7523d2d3f199b339c291f9e58048d5304fe8bc5b77d3585e",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keine Telefonnummer der Hausverwaltung der Beispielstraße 12.\", \"citations\": [], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keine Telefonnummer der Hausverwaltung der Beispielstraße 12.\", \"citations\": [], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4784,
+   "output_tokens": 88,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA9DU4mdbJoXCZLf54M",
+  "latency_ms": 1523
+ }
+}

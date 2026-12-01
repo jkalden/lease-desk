@@ -1,0 +1,48 @@
+{
+ "purpose": "agent",
+ "label": "Q23:r5",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "5d1295a6b602203d9431cd95f962a8acae8c4765ae0560f73bd196c103e9090d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS9AkKEAgUGAI4AUIIdGhpbmtpbmcSDAUKLxF3c44J3Q9tCBoMw13aMcmuZJdDtwYyIjDSKqIjtiGB0SL7UKC0bzbXQc+0ayG6KuUV3DiPBkWGwKxjBmF5O8gCwXzOt5IwjTEqkQkeVvnyziciMJEkWOirLXZQhP5nCc7brn0VWV3eEhZKLoVTNTvmT8Ab/gmo0vNErYhBcEcpCsR00PRhlYP/7q29DM1XBnDk7v385CPRXUJvCEIgpbT/BfURgKBgvLipUsLQQbGH6RuNiBzQmkpnTUgDvUJ7QUZMSwy6eu9sCk8dFHQWbfiq5e5JIWOVO85T8x4RI8to6vfyjc8Zc3YJqxwSu68kKfEbO09eqsjCw9E/bdpS6zKuV6bT1sHXBvx1hBuugfEot0LAKZ5kt8G3cMSf0JZZ8J6l76DNkCEnBbf4OrpjPVARZDftWrSZms4kNXy+YcQT7iWd6kJwRn0knbezPTzX59bNdNULB2BvHwaP7QW4JIA+lU6t0zpHSu2qyBy7mUJrXq+WIW5c/EXe8GJ6YTOSlCUb3QIaEMHmPwLb+Sat7qFYyb9dyEDcy/nekVBDOCuUIkCScdmbxwJ//7ZsLV8JfbwWgkkIXT9gg955TBO/YwqS5cvih2onqa+eaore5pJhKDOnPBKPW3Rwc6ZvmTpOn//34OPSn+KfV76Ruj/emN6XfaaitRtaxskoD8i630mGbwD/Yf7qvcjBWnxd93AhlXhiK9qkleHu8owQaShG0YSTKfaGDD1Rtl9V2MsMuIihKTPmdTSshkAcRXppy/id4kBN5ORCaGedhvLKU6zAbp6DslldA78flGh6MEL7mgGNO/mfvx0gt5GxtfIoifc4XiswZwSPjgFWnfRM55LsazXKS5N2pYArMqc+xIkOPCI6HZRnw6jqQXwvzlgFsJQcjO3anFJziIzJc9Po/82g6YRGrlCdA8NY5xrsnWSSEzq8ObmsdTm99QbrK3o+2Ls4fJiBJI1DPlqGl89eN+8OI6npAmcfAlthmMGrIsnBXXqgHnuTcvVJ7UqiX4V25M4DG/3+ec1ehhderElFU97LNI8nzqbun6/qixE6580xNuUeakVg8fAziu226goJn1FsX5jwSv4G0ittP7cWTGOX+H43WwULaUxTe8mj15J0BaZpUJp9CHH/mPk+nohMREARpeny+g+7YArU9jFiWiuA+97h3H/phMAbupITICrMFXdGa2WVUERoNWFPEQObVkdYmkybOrVgN/rOCD2/QSpcxxF+MoTO37pb2Yw+JAMuXN8cvkv0c1nDTMiekKFRjVfWDW/qqEMAZipzEN31lyj45ymO5Ve66jRrm9kF4xZPfHa/8hfpmS3N17y8AIFU9DjZVvtP8OCR7YYXdD4/4i36cPHn+FugfDBhpWt1L6f/B+xbRsMMF6qrm47tHMA2ZgwgHa47y8j2cW4Hs1ayLwxOTtwyrue12NZjl8u30twcTgfmSWhvxJeDTOBO2dZnefYxbZhZ0EQrfueTBRBulJz5XU6Iaxt9r1lT62yzblnGpF9OVhumOISDqvb9kEX70GNiIaU4otndXsUGrIygAMzxz1WlpBsODb7OOaH7RBelCrZuVaRxUNwJcKbcHPHUT+couyqwH+upzfJE2NBP9ntsMCB0OZVy0cLnK7GT79wdomx3ZU+//EMy7SaEhsnahxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01TeQTr7oUR287NT12vGjZ7u",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "rule": "bgb_580a_2",
+     "term_end": null,
+     "months_before": null,
+     "end": null,
+     "months": null,
+     "receipt": "2026-02-10",
+     "notice_to": null,
+     "renewal_years": null,
+     "not_before": null,
+     "party": null,
+     "handover": null,
+     "state": null
+    },
+    "name": "calc_deadline",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 521,
+   "cache_read": 7800,
+   "cache_write": 1466
+  },
+  "request_id": "req_011ChbB5YPMTZhjzvJ6r12Ja",
+  "latency_ms": 3952
+ }
+}

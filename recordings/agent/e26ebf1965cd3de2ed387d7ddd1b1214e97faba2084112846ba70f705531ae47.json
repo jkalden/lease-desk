@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q30:r1",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "e26ebf1965cd3de2ed387d7ddd1b1214e97faba2084112846ba70f705531ae47",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS3gUKEAgUGAI4AUIIdGhpbmtpbmcSDNrFoCHNYT1JFS5EOBoMHkQEmzMYde+hrZvqIjCLUntUSjIo+wm82JJHey8vHnWWl4bom6S3CKe8PTz+0QSEU0U0VpBg+N3dMMqpplgq+wSaRgBG9K61HZbtnqS6eXf0A81Kb5iNC0f7lcOiQ5coKTVSPq5YldSM1is5Vnt1RTmDfPWYZF1mmYdc5deRmi2UhlXajiG557uaEr5oFQAiu0sqdMkhYCgmpr/LGhvMUSUExkFAeLs1SM34N7eVNXcQ6RxwOOHoIEiM8nwrHAeH1T5LYvRlkQ+K4eYPz8w0gZYzFr4iOvVICIN9y46V9mbLfKgIloofnMuA4l4eRiSK0ppnCF3foh4F9iGgXvcihsGw9psB0p7jWkrAjxsL8jGAH8FuToAdaDOekkMcEI4Yixk0p1iIrRK3TzlezrYxjQb77ppgKVyZVtI+VZKonvWA/fsLSwWbi6UvEpDzVeTEvL/k8h+AQh8pLS26PWkxKqfR+b7wNvmmJFRCWxu5B3NbuupMgo7YD8iz+rV4jQFlzQprv/OwaGeTb/7J2DWu+UKzTvlegVqhqoXwHCAufO2fS/1USfvJiXb0S08VKgbDJzKjKVgEmUS4GFgofQNRH8rmksCCn7XlDdKJgyuJYykH4dKwMyFaqObvOxXXZmJqtaR8DOF+kwvwzxGuc1UEgKJaluO1NP6HZ7+upKGsLVPS9UuwNogEsoD9F1g+h8d+4BNkXmeXjjss1zmsVIhUku82Xhgel6W5yC2ID+RmIgFJrUXqJ1PnQ26aRmt5OF6S81MsAFOZwEqrzj1fXwbE67ptAH/yu/U9vGNKEYrsRtWdRqTHF2eL4hblpLBMOFmOcYnX7vTBS+8LiCpMDEUeJX/lI++1Z5Yf9HBjPfsRYqilSjBggBfZdC0inmsGDZmLqiqj/4lmZzWJreJi6/W8Jf7wl5dK+BiCbcgZnhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01Vk14tJqGoDCuw2J5a1QUZr",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Verbraucherpreisindex Juli 2023",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_018w9RTBNNejpyXjBLpAWGkX",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Verbraucherpreisindex Stand Indexwert",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 218,
+   "cache_read": 0,
+   "cache_write": 3116
+  },
+  "request_id": "req_011Chb7brJEtv1mXKnoWi1AX",
+  "latency_ms": 2505
+ }
+}

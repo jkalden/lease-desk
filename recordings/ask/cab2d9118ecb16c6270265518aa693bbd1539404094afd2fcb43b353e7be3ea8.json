@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q30:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "cab2d9118ecb16c6270265518aa693bbd1539404094afd2fcb43b353e7be3ea8",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angaben zum Verbraucherpreisindex im Juli 2023, da keine Quellen gefunden wurden.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Angaben zum Verbraucherpreisindex im Juli 2023, da keine Quellen gefunden wurden.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1148,
+   "output_tokens": 100,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA1HxxbSqX2RbHNaZvK",
+  "latency_ms": 1535
+ }
+}

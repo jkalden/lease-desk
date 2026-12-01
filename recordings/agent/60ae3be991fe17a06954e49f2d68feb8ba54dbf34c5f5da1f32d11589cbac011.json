@@ -1,0 +1,33 @@
+{
+ "purpose": "agent",
+ "label": "Q30:r1",
+ "model": "claude-opus-5-5",
+ "fingerprint": "60ae3be991fe17a06954e49f2d68feb8ba54dbf34c5f5da1f32d11589cbac011",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01UVpG3NvAL1kwBqdNaPQhKi",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Verbraucherpreisindex Juli 2023",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 87,
+   "cache_read": 0,
+   "cache_write": 3116
+  },
+  "request_id": "req_011ChbBbZHGPUkB2KyJqj4EA",
+  "latency_ms": 1442
+ }
+}

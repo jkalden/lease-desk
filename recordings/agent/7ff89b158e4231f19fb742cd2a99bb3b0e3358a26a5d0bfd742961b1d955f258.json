@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q23:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "7ff89b158e4231f19fb742cd2a99bb3b0e3358a26a5d0bfd742961b1d955f258",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS/AUKEAgUGAI4AUIIdGhpbmtpbmcSDEffEr8l/Bw9VdXYsBoMeUo4Op4WXo/+p1zxIjCHVXHgELi5Td3psbHSjU+usDPYpSxAWsS2Hz09/YjCeioFdO8GB3aIB0MuNwgGtyUqmQVK1Px+OAPv46lvZDDG7svjYxV8bsH5r1xBftsJLe0PJ+YaLdQUQIt5uJVWIzcheJtM8OP/y5tmOvU1k2a3DAwY00IlyCRkKiMJekPu7uyS9EjjUqJpITQq9zO3e/1NFXiM0SCxXvrHAZDtwQEKer1I+WatwH3EOZB2cCAT0qOUaXnviQtspChH8Es3UQRzHQBSdbFwD+ybirJhQAYSixwKogFZOM7HIfxDIHDEauOpOjFqaUfY+wnXw+vA29GQOkNLTxWw2AcWTy8wGUk4HxawAcXLIaU46091+N6+czxNAuyPPG94Ms3J4cnTW5/abUb5ZvAsAeWEXOjDXql99yNQ78n3riSTjOHl+ViyWOlQ4qwP9+67zqS1XF6QAnFPDQqljU5I4D6WYZh06DnnJMjD2hhP7m4kOKD0ntTh/q8THas37brYQ++q+gAAiCCTObvBoKRK3p+Ncvyf+Y4/0gEB6TTu+k+pWc0BORlBaP2PO2HUp+NLbvGcBjlCMxVY8Gg179Gxa7b62RSrAewdTsPmFFy3YTgcaWdj876TMJkbhm87My/pUg0P+z3TrUxGWxji7TLlEdjCve2XJhvx0d+/7kQyaluj9hFM/yjYyXQbLq/znHYxHbDBlDlcq7qzLtu6WexVCCk7h0DJhBXE2yBvmP5hS17B/PNrSl3nORqWbmm6rkP9+2vTZ+AmtKk046B8yrK/bRPSVatd186SwWlSkAX/Ve72gOnkG82hzATaPYSKlirGuJaOts4cYwwxbbcB5+yE58WeQndfv6Z7n7V+rgqmuRhccbohwR7jgEzpS1tm0kWQ6uVsfmtavy2xTq1mcdEuB1xKLgiTlbWkmvxPfonsWeb6gZo0BwWGCWI4RJGKVPeZpbcIrRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01LAJzyns2DTDDHZ73rZk2so",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kündigung Mietvertrag Ladenlokal Frist",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01QdEaAN7eowrdVjFN7YHeEW",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 180,
+   "cache_read": 5050,
+   "cache_write": 894
+  },
+  "request_id": "req_011ChbB5DUZmvxN2K6Spz3YL",
+  "latency_ms": 2290
+ }
+}

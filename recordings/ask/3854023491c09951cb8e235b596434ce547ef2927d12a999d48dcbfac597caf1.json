@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q20:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "3854023491c09951cb8e235b596434ce547ef2927d12a999d48dcbfac597caf1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"nein\", \"answer\": \"Nein. Der 1. Nachtrag hat die Staffelerhöhungen ersatzlos gestrichen, und die Nettomiete bleibt bis zum 31.03.2029 unverändert.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos. Die Nettomiete bleibt bis zum 31.03.2029 unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSxgsKEAgUGAI4AUIIdGhpbmtpbmcSDENSNCOa2MtwV7fuRBoMTNofO59FHgVIi4E3IjDPHcaVFcW9ckBfghsEUZaFe0X1zCgtUPv9P1exCxVZbMPX2suaaM8ttVj6O8HIP4Yq4wpJdBsSZ7j57iUMBc5Ru98qZRwbuTP/M/t4kHg+SjnIWIkEKBdLY/Mbvx1RhELs4l42wIQdNCfcSKWI/s86XNFkh9Zthz8zoydl2pGjB90G1JnvwWsTiWfDCbjK47GiNYk03qQCwdF636ZGeSzyaJ/eFmi4Bg54iZW+71iPqoaRYJVJp73Z7Uu936GUr8Vb6t0tRH+ae+g9MJiEwQLF9tvufbT0Ttl459QgWez1B3Z/Av5U66xqhbvutu9s3aMadhqK/pF+I62Dd/oMD46HjUFPzxl/iQ0evu68R5Mb+S+bn1PYeuNjrufAGxp6ymPTfybTHdppplGIsrCGIMWQiykpgzdQ99BoQ/j/jpiAWoRq0VrKvWgammcdyDs08RCfR+38KMSmUXEnJcEdrMPTGznqWG5c0bO06XmoJPn7WT43LiN/BrDB2J04YrNoUJNAj2tDgnfuzxpsgI+R9+7F0D/7VL5P7PIIlAIBJiNRIaga+63qKd93zVYO+kJiNZ3lrDmwbY4shr995tdxw5tHb71MxfILverMUorTYxOsEeB+/DXdqzhhFGVEh3STY1cUcsMqs79IrkrYg638Xjk2rwrtgl2f7eXiVhi8rQMxEdyKM069gYBMhzguXcjl0qzfsgOp+KkSYQLwy/4wne2rXHVmPljzaQ7XhVe5Rf+iZ1VW5QA+AdAR7LXanhQD9TDI0zkZGctlS0CZVxFJOupzKBIWtePee9Y12OdEnepoVGiQiry1BatGkn5KJUIwcToSOJx5gsVi8F3wZk7oIowUUck7EdNfB3/tZg++xdDr4uyYQFbwMQ6S7wLcQB9JFlWIpoP2Nl57b1TFBK5EvwqoUyl8TwhVgkigsf20XUZoxySQPvUkyyXk+SJVAyLituE57SO0HoxRe34e/VEVPqgRiUYzK1GuQ0o9+Oe4BkHrZO7PEDu9tgqtMBsYEqGqNAUGHB2ThvyR0hzGCwEcqXHxNRVx8tXwg4O9Wqun06mJ/e7Q+X7V2jGz3oDWIRTgCxUdOhckvfwKr8n9EYzAmZXumEbcnf0L7sIbKhyxciQr09H3Anq+5xH6xD1HHMlsh+SqI3Dhmxut8slo/1U89wk8XVBQiGZqUwmZ2zOC9cS6XRokugbc+a/rzjlUWYbqCedpR0V1Fo9H9HgsIM/elUysX5c6Xa/iyBGmGoVii6XRNkcjObQb4DO2yl/K0cptRU52DeZO7nYQ/H0I1iMLsAbMdrKc+WNp8/sarAq6A1V9xMZaI7OFfqQelvapoZq29OmHg5cAlvitdh1tX84iiiDwtf2TnpdJGAtMw36LUqAwUkG+GQZkwy/Hp+6cIE+yIBmtuyIe9Ko7Y7svkkb8taKnRv1iEinJkgumpoxbJEYOup6uhWkD9fn5TYEfoW5tC0J/6yTuvoSRhDyCUJtcgl7aE8N/iHFt8DF6skDvkrmnGkgIhMK8cfB+/V1/gzzj3BjvnxgMhDEAgdnsUi9/oPNgGHaQsL+5lt6Gfgel8nypXgGaWwBAGQnaCC2LP3dyXPBPC6ICmwoNdFKczPv1GVS/4gdSM5/S7awhukKO0w496Qu9+Qa5hahyV23avSjFZpjbapVKkXRn+PyOV7gfEvdEW5IPFbOufrdgub2GQdo2gKiXwxnlBZBfBj0vaA9kYE81XVxQ/ay/KKdSugH1RUOjdfk/4w1MSkzdJCBBl69OlE6M2h4OoxhDK0Zd2GVXk28vxshtOBsq+xb+F/gLUC5bO5hvN+61xwl34gCU7ts5+aov59YEHo6tpwi4HxGXe5c0CSnFHY9gkzGhJ/kT9jVzyxwlK4tM7HbvVwnVKeVt63ZYH2qgrxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"nein\", \"answer\": \"Nein. Der 1. Nachtrag hat die Staffelerhöhungen ersatzlos gestrichen, und die Nettomiete bleibt bis zum 31.03.2029 unverändert.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos. Die Nettomiete bleibt bis zum 31.03.2029 unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4727,
+   "output_tokens": 594,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAQ7urmJGteREwjNwat",
+  "latency_ms": 3342
+ }
+}

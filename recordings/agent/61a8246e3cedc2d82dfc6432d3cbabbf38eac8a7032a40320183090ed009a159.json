@@ -1,0 +1,46 @@
+{
+ "purpose": "agent",
+ "label": "Q40:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "61a8246e3cedc2d82dfc6432d3cbabbf38eac8a7032a40320183090ed009a159",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_018f6umBsLGFNxJcCvFT8YJv",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "rent_net_monthly",
+     "as_of": "2021-10-01"
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01H6xXznXgfAknLhSqme2rQ6",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "page": 1
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 176,
+   "cache_read": 4986,
+   "cache_write": 589
+  },
+  "request_id": "req_011ChbBF7a93i57WsUtjSGMk",
+  "latency_ms": 2197
+ }
+}

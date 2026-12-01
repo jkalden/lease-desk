@@ -1,0 +1,65 @@
+{
+ "purpose": "agent",
+ "label": "Q20:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "8adcc1da47df51da419be9ce3bbb4e4cee5b40b1445cc24a1fdeb95b72ee8865",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS4QYKEAgUGAI4AUIIdGhpbmtpbmcSDPuW3deySzyHjRwl1hoME5uiAAH2KLGyP+i0IjDM3nziEKehK3qJIaJ4+fFJnXhbkZSPHPt3rNKXNkk98clLMmCbw2pK8LmdMSzE0m0q/gW/NT5FfWapZ/ggRDRepc4eBilfCetRzeOILQOM/m8GlfEekscIoJ8ejqui4I/WISXFahU6XMupr/U9GSQpCswRJx/md9BKbEdxv2sucSN4EST8JeECHR46srqiMgom6p3JYZPVJ4S7FGXWC1wCD5hb77rJn3kPzi3iCZGKXNYQWtnqDUd9G5XPbbwZXnWV+HTvZ2Bm8EvinzqjaqDNGGjZC0ZRomur9gMq/6eTwPKikV0qTIMCX91QjHNObNGszTa1a4qyRxf2F9TRs4JtqnHhY5NCJ7d3a6eihHstuyHKijEmQwBXZX89KDXXwXpoq4XvtXaUX2jUe7C5OnU5fg85g8os+Lj0WcX5To7zs6mbtF/1cQQXVCNJ7Qi1WCku6Pu5Lb1fSZebGMMGMQwkUd7viZ4Br3qIDjelotpSmekND4TiSg3hGUC3AhDyXbJJCLVESVSsk5y+phlK4XPU+NTggQhTR5hb7qIOkzPehBCNvRdxey3KoYG3q45JfJvUrIuf0KlYiKEzblTkEePKzfNe4M01/1dFJWtlyBqpmK+bYOPGEF7aCHWsaaBlQLn2743Dv8kDOHro/RoLqUq+rLJCJyGzMMv/273Bo5fe7tiqo7mRADLyDuYhRMCoVXaQFKnKzhxNQ1QDbOKcqkXlICS2rAE5ddNndcS2b+T4XW3osHxYsoAKcjtfUIJo+XQCYukmr/G92T4iV6ekiSR8kkZ4qErQFFyxbPel+pjcK07R+t61yGtE/C5UFojxno8pbWzORwjzZl36lUsGo0srtrCUVhLsOZ2XrXdTRa3efOBfttmJuYrrQd1g9Y1wtGsWC/GHrKSrH+o2r3n0zXv+sfwnuJcv5HhZNuv7Okl0ZPORLtjXnXRqlm+cRxVX6JCET9/IQfLgmUUR0q/SFe4PDUQzVt6Sb7QsyTswUy0+CSoHbDPEs2J8Eq1kT8NJCeRZmCJSX4Gvm+KSeAJkHfhaRuHp51qy0JS0q2um2szsm08PG4boLxGaHgRQlffc28q5GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_013TXt2P2WFq56AmFirwesxd",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "rent_adjustment_type",
+     "as_of": "2025-01-01"
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01E21rbWzJpAA9yGRPGrADY1",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "staffel_steps",
+     "as_of": "2025-01-01"
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_017zmRkmysDEYQDS7672hCBp",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D01",
+     "field": "changes",
+     "as_of": "2025-01-01"
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 402,
+   "cache_read": 0,
+   "cache_write": 5063
+  },
+  "request_id": "req_011ChbB2kX29d944vTouo6Ey",
+  "latency_ms": 2952
+ }
+}

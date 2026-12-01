@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q32:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "a7c5afc8e5bd96be27771ae0958716207191caab877422d6134506729a46b149",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSpQYKEAgUGAI4AUIIdGhpbmtpbmcSDNyO4aofL894lGu1BRoMnTippzaYrkfQg8LzIjBXg9IKMaKpEfw4GkFfMO2wFysue0HidWpORUgEcnYOZOpjdUlImVf1+fXU+JjEa3EqwgWM72Fl1g4NR7hV4dOXCbea+2AGIrGWOtoHOt7npupAJ8CCUxjOustpDxvVF6bzcNvgmWFs0ERwO8CtMx+pC6y4ksenVPT7tml2AoI3VUu4F7czbh1o1IcBFBeRiOY1rSb/kQTIV79lJ4jNdMP/9XpqIAb/92gj0hCDpEJrOt8XhLWlOXI2nD8IeOzgwH1jdO7tcTz+jvuPfnZqfmL5mTRNHIVW6+0u0clYs/F/l5zUhGPRdC7OxHgurBUN4Dc38RJ7qZTkrw6ZpHNWk4+E7GH1/9RvtAegPSHde+A3V3CFKyjpwyZYWuUffmdh5spHAb3L+YL1WhrPqQN+LV1SGgUZlLGMnaTNgQOclHTBYcQRtgQD9t267Rm0Yg0OxqqYNYtPn1UpyxUoQuej0Ybtf3m7z1IJlzvJ57gIiLWuFufyVttWRoAuqq+JmqF6rP+wgSvtcBjeDn2CyxFWrAMxuOxqVj59fj1VefBxCTT6bh9kZoMM94RW8KiQVeyE7X0dHZOtsiR8Ydzj9L+qXIP5fMoMX29UzKOAXSP6TRmhHVrsMP9BcNQCmXLHeyu1ldR2MjkW8G9ShFYTtVtAcbzAZWTWeXJHvucgPkeYNTuCseee51TOuKsA7wbDzglARFJotv7jXRgAEhlhtQaRVS3tVlSjZOvRKVqEwXvj/eOVXUGmcXfLgA11kkv6YVaO6RHqOjI7S0Fihu/gYIUXiVktChQx4XMmd2NKbo1ZHXZkg6Tldt8/MKLcf1YCBKeKNsFmxEhRHfZKFhpKohXrudElHUTLawPTTgCW6t7CsSOW6m1H2xNSYXy4Uarn2Mqy8bzSJ42P/GaTx9oN1YuXkBbs6NG8ywhbvlLBcg4qjc/MxFKXu6wWjFU4KNzUBcV9wtKkYTZkKmEGv23cLjNSeI5lT7Pa7Yt8UYrIgkDd2oMuyWRFuavzGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01DmuGwsSaNTV8pTViF27fyY",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "B2.2",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Cde1WgT7ffcc35TnipRthW",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Einheit B2.2 Mieter Vormieter",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 232,
+   "cache_read": 0,
+   "cache_write": 5032
+  },
+  "request_id": "req_011ChbBAThxB5cqhEpAeESog",
+  "latency_ms": 2445
+ }
+}

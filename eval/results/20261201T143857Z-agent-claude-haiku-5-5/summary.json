@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "suite": "agent",
+    "created_at": "2026-12-01T14:38:57Z",
+    "git_commit": "53580df862763f20a8240c4b6667dcf6aee8ad32",
+    "git_dirty": true,
+    "goldset": "goldset-v1",
+    "corpus_manifest_sha256": "8df2d77508814defaf302378e59adb8fc13aa072b3e41cf2ec399d16effe7ee6",
+    "model": "claude-haiku-5-5",
+    "llm_mode": "record",
+    "effort": "medium",
+    "splits": [
+      "dev",
+      "test"
+    ],
+    "embedder": "intfloat/multilingual-e5-small@614241f6",
+    "max_rounds": 8,
+    "prompt_version": "agent-v1",
+    "prices_checked_on": "2026-12-01",
+    "max_usd_run": 0.3,
+    "budget_total_usd": 8.32,
+    "ledger_before_usd": 3.511488,
+    "ledger_after_usd": 3.566822
+  },
+  "agent": {
+    "dev": {
+      "n": 12,
+      "n_answerable": 10,
+      "n_unanswerable": 2,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 12,
+        "n_answerable": 10,
+        "n_unanswerable": 2,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 15,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.7333333333333333
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 3.5833333333333335,
+      "mean_tool_calls": 3.9166666666666665,
+      "tool_errors": 0,
+      "cost_usd": 0.019209,
+      "cost_usd_per_question": 0.001601
+    },
+    "test": {
+      "n": 28,
+      "n_answerable": 23,
+      "n_unanswerable": 5,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 28,
+        "n_answerable": 23,
+        "n_unanswerable": 5,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 42,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.8809523809523809
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 4.035714285714286,
+      "mean_tool_calls": 5.25,
+      "tool_errors": 2,
+      "cost_usd": 0.053325,
+      "cost_usd_per_question": 0.001904
+    },
+    "all": {
+      "n": 40,
+      "n_answerable": 33,
+      "n_unanswerable": 7,
+      "overall_correct": 1.0,
+      "answer_accuracy": 1.0,
+      "false_abstention_rate": 0.0,
+      "correct_abstention_rate": 1.0,
+      "raw": {
+        "n": 40,
+        "n_answerable": 33,
+        "n_unanswerable": 7,
+        "overall_correct": 1.0,
+        "answer_accuracy": 1.0,
+        "false_abstention_rate": 0.0,
+        "correct_abstention_rate": 1.0
+      },
+      "citations": {
+        "n": 57,
+        "verbatim_on_cited_page": 1.0,
+        "cited_page_is_gold": 0.8421052631578947
+      },
+      "by_category": {
+        "A": 1.0,
+        "B": 1.0,
+        "C": 1.0,
+        "D": 1.0,
+        "E": 1.0,
+        "F": 1.0,
+        "G": 1.0,
+        "H": 1.0
+      },
+      "reasons": {},
+      "mean_rounds": 3.9,
+      "mean_tool_calls": 4.85,
+      "tool_errors": 2,
+      "cost_usd": 0.072534,
+      "cost_usd_per_question": 0.001813
+    },
+    "_errors": {},
+    "_live_calls": 115,
+    "_served_models": [
+      "claude-haiku-5-5"
+    ]
+  }
+}

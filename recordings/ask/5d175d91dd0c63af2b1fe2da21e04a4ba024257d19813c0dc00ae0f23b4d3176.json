@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q08:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "5d175d91dd0c63af2b1fe2da21e04a4ba024257d19813c0dc00ae0f23b4d3176",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"785.00\",\"answer\":\"Die monatliche Nettokaltmiete beträgt laut Mietvertrag 785,00 EUR.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Nettokaltmiete beträgt monatlich 785,00 EUR.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"785.00\",\"answer\":\"Die monatliche Nettokaltmiete beträgt laut Mietvertrag 785,00 EUR.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Nettokaltmiete beträgt monatlich 785,00 EUR.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1966,
+   "output_tokens": 128,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9wDwkXs4VHppYphwCp",
+  "latency_ms": 1598
+ }
+}

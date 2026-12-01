@@ -1,0 +1,45 @@
+{
+ "purpose": "agent",
+ "label": "Q29:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "a1bce9e6ee550d313757cf23b8640ad6a6a0922b468eaf2f17a1abe4abb11a0d",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01G9ViGiXAY1iH5Zr4jifjFd",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Telefon",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01XFjz3xuPo16fvqjAHQvmrx",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Hausverwaltung erreichbar Telefonnummer Ansprechpartner",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 169,
+   "cache_read": 3127,
+   "cache_write": 3998
+  },
+  "request_id": "req_011ChbBb2SsYyvEK3A5q6ZBk",
+  "latency_ms": 1884
+ }
+}

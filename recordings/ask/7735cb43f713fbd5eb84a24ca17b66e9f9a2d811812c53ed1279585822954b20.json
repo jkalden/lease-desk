@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q05:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "7735cb43f713fbd5eb84a24ca17b66e9f9a2d811812c53ed1279585822954b20",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2028-06-30\", \"answer\": \"Der Mietvertrag der Kontor Nordlicht Beratung GmbH (D12) ist fest bis zum 30.06.2028 abgeschlossen.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"ist fest abgeschlossen bis zum 30.06.2028.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"2028-06-30\", \"answer\": \"Der Mietvertrag der Kontor Nordlicht Beratung GmbH (D12) ist fest bis zum 30.06.2028 abgeschlossen.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"ist fest abgeschlossen bis zum 30.06.2028.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4726,
+   "output_tokens": 148,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbACP7ptLhSSkk2x1FWw",
+  "latency_ms": 1745
+ }
+}

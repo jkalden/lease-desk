@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q03:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "3ca3a13f7449629df3fc907930257c8e8c9f2c36aec7561a03e2155034dc4bfc",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"384.00\", \"answer\": \"Die Mieterin zahlt laut § 6 Abs. 2 des Mietvertrags D04 eine monatliche Nebenkostenvorauszahlung von 384,00 EUR.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Auf die Nebenkosten zahlt die Mieterin eine monatliche Vorauszahlung von 384,00 EUR\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"384.00\", \"answer\": \"Die Mieterin zahlt laut § 6 Abs. 2 des Mietvertrags D04 eine monatliche Nebenkostenvorauszahlung von 384,00 EUR.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Auf die Nebenkosten zahlt die Mieterin eine monatliche Vorauszahlung von 384,00 EUR\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1815,
+   "output_tokens": 176,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9vWWdFbZT6BEbyesui",
+  "latency_ms": 1808
+ }
+}

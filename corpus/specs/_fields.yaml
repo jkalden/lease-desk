@@ -1,0 +1,53 @@
+# Field schema per document type. Every spec must list each field either under
+# `fields` (with value and evidence) or under `absent` (not in the document).
+#
+# Value conventions:
+#   money       string with two decimals and a dot: "4686.00"
+#   date        ISO string: "2022-04-01"
+#   month       ISO string: "2021-10"
+#   enums       as listed below
+#
+# Evidence: list of {page, quote}. The quote appears verbatim on that page
+# (after whitespace normalization and joining of words hyphenated at a line end).
+
+lease:
+  landlord: string
+  tenant: string
+  object_address: string
+  object_unit: string
+  usage: "enum: commercial | residential"
+  area_sqm: "decimal string, square metres"
+  rent_net_monthly: "money, net rent at contract start"
+  service_charge_advance: "money, monthly advance for operating costs"
+  vat_applies: bool
+  rent_adjustment_type: "enum: none | staffel | index"
+  staffel_steps: "list of {from: date, amount: money}"
+  index_clause: "{index: string, base_month: month, threshold_percent: number, mode: on_request | automatic}"
+  term_start: date
+  term_end: "date, end of the fixed term"
+  renewal_period: "enum: indefinite | 1y"
+  notice_period_months: int
+  notice_to: "enum: month_end | quarter_end | year_end | term_end"
+  notice_statutory: "bool, true when the contract refers to the statutory notice periods"
+  notice_waiver_months: "int, mutual waiver of ordinary notice"
+  option_count: int
+  option_years: int
+  option_exercise_months: "int, months before the end of term"
+  deposit_amount: money
+  deposit_form: "enum: cash | bank_guarantee"
+
+amendment:
+  amends_doc: "doc id"
+  signed_on: date
+  effective_from: date
+  changes: "list of {field, value}; field names from the lease schema"
+
+utility_statement:
+  relates_to_doc: "doc id"
+  period_from: date
+  period_to: date
+  total_costs: "money, costs of the whole building"
+  tenant_share: "money, total charged to the tenant"
+  advance_payments: money
+  balance: money
+  balance_type: "enum: additional_payment | credit"

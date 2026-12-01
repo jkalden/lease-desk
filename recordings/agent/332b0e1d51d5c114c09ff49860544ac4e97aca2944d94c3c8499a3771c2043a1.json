@@ -1,0 +1,48 @@
+{
+ "purpose": "agent",
+ "label": "Q21:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "332b0e1d51d5c114c09ff49860544ac4e97aca2944d94c3c8499a3771c2043a1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSrAcKEAgUGAI4AUIIdGhpbmtpbmcSDEpr8BX2Q8N+grFJ6BoMIC96V0Ci2t5vCew2IjAjP/7keLj7jG6fxE1MgNFeViWJUNSofadQgcski9u50Ik+sO7HEN1kIn+RzlWbIkAqyQbH4q3mTgNV/NAdbqgm11ChgfrGGlr/Nndq6KtD75D1FCSeyWoqkXQ5mlh8fkUkN6I2VFA7HTX26mE0uAyIcxDc1ndNXhFv3fkU9404khynQpchRd3hKTsfxihEx0Ve9+Sz1bMlx6WrnuRtXdA6Ud3u6q9Va7pm0Ft8IZs0y2Ei/q3R6nfxoO3KMCGXotzLNRWp31Yd7o5d9I4RT0ndf6F/3+ouqHgR8erm8VigyBwhm7vn8Hiw91+4NmPDcIl14LU0FCSccU4gLhgXp/Derb7olFH1bV3nBvYFyORb1tpF17jSybURFL7IlpNqOz73/jZnPHMp2rAgQleBXy0RZiVaKQjxD6nRhT+HoKvlKl0GCabLJRHutvPXbECksu7qJTh8LN9CRJ1Ll8X65u7jGjkAMFr7FaPcbyVncVpoWheGrx4ulF6SA4rKkooWBroQaH6gF0Ez6Kosr43apMdJx7HVwoJqJ68za3Zeyx5XegtCTImyth2ECluOZnIepk1L/BdTJjrTo5iFBO2ZV7jk5U+y2+panKgPd1AXifWekYAoevGk+QYeDLFmUAHNTwnS4ZQlg29XoNJAZ329IvL7G1g/gk+G2yj90ygrvrfTZNHM7fW6mZoJMIFwIlNxQLEev6UgafPAeCaqhPO/0NphyZ3ATHUgMJs1azo9+TiJSKG2B46sjJHuP16nQqXUAZqwK/Bv1hGF6i9OChqq6BpkwH1MMdBUtrNgI1+wvtSHQqVqAay/N54l/sZPc4AFr9Go6JrWqu/CvJpNh7YkE3uRCRJ1nRNdRZRAYoXvN8Uu4Ny01WUXXZyV1VJeNh0p5TM38M5Hg8Hp0rna+txtGIElaOrD5Fvx8Kzh2PQ4K6bUx5lpFBHmbgJk6xUf3aI8iF/EcbtExapmAR5cDeSt4PitdViBb3Hw9qJSNCmUPHJUyh8QvBgKPfbqk6UX8G8ylw8UnpQfXPKiShgXc6g9vyJ34vmU1ubARkZBTokcD3b0BmvRl9Xs89GsQgE2lFdkGbrfBRJ2Bm6fQwLXFK0Q3iZyaffo2XvxJiVbIQK6D36C8Ijq9LQevqwmpS58s5fksWmd45Dju8yjdm+NCTwj0FQh2WYPj5DC3FzB4z6bGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01U2xYwt4dt3PX3G33s78u6D",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "rule": "option_exercise",
+     "term_end": "2029-03-31",
+     "months_before": 9,
+     "end": null,
+     "months": null,
+     "receipt": null,
+     "notice_to": null,
+     "renewal_years": null,
+     "not_before": null,
+     "party": null,
+     "handover": null,
+     "state": null
+    },
+    "name": "calc_deadline",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 396,
+   "cache_read": 5021,
+   "cache_write": 952
+  },
+  "request_id": "req_011ChbB3eiJUhXTeQet2aCSa",
+  "latency_ms": 2957
+ }
+}

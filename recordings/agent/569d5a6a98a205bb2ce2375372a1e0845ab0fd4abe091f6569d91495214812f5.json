@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q27:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "569d5a6a98a205bb2ce2375372a1e0845ab0fd4abe091f6569d91495214812f5",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSlAUKEAgUGAI4AUIIdGhpbmtpbmcSDBztpRXq7Vtny0I+yBoMeBIqpVzngSqt3USDIjCAz9IPVupYPt62lnKZov3Z6NKycYKWVv8vlYUOKOsOQVivvylfLqXoeJETRae/MvYqsQR9S2ZP0QJsX05kP4ssFlTwAdC5mCy8Nns6i+kl0AXsIWZap80HQ4lEpQqhn5I1fIV3Mod54ocPoXw5YYcMX18nd01onpXAtLvLPHsJT2FpSGDzPARP+p+OU2zVnh+2UEZnJI+H20nlDRtPBxdI3sJxGzcmaT19NQJ6pA6mUMcgKWuIG2r5vTAGYUcrbih63cXihO33ctRmOrQdINeuNhphhco+6xKz3XaldEzGcrDHnI8gq2u5V7zrL9RRhJY6u+kl8wXZF8KR73LQe4LnfyH2tR84Y46YznbnE/jAQlzZ8mEQQ6udINA8uzyLjJDbV96KisZ/1J/m5jpctLaV/qmLLXpeOsDnY2itRstf5CjBPc1fW9MVV3TXHaWtGTX0WNxjv4sh1aT4jeYcyK6vswPTv8qJotQ1sMM5fQIKNVl3KbkwIohNteO2osPboBSNGHUjHkfkojcBz2Lg/FTMM1BQfLxwu0AOvGuzUIxMxsWE82AutEA32JQtADD358Or2hOvQhhln1ZewtZkiJ74xvcDeIDxtsEggMLC8UCo7rLtGFRy4NhEmO2tPcQh6qJmWyiFDRqcPbYfNefYy8H8Xe3piuxYpy7U9CTv2I8O2kB0uR5TnjVRBXBofxX9cEtI56nhMR2V+7mKmPczAUQk+xW5q6xExgPY1unX+nYJ1iSzxHtiudsxP3UHJpA5pN5DlT5K1Sted56aH93L2Fy2Q863gNE/R64y2bAygHvQsWMk6xkYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01KnDfWaYACz1AXRXF9FbtBq",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Nebenkostenabrechnung 2024 Industriestraße 40 Halle 3",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 121,
+   "cache_read": 3134,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBZhaGwqSCcm1MXKtM9",
+  "latency_ms": 1698
+ }
+}

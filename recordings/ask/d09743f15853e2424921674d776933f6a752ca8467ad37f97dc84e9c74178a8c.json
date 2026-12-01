@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q33:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "d09743f15853e2424921674d776933f6a752ca8467ad37f97dc84e9c74178a8c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D10, D12\", \"answer\": \"D12 enthält in § 5 eine Indexklausel. D10 (1. Nachtrag) verweist auf § 5 des Mietvertrags als Grundlage der Indexanpassung, sodass dort ebenfalls eine Indexklausel besteht; der Hauptvertrag D10 selbst liegt nicht vor.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"§ 5 Indexierung (1) Ändert sich der Verbraucherpreisindex für Deutschland (Basis 2020 = 100)\"}, {\"source\": \"S2\", \"quote\": \"die Anpassung der Miete nach § 5 des Mietvertrages verlangt\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D10, D12\", \"answer\": \"D12 enthält in § 5 eine Indexklausel. D10 (1. Nachtrag) verweist auf § 5 des Mietvertrags als Grundlage der Indexanpassung, sodass dort ebenfalls eine Indexklausel besteht; der Hauptvertrag D10 selbst liegt nicht vor.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"§ 5 Indexierung (1) Ändert sich der Verbraucherpreisindex für Deutschland (Basis 2020 = 100)\"}, {\"source\": \"S2\", \"quote\": \"die Anpassung der Miete nach § 5 des Mietvertrages verlangt\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4262,
+   "output_tokens": 880,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbASjW45svPZWJmfH8i1",
+  "latency_ms": 4689
+ }
+}

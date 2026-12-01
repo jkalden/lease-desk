@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q18:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "6e157483018f471ce2e7369e4b88da2757215b3dee8f435f86f3f23a272e9c5c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2918.40\", \"answer\": \"Ab dem 01.01.2024 beträgt die monatliche Nettomiete 2.918,40 EUR, laut 1. Nachtrag zum Mietvertrag (D10).\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS8AcKEAgUGAI4AUIIdGhpbmtpbmcSDHicGr6IkKwwkTaf6hoMC5QMUXGOiPaUY7nJIjCBW0+D3e0Ew+YSUapodHJ6aqZDGwpnqMdYh9uQfRl5tG/HUyWv0bNXb9OJ2mL/RlEqjQd2vOvUQNKJ5P1WHiyo1H84p0w9/r3DB8Qx6f9Hohc2yiHTdctusCzjgFXIGO98BLAPd1xoYDnWyqxsFJVCqXtoSDomt8oeHOfmdjjTq5mE5CaBKzFfloRYDzNtonbfRDPXZmlLpjHCRhZHLX8/5rJlU+RF64Ykm28iA/FnDcKpIpDroq43ZVZAnE/MetWAth4p3dRUNvxbNK7MTzRmDsuMnhhtrCt0/65LZzT3PfZ7oVQU9UMekQxq2QVAiKjCaV7xxrcroYkE6k3WFhoKbyks37dnQEk6mUfete67XGjQIHX3RGF3ptZ8xbl+OPe74ylyZqKe7tRIMVBT1rh2u4fZU8H0y26IGh0xckJVrbHUrP8PIxzsi20PlxjmMf98488qp2m63nxXtcjvVO85qik3pgneVY+9J5RM8V6wU2KQciQ10MEm1tLOfCrlHb+emNg32wo1gOwmonFNm2dpN/IaVw1j/sVR3sWgA7oEcMKZ/HzgNB2BkBm798Uf+dp3Hd8Y0od2XpiSryxX67jR+74/vkm0YzMEgtx/Mrs8OSDD+R20DtNaeyOQfYSy9KTJ9QPewS9ppgqKKgBFs7BNjsbMmLqhvnBSpv999YGAwYvQ22aZudA7S+PxsCLCegcMAgAf85beM3xSKZftAhuuXzxyvJgNrkdOS0Y6w7Y1YD4Nv8SGu2GkgeSCMMZ6FeiNSiKSB2jd5xufMVlu/QnARMenPC1ki+qQ4ChcI2znkQD8VRqr7n6EKoC6MWcod3zA7J36F6XfwIrbI7akPQSymX2K0i23DHO0nJNycK+AgjwGHRDG2g1fPo5rUgWsrGuSyQV78FwtZfHOHtlnyOJusgWCk5dF/+LSdvYVpGew9GCrqPnB1TZuRn7cCFeHfBHcn+EIdPtzNV7TqcJ/zanonA/3ctOwofi+fs8AreA2NY3byc5rkW/wUKczRQPKvi0x/1IBp9fU2VGGLVhcDt4/sbh6veNagnBFrVCS+kBv1QtSRTr3OELQ1ygu0vOg1PPaW4wU6AGZs4wwr7J/GpDo/Zo5j2aKwK/0LktCsbUkF5GJqpd8t9QSkBiRFERFzj1omqpwqE1bH9+rcdZL/77/giAIHJaFSLYRSIYc+IFWjCcAcEgw2yQd5Aaw/Z/in8QOZZ1Ke5O5QmMUbjG76eNwTn+AcL1mWcnoVOyiGkp/ZHMVDfWM9EtGhtEH3ses5tEYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"2918.40\", \"answer\": \"Ab dem 01.01.2024 beträgt die monatliche Nettomiete 2.918,40 EUR, laut 1. Nachtrag zum Mietvertrag (D10).\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3893,
+   "output_tokens": 379,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAFEeBFd5svNPoXp9j5",
+  "latency_ms": 2624
+ }
+}

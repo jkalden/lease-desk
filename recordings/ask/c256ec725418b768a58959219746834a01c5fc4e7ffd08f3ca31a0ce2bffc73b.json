@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q01:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "c256ec725418b768a58959219746834a01c5fc4e7ffd08f3ca31a0ce2bffc73b",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"36000.00\", \"answer\": \"Die Kaution im Mietvertrag D05 beträgt sechsunddreißigtausend Euro, also 36000.00 Euro.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"36000.00\", \"answer\": \"Die Kaution im Mietvertrag D05 beträgt sechsunddreißigtausend Euro, also 36000.00 Euro.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1711,
+   "output_tokens": 152,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9vFE7hwQiWBVSwxEf7",
+  "latency_ms": 1947
+ }
+}

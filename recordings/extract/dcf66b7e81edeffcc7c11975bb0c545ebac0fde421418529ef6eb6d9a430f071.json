@@ -1,0 +1,25 @@
+{
+ "purpose": "extract",
+ "label": "D03",
+ "model": "claude-opus-5-5",
+ "fingerprint": "dcf66b7e81edeffcc7c11975bb0c545ebac0fde421418529ef6eb6d9a430f071",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Gewerbemietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2024-06-10\",\"quote\":\"Musterstadt, den 10.06.2024 Musterstadt, den 10.06.2024\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-05-01\",\"quote\":\"Dieser Nachtrag wird rückwirkend mit Wirkung zum 01.05.2024 wirksam.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"area_sqm\\\", \\\"value\\\": \\\"361.00\\\"}\",\"quote\":\"(2) Die Mietfläche beträgt damit insgesamt 361,00 m².\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"service_charge_advance\\\", \\\"value\\\": \\\"1083.00\\\"}\",\"quote\":\"01.05.2024 1.083,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Gewerbemietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2024-06-10\",\"quote\":\"Musterstadt, den 10.06.2024 Musterstadt, den 10.06.2024\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-05-01\",\"quote\":\"Dieser Nachtrag wird rückwirkend mit Wirkung zum 01.05.2024 wirksam.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"area_sqm\\\", \\\"value\\\": \\\"361.00\\\"}\",\"quote\":\"(2) Die Mietfläche beträgt damit insgesamt 361,00 m².\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"service_charge_advance\\\", \\\"value\\\": \\\"1083.00\\\"}\",\"quote\":\"01.05.2024 1.083,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3377,
+   "output_tokens": 407,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9k7EdMHBD5HJB4M5Z7",
+  "latency_ms": 3978
+ }
+}

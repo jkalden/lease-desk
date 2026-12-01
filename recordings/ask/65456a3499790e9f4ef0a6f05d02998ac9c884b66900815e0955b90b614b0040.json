@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q02:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "65456a3499790e9f4ef0a6f05d02998ac9c884b66900815e0955b90b614b0040",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"146.00\", \"answer\": \"Die Praxisräume in der Beispielstraße 14 haben laut Mietvertrag D11 eine Mietfläche von 146,00 m².\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Mietfläche von 146,00 m².\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSuAgKEAgUGAI4AUIIdGhpbmtpbmcSDIz0VVpbDGo7znq9QhoMh4Lc2e77GeGId92KIjDdgQwpcHAJzELkVtqAX03ZwisoxCEcndPD5FgBHgvhwOEAzDrHK0BoCOppEsSjiHcq1QcSFrDDiU4WDQw8KeuU6IsDClm5Y3W1r/xLw5KMHM/ynbtuC8vTdSEU852QZLjvDgSaXXeVNR7LQq77yz4HBzxFkcuwApSIbo0UPBYFVF7Y78dCite/rRxZscDeKOPkOBkm6yYpOyuunVwDLSR+WXc9BHmdg/5j9etLVhbSxDtW5wTrKWwq1iBbfSZlCFrpsd2IysDkpJxbk3JEU7VnbsJuT76zDaL+mSw3ZNBrFt3fgUaRGcD6Ix6jtzh6RakkbxVViaKUG0QRksElL/UwhHyec71nW8ElelB7Oh10P6VIzsCBWZv1rNxig7TOran1gw312xwfg3zVyDa6cbQwHhw7nSxrW6n3m2+xZ54jfH+dnq7NqxYlXnyzh6wGAc8yumXNPPRsy9dm6y9cvl0Al1H78x4dv0yFykzZJJWZtE7HECDMLgfUfSUAuAy5/5tir82N8FHoaNq/46tP0cHXpcsVEtZc5Eqxs3omwnjOejNEswgC6PZ+DnhW/HGINHBPLt+5Y37Cr3RU2FkohvxqTgx5j96YcEgZ1+bSohxWkSMxh5TZju7Rh18oxU0lZoaUX3bCUO0zKW3l/xbQWG1PXmfWLPyku5ozfYiUVg1+Wy1GE52tOjwas/AXH8NKOkPI+M8T8rjuiqirYGWjLTzQR9G4toNms8mEM84A2HS5oTqLnTaDaXeYsHG0g38+0TMpk33UVJFAQzrIbxT/+OZVkU+GAMmtzECS8Ubwg+ERziFvFRtNKXFMKgWzd/QOKRTh+FRTAwf7NHmv6+S+4RZN2bQ8mPKvOK1Qi8yLEJjiOgic3EghNEhWBRJzjzAbqh6TnVEov9YOwf7EJNORGa2PxDnal1n444JEOFC6JXHtIe3ccOWcP+i67REvGzYzJiLxcwPXd6f4GVkGS0h75koMIX0yTevSPPIVmjSkwUOLN8tzCXNV7Wj6TxV2PkUhaftFHux8PrlX/2uEhQ9YMF3yVpsTWUqncqMEqzIvErXODgd5ESuVZMiqITUmWmSsdh9HP+tLDKFFikmdb7qYx7GcfSSGCaY1dP7+PrwhG6nrbTbrHA9n1UsRKe/D5HnH5kD7m/Y48fHAcwmd3qH+lDW1KfY8QR7Grv8tb99tvlHPON2IOiVEM6iPk0e0MNpgkg2X2+mbbLlkTz6PJNFpeQXb5TUslvabjKVm9RHIgPW+DuHOACsgc+QrSFc+ileSabTVUY0Qd2nqi4nsOqZ8YfjXlCouFzaaONTKu/yVzukW2XkELn8n37T/51BcnQQY1hFgILBGgFPus0WJ/A65CevwSdFwBSdX+40YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"146.00\", \"answer\": \"Die Praxisräume in der Beispielstraße 14 haben laut Mietvertrag D11 eine Mietfläche von 146,00 m².\", \"citations\": [{\"source\": \"S1\", \"quote\": \"mit einer Mietfläche von 146,00 m².\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4551,
+   "output_tokens": 325,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAL4kzE5KeqJCBTN3Nb",
+  "latency_ms": 2633
+ }
+}

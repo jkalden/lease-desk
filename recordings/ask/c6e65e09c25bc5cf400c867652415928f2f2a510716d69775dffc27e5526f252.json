@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q22:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "c6e65e09c25bc5cf400c867652415928f2f2a510716d69775dffc27e5526f252",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Der Vertrag D05 sieht eine Kündigungsfrist von sechs Monaten zum Ablauf der jeweiligen Mietzeit vor (Mietzeit bis 31.12.2025). Den konkreten spätesten Zugangstermin berechne ich nicht, da hierfür eine Fristberechnung nötig wäre.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\\nMonaten zum Ablauf der jeweiligen Mietzeit gekündigt wird.\"},{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"}],\"needs_calculation\":true,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "signature": "CAQSqgYKEAgUGAI4AUIIdGhpbmtpbmcSDHZ0GC9MpDcX7efxwxoMfMJv5I89Vu1Foh+GIjA+NqsByFC4iXgZ9/MT68SfGzSgHiyolie566ejFeOVTgs6V7RQewULes0ZtOxexOcqxwVd9VTNAjPwlQ6UksmVqu7+IARJedmwTHUFVBZJ1J34LPM3PUzrVpq6ZjWR8QDkDPN+XiE5GNugOD5FnBuLB/7ush4h2RUoWpbxKsFQT/XKeHVOLwx7Bl3mNrptd1Z40R0EDv7Q37JfN8SNxzAjcV/vEkwp3oGLW8XUOnEZdUknUVk+xMOhJ4Lirq+oDQrz7opG9U1qdSWFXhRI4rEYxGUBvL+dco3up6DKk7iD3+UZHgUedqYaZbWm7dN54QuEin7uH0M1kFcw9nbhRD8byI2zOXqKLC6HH8UktfWWtGc1DWwb5dGzH4hftxs7dl4rYKhBCHcgaRxW7awXTRIg4tHl0PH0fR5XjJfFL8l2G/VpC64MpTOTWqEx2yW79TKIwTlqKZ1inuGo9pJxFGEfcfJmaLaDmGF5t30E3d2jz9jjQSxCyff6AYyegpUOGtJ1nGWKC/+DivdcwA3K8zL/gS0AjV6PXkGQQJxQ03frqmFrkxiyoEfEGh2VORz8v3FLtlQbCzPDu5XKUtRfKc0aN90Nt7mSS2HZdAXaD/XrNNOCeLI640rp6/vg9OBYkMkau1rMT/44VAj1nbLNW3JjcXoSa9VuziXz1s3QNgIj8wRk9QIphqaLnzXr7+a4gnooz1zuAj/ZIXT/lBRo8aiUyBeh9nq4NBkMY0dWB5SVKevQPa3X6eC5UbSu7yuz3BTwsV5W65cB2QODk8+7wKCEv9Wj0lDhcEe3Gctn6vJ0WF97GaeH8d7SXnC7RwBQJr8erehYXLuTLjxVPmrp4dDFb/62qKPjjuZAKfOukJzik/VPHWa3ycsxgG5/VV5jACtb+tO7VUsnBX5nK5akPNFC4HiN+6/CdojxKbJmaTGMq6VL/c+ggdcJ11PIYq7yLpFdKcTp3+57/6ba/3G2K7EnnKcXn02Z5j4SOjb8AMRxjZv7yargArh5iMoYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Der Vertrag D05 sieht eine Kündigungsfrist von sechs Monaten zum Ablauf der jeweiligen Mietzeit vor (Mietzeit bis 31.12.2025). Den konkreten spätesten Zugangstermin berechne ich nicht, da hierfür eine Fristberechnung nötig wäre.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\\nMonaten zum Ablauf der jeweiligen Mietzeit gekündigt wird.\"},{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"}],\"needs_calculation\":true,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4668,
+   "output_tokens": 378,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAbEhCUiYZnwQDCcU3n",
+  "latency_ms": 4203
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q24:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "32cfd0c79fdd9ed884254dabadbda698068d4964a782bddf4e30b1d785a13b7c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten die Kündigungsfrist für Wohnraum (gesetzliche Fristen) nicht konkret; das Ende ist eine Fristberechnung, die hier nicht vorgenommen werden darf.\",\"citations\":[{\"source\":\"S3\",\"quote\":\"Im Übrigen gelten für die Kündigung die gesetzlichen Fristen. Die Kündigung bedarf der\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten die Kündigungsfrist für Wohnraum (gesetzliche Fristen) nicht konkret; das Ende ist eine Fristberechnung, die hier nicht vorgenommen werden darf.\",\"citations\":[{\"source\":\"S3\",\"quote\":\"Im Übrigen gelten für die Kündigung die gesetzlichen Fristen. Die Kündigung bedarf der\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4187,
+   "output_tokens": 183,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA8EEvWiZKm1NmyAz6e",
+  "latency_ms": 1891
+ }
+}

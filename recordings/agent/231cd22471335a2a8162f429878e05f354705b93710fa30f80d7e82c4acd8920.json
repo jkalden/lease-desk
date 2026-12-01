@@ -1,0 +1,34 @@
+{
+ "purpose": "agent",
+ "label": "Q14:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "231cd22471335a2a8162f429878e05f354705b93710fa30f80d7e82c4acd8920",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01Nr3XFv2B65La8Lo1L3Cpns",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "field": "landlord",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 97,
+   "cache_read": 3113,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBQV3xsf4pJCGXcuWSh",
+  "latency_ms": 1195
+ }
+}

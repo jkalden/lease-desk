@@ -1,0 +1,47 @@
+{
+ "purpose": "agent",
+ "label": "Q25:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "d76ea62f702080e4652364d6a0197137171e934c850d7ae14975548c0354c261",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01TMN8wFByYqoCbu3mnt9wwH",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "option_exercise_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_016zDZmPpMThKsQqAAMiY3WG",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "term_end",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 195,
+   "cache_read": 3131,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBYXS416Yn6rmEMMLNK",
+  "latency_ms": 2745
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q10:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "8e9581e2b1a674e07d4c5dc23594426e008e3430b381f2d0d78e228ab53893b7",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"438.00\",\"answer\":\"Die Physiotherapie Wellenreiter GmbH zahlt eine monatliche Vorauszahlung von 438,00 EUR auf die umlagefähigen Nebenkosten. Über diese Vorauszahlungen wird jährlich abgerechnet.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Mieterin zahlt auf die umlagefähigen Nebenkosten eine monatliche Vorauszahlung von 438,00\\nEUR.\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"438.00\",\"answer\":\"Die Physiotherapie Wellenreiter GmbH zahlt eine monatliche Vorauszahlung von 438,00 EUR auf die umlagefähigen Nebenkosten. Über diese Vorauszahlungen wird jährlich abgerechnet.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Die Mieterin zahlt auf die umlagefähigen Nebenkosten eine monatliche Vorauszahlung von 438,00\\nEUR.\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4767,
+   "output_tokens": 207,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAXnggVB92wv6Uq6993",
+  "latency_ms": 2683
+ }
+}

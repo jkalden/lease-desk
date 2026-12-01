@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q35:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "19cf66ac6b15e604d315958ebdf003fcb03603f81d4c72bdb7873260fec1ad4c",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Nur der Gewerbemietvertrag D11 (Physiotherapie Praxisräume) ist umsatzsteuerfrei. Die Verträge D04, D12 und D01 haben dagegen zur Umsatzsteuer optiert.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D11\", \"answer\": \"Nur der Gewerbemietvertrag D11 (Physiotherapie Praxisräume) ist umsatzsteuerfrei. Die Verträge D04, D12 und D01 haben dagegen zur Umsatzsteuer optiert.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4945,
+   "output_tokens": 599,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbATDaWQcaZahD3qpmzE",
+  "latency_ms": 3633
+ }
+}

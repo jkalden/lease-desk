@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q11:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "da4508e995ff59b9d56f3439c1bb89245413ad595a50df4d365f6af930b4f8ce",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Regelung zur Mietsicherheit für den Feinkostladen am Marktplatz 5. Der Mietvertrag D04 und der Nachtrag D10 behandeln nur Mietzweck, Mietzeit, Miete und Wertsicherung. Die Kaution von 36.000 Euro in S3 betrifft ein anderes Mietobjekt (Industriestraße 40) und kann hier nicht verwendet werden.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet wird das Ladenlokal im Erdgeschoss des Hauses Marktplatz 5, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Quellen enthalten keine Regelung zur Mietsicherheit für den Feinkostladen am Marktplatz 5. Der Mietvertrag D04 und der Nachtrag D10 behandeln nur Mietzweck, Mietzeit, Miete und Wertsicherung. Die Kaution von 36.000 Euro in S3 betrifft ein anderes Mietobjekt (Industriestraße 40) und kann hier nicht verwendet werden.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet wird das Ladenlokal im Erdgeschoss des Hauses Marktplatz 5, 00000 Musterstadt\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4104,
+   "output_tokens": 838,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAN4pmJcmT9mH2x67ET",
+  "latency_ms": 4875
+ }
+}

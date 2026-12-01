@@ -1,0 +1,51 @@
+id: D02
+doc_type: amendment
+title: 1. Nachtrag zum Gewerbemietvertrag vom 15.02.2022 (Einheit B2.1)
+render: text
+parent: D01
+sequence_no: 1
+traps:
+  - Die Praeambel nennt die bisherige Miete von 4.686,00 EUR; gueltig ist ab 01.04.2023 die neue Miete.
+  - Die Staffel aus D01 entfaellt; wer sie fortschreibt, liegt ab 2024 falsch.
+
+pages:
+  - - title: 1. Nachtrag
+    - subtitle: zum Gewerbemietvertrag vom 15.02.2022
+    - p: "zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, vertreten durch die Geschäftsführerin Erika Mustermann, - Vermieterin -"
+    - p: "und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt, vertreten durch den Geschäftsführer Max Exempel, - Mieterin -"
+    - heading: Präambel
+    - p: "Die Parteien haben am 15.02.2022 einen Mietvertrag über die Büroräume der Einheit B2.1 im Gebäude Beispielstraße 12, 00000 Musterstadt, geschlossen (nachfolgend Mietvertrag). Die Nettomiete beträgt bisher 4.686,00 EUR monatlich. Die Mieterin beabsichtigt, die Mietfläche langfristig zu nutzen. Vor diesem Hintergrund vereinbaren die Parteien Folgendes:"
+    - heading: § 1 Mietzeit
+    - p: "Abweichend von § 3 Absatz 1 des Mietvertrages ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029. Die Verlängerungsoptionen nach § 3 Absatz 2 des Mietvertrages schließen an diesen Zeitpunkt an."
+    - heading: § 2 Miete
+    - p: "(1) Abweichend von § 4 und § 5 des Mietvertrages beträgt die monatliche Nettomiete ab dem 01.04.2023 4.920,30 EUR."
+    - p: "(2) Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos. Die Nettomiete bleibt bis zum 31.03.2029 unverändert."
+    - heading: § 3 Wirksamkeit
+    - p: "Dieser Nachtrag wird mit Wirkung zum 01.04.2023 wirksam. Im Übrigen gelten die Bestimmungen des Mietvertrages unverändert fort."
+    - sign:
+        - ["Musterstadt, den 20.01.2023", "Musterstadt, den 20.01.2023"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent: []
+
+fields:
+  amends_doc:
+    value: D01
+    evidence: [{page: 1, quote: "Die Parteien haben am 15.02.2022 einen Mietvertrag über die Büroräume der Einheit B2.1"}]
+  signed_on:
+    value: "2023-01-20"
+    evidence: [{page: 1, quote: "Musterstadt, den 20.01.2023"}]
+  effective_from:
+    value: "2023-04-01"
+    evidence: [{page: 1, quote: "Dieser Nachtrag wird mit Wirkung zum 01.04.2023 wirksam."}]
+  changes:
+    value:
+      - {field: term_end, value: "2029-03-31"}
+      - {field: rent_net_monthly, value: "4920.30"}
+      - {field: rent_adjustment_type, value: none}
+      - {field: staffel_steps, value: []}
+    evidence:
+      - {page: 1, quote: "ist das Mietverhältnis fest abgeschlossen bis zum 31.03.2029"}
+      - {page: 1, quote: "beträgt die monatliche Nettomiete ab dem 01.04.2023 4.920,30 EUR"}
+      - {page: 1, quote: "Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos."}

@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q40:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2a0136410edb481695cb7b2c5cd57812b35c10364b7fdd3e3f28922ba0241ebc",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"The monthly net rent at the start of the lease was 2560.00 EUR. The first amendment (D10) raised it only from 01.01.2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}, {\"source\": \"S2\", \"quote\": \"die Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSlgkKEAgUGAI4AUIIdGhpbmtpbmcSDG+PNfvkwyffUVuoSRoMTUfn+nj/YmNZdydBIjAHHeACZ68ryusxhk0H0HpcmhaeYsvhQP914nk6/EMwoCIegyeKHejjxQG8CRXfQHUqswjRuZuFCZrkfcrbUhEtW1382U6/FmD7ydYIYi8tN807teNknY7X2PqR2kfsfM0I0B/A1pzwqcsxsh7lNDtG4SBqMf9hgggUxgV6kH3KKohrb5lV1dPZ/C8YKVS3fS+JCVlLKf/bipV7tHGuLDzKwU6UhXNSTpWIP0EYwMWx0EQBquoZHkJX7R1jZuTGVSPKQjzbT88kB3fjEXMZdAPQEjXHMMMpmevxayEXFAw7bpXcCUCKTuf4QmvpKNI61AbRYRKcV1yw/V7LELu6Yz1i6Y4vsjsdVDcKMWtx0IRfAKdR+N/CmsOi41MkSdMvzs8i7ROgZ96AwpEjH9B6sJMxlgA/yhNY8y+W+SyvuhpVv04qD8I/iMvWlbOsCDutFclAoVjkpakkb8Nl2SDU1H0KpdLAyvMmLFsMM9QkRvxZ/ZM26b+v1Tthxi/W9OqfjE80B/hs2nFmgtYNBI0u6aXxmCz9C9CGIjoLqq3Xmfeh43xV+9sBsRPEznPVxFKOZm0IwB+IOOgM5T2om5K9WQNyVfnf/wqpX6GI/LeWOIHJvIZ2/RPJOC9l/1p5Be71x6RskXjeRJeWkY2XupeKKrJKfHvtr/UuZuK3nrn2fM7Z7ohV6/RD+LKSEbjtC1CyNyzdDxyIWoP4jw05Ci38cH47LmlaOgGDMpaRRFh+VHXdGlxQwvkDEr7BWZfDipBMg3Yx7IjNx/9i5RDcorSnZAp8/2F4+0TEW01BKRXz1br00IQMVr0xVJCEmJc7sDJY8Cgc7kqmCLb1tuNyCOVOw9ayDYs0MlYrOTseSosj6SHUW40b4RvVIos1hTIgL7khlDJn8yenyjtBKSgFclGgFi+qKhR2h/zVmbcYnROYtZSu2I59UBVAWegS3WvccB6s6L81r8iEm72kdmphTkmP0gFayWpW3FBgKeyE2kOkntN+SFnrzmT68Rn0L/uUOBDOB7jxPnOxhXy3mrn2LQkH0WroYGocI8ArPOb0qLOY4t5LpzwLrarSWfP9rfzlbsJ9N4TP5YY1jQBljv3Xghwj6Mox07AYpLYMBItH89oBd66prIbzZJdc02jARYykSZLhIsxQhOA6TtlxhgwYU89zKAEoXpLFCFpJymciv1r4lS8Efhhd3wj8s8QgesLv6B5O19dWWRQqIFuTTSDQv9r+AfIqistkDSYnDycIOaEpq2fMpiW2bnmgqWGzKof9o/cNVriboxbtV1owF9gEO65c3tF0U8gXRgKAXvjv1azlzDLOmEKhWj5I46ymKEnhSULyLwmLlEEaGjdIFWRJorFJy9VquBuLs/YIaSUO1fwL/NFZN4wwOLWNuAX2LYoo39zN5tiHyjBhO2hxF3Aw6kp+z2I6r46Hb6hZ8SXyDznycmHpPlblEJ3dbxb8XRNtO2Zn8mIaZSpJGv7PgW81lY26lHWAnul0u91dGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"The monthly net rent at the start of the lease was 2560.00 EUR. The first amendment (D10) raised it only from 01.01.2024.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}, {\"source\": \"S2\", \"quote\": \"die Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4433,
+   "output_tokens": 450,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAUSLjp58ogm7s9PPh6",
+  "latency_ms": 3047
+ }
+}

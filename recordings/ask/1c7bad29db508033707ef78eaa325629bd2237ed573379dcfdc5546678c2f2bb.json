@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q30:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "1c7bad29db508033707ef78eaa325629bd2237ed573379dcfdc5546678c2f2bb",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen nennen den Stand des Verbraucherpreisindex für Juli 2023 nicht. D12 bezieht sich auf diesen Monat als Bezugspunkt, enthält aber keinen Indexwert.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"gegenüber dem Stand des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSlAoKEAgUGAI4AUIIdGhpbmtpbmcSDAcrSyGiYofX/WH1IBoM3gRyeCPdn43bKDffIjB3Foz5Ks1W9Y+kvq3pclYz/OV4ajSeaTJOtQxBwg9RO+MJ57AmfzLsaZWs4LQUcrAqsQkLiXi+9rxiD8OLgmJ0b0ULxZNKmeCAp/Xe9YUm+fqcAvgLb7fhl8hm0qftNp6Us+/Ui4bZMnMP6z0SD0bi1Q6xD2JoeVs8yHS2067t6Sl0cm+GIBr4zthNm7nvOHeLBPhgzMmSdMOU8+jddJ7ZmIyRcIdXwbCaCNgmD0jeIbWbZlTmaUHOu5zMdi0ZCNo8Uret6J4TG6z/ky3I/kY3LGhGR/uuM/9kJD2EHo8M00HYFhYQ858p8ayv+Z7cEeu7gIWzBx2T5jtdoIZYSNaN917/Nj6B3MGspczEUhijxDfeZHZ8aRnoCAJ+Ygn2QndtuL+7/O56CPvzl9nAZiMLZ1Wqdu061KPH1WLdhvh0f8m/GHl9iFb7HoA7XUu2yVvyenQJb1KZGPs6ZBw4xIIiwtmfZP1C62uvRtj5qNIAaGupp09plnooJFmAACuRmQU2qxG+E5zPUKkJTPgwRe/Ix5CSCusg3D+ISdJtrXLN4slTrBCyOrMkVfNq6rKPpcgVboP6b8mhxVOziVMEovBV9sMAtCja4g8QN9Tc/Or8qCxxE5bjQOj1LroOC245F8fjf3NANDCJh2++ytpb9qNoge4BMIu/Q6PW2li1eqiMJoKOROWdlpHonD+h6mrhOmu463AE6qjn5KbHchk0LHmvYTUiORaC4hjWGywz5Ft3ynh4pr0wOT8Euy24GBwFrG8Zko2O32nLoYwQUTMf5/371TGOiSJU013IFbZgR/yxP9ZerFZKohEJb2x9NQdgjJxnfyfrddDl16FllJEJrUxmJuvNzWcotdVdWUMAOg7XHMRxZFHJlaonb7cWJCC6iWBJat9P57O45NNBDytP20IB1A8FxpzayIj+Fv+w5cRb1jfXaXaxxQsG4y7PN2iacojHo03x5EjtJ0ggvQ6nRB6QSOo3PdnBAV3PTQE3Qbmfr25+KsQMAQKpHXrT6jmNfQPfS9Zypp993Y2pvMxdw/6dsVozBvuhmiypgdP1h/jtDXMzcvhjskOq/0dnoqbMpNiLvUJdBUKv/hwWbCungN27rR0ISAQBgcfg72cAPDepiwEe7I5UtBxS4EYgKHCufFojigi/DBdWt98Gh96RhVjeKWSgog/ddFxk1z0aCxBtgJH7wjpcISJlUWcc2OuuLD2zGYyqH9GjzwjV/GhlEzky5JwfI66fS/6AkYCEgF2Ap4K16/+Bu9/iwyd53LrjXgzMUSrkmMG2/SaJLqQPgEWxWvdrpkWYu2XR9Gn+GBIy/2WfYRxx/5bzFVSstB5Z4Fnlp4SCDyIPM8J/lfUxIQOtGYkHW8Yha+7xieGiaCN+hMfbIK3ffPv3ZOFDCRKn8vt0FIpkXNnPYtZ0d1G2LLgS2+vYgbYOZF/i4Zsfef4v0VrYEEAITnZpD5o7kYhrb/eO6rVrmcNMZ2cRzZe5XNgkwn7NhacZ7jlVJwUQAj09eW4JLrWP5qdW8cpUvCvT9XkgPILFxNE4ASIsMU9MsGXm5n0W/hBHcFWCh0Hzvm4YUPqLAW59cqTYeFPf+s5igDGMNNBIZ09JSeqE1B5YADKGb7v8FhAnTXAvF4MtYFjXpDyPV53ifd/N5dqXkiVP/4lZ/tCZGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen nennen den Stand des Verbraucherpreisindex für Juli 2023 nicht. D12 bezieht sich auf diesen Monat als Bezugspunkt, enthält aber keinen Indexwert.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"gegenüber dem Stand des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4504,
+   "output_tokens": 460,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAHh5TWXTdvBXcVTDMg",
+  "latency_ms": 3176
+ }
+}

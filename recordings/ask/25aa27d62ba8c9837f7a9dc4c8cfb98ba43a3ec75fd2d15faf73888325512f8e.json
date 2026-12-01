@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q13:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "25aa27d62ba8c9837f7a9dc4c8cfb98ba43a3ec75fd2d15faf73888325512f8e",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"1235.00\", \"answer\": \"Das Mietobjekt in der Industriestraße 40 umfasst laut Mietvertrag ca. 1.150 m² Hallenfläche und ca. 85 m² Büro- und Sozialfläche, zusammen also ca. 1.235 m².\", \"citations\": [{\"source\": \"S1\", \"quote\": \"bestehend\\naus einer Hallenfläche von ca. 1.150 m² sowie einer Büro- und Sozialfläche von ca. 85 m².\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"1235.00\", \"answer\": \"Das Mietobjekt in der Industriestraße 40 umfasst laut Mietvertrag ca. 1.150 m² Hallenfläche und ca. 85 m² Büro- und Sozialfläche, zusammen also ca. 1.235 m².\", \"citations\": [{\"source\": \"S1\", \"quote\": \"bestehend\\naus einer Hallenfläche von ca. 1.150 m² sowie einer Büro- und Sozialfläche von ca. 85 m².\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4062,
+   "output_tokens": 208,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbANjfcYm6dh5oQusSjP",
+  "latency_ms": 1913
+ }
+}

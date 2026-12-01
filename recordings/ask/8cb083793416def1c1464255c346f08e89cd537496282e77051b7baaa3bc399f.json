@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q34:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "8cb083793416def1c1464255c346f08e89cd537496282e77051b7baaa3bc399f",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"D06, D07\",\"answer\":\"Beide Dokumente, D06 und D07, sind Mietverträge über Wohnraum.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mietvertrag über Wohnraum\"},{\"source\":\"S2\",\"quote\":\"Wohnungsmietvertrag\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"D06, D07\",\"answer\":\"Beide Dokumente, D06 und D07, sind Mietverträge über Wohnraum.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mietvertrag über Wohnraum\"},{\"source\":\"S2\",\"quote\":\"Wohnungsmietvertrag\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2812,
+   "output_tokens": 138,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA1or4DnXc8nPPdNyDQ",
+  "latency_ms": 1672
+ }
+}

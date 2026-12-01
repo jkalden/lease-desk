@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q09:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2c831b700fe7c3d81effb301b62493324a724df8216540bcba111fc96771e995",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Frist ist nur mit einer Berechnung aus der Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit ermittelbar, die nicht ohne Berechnung angegeben wird. Der Vertrag endet laut Quelle am 31. Dezember 2025, bei rechtzeitiger Kündigung wäre das Ende daher zu berechnen.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"},{\"source\":\"S1\",\"quote\":\"wenn es nicht von einer Partei mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird\"}],\"needs_calculation\":true,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "signature": "CAQSnw0KEAgUGAI4AUIIdGhpbmtpbmcSDO9zZ9rvESkq3PPW5xoMxmZRKaCN3M/0y1AOIjCRNrdngXd3I/LJ7CQOmfL8VsxmQWb09ejMgvgr9gdTXD/knuNJ9IU0t9rLwhG0uKIqvAz6S7EixTuJtEbkaexR8VWwfvR0tGJ5f4/caHSKthXCBvkes1JY/OeF/F3br/KeXDo5LUH40jyzDV5y/DLqyJDdgvZRTzC/+ZOwcx2DYCVfpPCRZlH8o6JFmkbZxn1MV4KxXw0tpOTuZY+amkNpd9u2mkVMhDoxKYr8LKAO5ACqgruIzmG9+qHo8yiuLVb1httmBsW+nzjsoXVfuHXVHgYAsk5DI4QOTSFrfHTbnTFcfra2VCT7+6gGmOvi8emNPJNk1L+UkgneKEH885jwJtQ95XX7TNm4wVHXl4iBxQy0ABuhi90ifgdMZLZpkPr+JEoqE4nFsNrPUxCkAxsyvHOWBsXnWpLZxxFn8pCH3/lNu1pttEXj6PoACgQWfVHU+WKwzTI3XYB3cZgOxEV7lO1Iz3Uu/nwfGn0Jtc0juE82CwdAEE8PdaFVTmqfcgCj+jr2ByMCYi+I6bRiVjkkeQn3PZkh9JN+B+18lb0/WEAk85rzIbmkTjvkdvMy6bt7JJfnUAh4lTbKfMGA7dlBMWSAdrLYusLk4gnZeIBXZBfkFfHvEwlvGOVBjya5cRHZM4L1lpsdhtmuhet0g3fzwRBp3CmdNMRaYqDPyHDMvSIF+DwniZ9SW9iSwWjzkpIVpAW1GZ+13CSa1wzuq0JZcFP6iFb347g1eqmnB/tDn79H+A68fiBwz0qssR2tv+Y4fO/BkXo5ZTqeDyW+aglGyRXa1jiikV4WSLEJ0vhNN2x74SvuUMeoGZ+S83cUsvpGhI37LoYloy+Pu1WhZPN2Y6aWOzdYO14j631dFAHi3FVDgmVUgay/80xcsBiEbqZTRap5412IYuNqHHwKdnnT3pmKkb3kwD4I0bjg1PodjKWPipb33x/QDAtp5h+ubS1mwarLBSO6E7zeFibN2vSDN9DnMNkl0uAZGS1UHLHoduQjuQ9Ws3NSzQLDLg9WylWJqnu1ca4Gogw9qdp7ym871MZJzqnUerlV2HAeSRRe8jg8zPmgdAwsh0IaDd61/l1yfGJRzFb3aQ3wahCFjNBndnVN/PsxvdMDZtu2NM5JcJDMMQuz9EkNv6uR/WEpYLXiGvdfxDvx91IvTQKvMDVHfYjB8hKcrcPk35rOZzEinXvkxICig65sgtI3GXIL1FxhyksnC25+vGgsXOQTVwUGjGDyq9UHBrUEr74Dc9dhxxyOnr83yGBnlN9uxSER5wpRO/SkmrYhmYi8TzqIEQmZaK0vYJQEAB0LWWkXtJ4FDbkQuEpGKpWXoEFZEZRql40TOuz4+67ufkP6tNltGnyi+qlKggz/rylz1MwnrF+eyDB9f/EdlyDqqTenP2wx0OU673Fg07+nWra7AZVkzRPNm6Z9fLru9Mg1IjKgG6T+SCjIFW/RTiegmmQvM131JLunT1QPGGSfcPq6f75QiTH/TNVnjd8Ow5LJF9XK6Lf3715aTvH3wVeooqfXNWx4kaCVJ3Xrah8+wB1/OdWBPmzjQmEuEtEFgU5n6+T7Jqp/99H+PgYIlBBl/QrdTJPwCY5l/Dxd6ZJGAsBwJZLDfz8zwkYdlj0+bG8TTvsFYKuM1cPyPRgk+Y/iPEP42jL3ubWzs0Ff5jIjqQsgGPfpgR6jvyfoLHpwglKLc3uUlFAMxMYXI8tolajSDUUTZ0/+OeklpU1DD039qS8wTPqorOXc7/z0PF7a8oIpmWImR3Du0egRWAJCxViY8HNTAOC8q48/tvobi7T0ieNxaU/o9i5AI0VpBF57v1s2+MB96IqSEOe3JqHrhOwXQ2AhSk7INsuugzGBm2EptNY0JF6qspwsn0nhoI3tjj/gTCHdbG19fAFloGTolESrrWDvgNFcAAoOyZkwWBAPHK2FbHKAHXLqZDFrUj5tPUIagxCPbC5LKEPz7/paXC7b4blqNo683vGINrgslR+pZjEZJUf4JGqttN3kRkKZ2dBnvEz8c3TsOWs7oiZUSGHOTbq0aH/5+VT7bHUcbgCjKkSZ9A8FqMcEkP+E1Oywm5y5knD62UD+mrsdUDtcFNrKzaMNi1MIzv8cCIbTiBu54vW3wzGDvGS0m7uZD45dY20sq8Y4WbQ0vP8gLpQVduTvMUH0JqYXAoFQXyV1xlrwWLDcgKb+ABMYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Die Frist ist nur mit einer Berechnung aus der Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit ermittelbar, die nicht ohne Berechnung angegeben wird. Der Vertrag endet laut Quelle am 31. Dezember 2025, bei rechtzeitiger Kündigung wäre das Ende daher zu berechnen.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.\"},{\"source\":\"S1\",\"quote\":\"wenn es nicht von einer Partei mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird\"}],\"needs_calculation\":true,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4121,
+   "output_tokens": 727,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAMV1mta22MJfeZGrg5",
+  "latency_ms": 4236
+ }
+}

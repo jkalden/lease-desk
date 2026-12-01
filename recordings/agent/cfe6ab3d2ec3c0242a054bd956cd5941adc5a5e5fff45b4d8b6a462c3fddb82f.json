@@ -1,0 +1,38 @@
+{
+ "purpose": "agent",
+ "label": "Q35:r4",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "cfe6ab3d2ec3c0242a054bd956cd5941adc5a5e5fff45b4d8b6a462c3fddb82f",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSkgcKEAgUGAI4AUIIdGhpbmtpbmcSDHQcArwtZ1ZwuiwT+BoMVRGnN3PqdjH/DbOeIjAqZiFm+QUjjF/1aLSHjn7JQtbdQuuG6p7ESp4c6rChZCIFT0dvlujNK3ho5sGQhgoqrwa1SjdxZ4jYGlQbQ2iVnfmJJROlEFWatYmHHtkVFpvk3AbTz8553BFB2qVJok2sG0wsVj0kAfdPhmCXOMDCqlYXCePaWhJQtQugoMRYZ2xSx03Qi1YGA407CmE1lQW2W1ELlh2o5jbn9on4eThGiHci6bH7GYQXx6+AmO0WrXkLAe7yEsV5uTQxa6STi0oMSBXkCdb3Cucbxx5VDO/Mj6QE3xLRc4DfLgXhAfG+YJXYoaSi7uPFq921h63qQtMUIef5UDsJorLrI6NCz68qjMc+gEBM6E0/E83rZuF9ztku9Edk+AOxva1INyBTw41Zs0K509K40BnD7DqTrr2DTRYghf4KOrheqOUlSgWvJ5xkOLw/FqjLe3BOI+19xJhn2sigT9WWFR2SwmvAJXIwDuK4ps9P7gZyXA1kRik4j+b/l0rMQC6Baw73/kBDKFN7lYyyHZevEbaHgYUdQdQ42wOByfO0HbQcGpTFes1B15cwRz0qGcaO6ugqtAjG6935mgcN6Q8j7maPey//lPJo2tCog7m3BZ4Cf189AK2XsamkV+Ex/P74hOBxQYjizVr3vv6+JwqQCrHsItWzNmzSD6CsVomGA1lm/anlpPf/KgGfSEsKeZxvOUoDOIg99f+e0J/0DJ22qp7CZJLuvE9AqtqnI2qWsMQKE+EKqaG4COaq+5QY2p6ZvaCNc1gCOV7UEdty9EKOhDtMR+CqeqMsUXyjIeONoRcnkXXtaM7ogY750kBPGTpxYfspLsGvMZwmrf1ufwglGwJr+js76t9WCla+b0ioajP9D1HzS1pGH+kib5D8eZTQP33KKeljzFsqDajTVxhNzGVKWKgVF27NOd8IOx2XyZpsfy+ADAi+WdXl1jz9Gb9nDL0GAXePu09GL47wYljMmhOWh/jwtjeDuH9vWWiKhCIKsA2HOSAg3g6zgmoBeEG2oECSvEfhU4+AwSIkazMyMWD312sdRHZC0scEvw+uoSthhZZfMujT/PHVvo+E4FMlJoT9XX/53crHyVmH1Z4XKx17O7T7Oe11dhAomanRLs5/37d8U5bTrVa+aA7zhHdPmyuuML5ywNP60hgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_018qzYrEMwrGoHDvXEXY61qq",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Umsatzsteuer optiert",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 162,
+   "cache_read": 6271,
+   "cache_write": 1460
+  },
+  "request_id": "req_011ChbBCt9CHsyUUUX7eK8pN",
+  "latency_ms": 2279
+ }
+}

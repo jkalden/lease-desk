@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q27:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "5cbc49128800dc5328d3188301bf23f0c7f37bab376a9c846a54e446e4ff644e",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSzwUKEAgUGAI4AUIIdGhpbmtpbmcSDMG9BhlzY6bh75RbbhoMrTv5pJZzGHz/qFqCIjALMkgK8RdXHkoAMfNkDs+WC01td1CWGcZZErYszSgMGq6S9HXXWYHO7lLi6URXZRUq7AS9vmpvLcIcYyBi0oaDW/P22BHLiBK8aE+7zOONokNpQGbQwY91lObmi69W2uEhNPxCucOEUT+pNIChQG3fYY1ftTeypbwAgijQVEiGEgk24pvyvWq/jY54B0lSsv/U69Dc+NVwiEwpEXm/LutoDgEuvozElbptABzj5slvrQjArPb9TCxW6OizJILqIt1S3T4C6X9ldU0yFFKYhJoMS6dtWE0lWk3Nd8+PCS2WfrNp7umsyocsdFZtk46R96f8ypK8k22Q7df4N5PWWQT6tvDbpZSUSPYVY6sZlQRGYGo1yJC2yoJT/1FEHF9/G8+x+USdGt9audlfj/QOnOZv5/RI9LqoWELReHgxI6pvEUs8Xk8amaEOXdujJ2Pw0pvtoNF9/GDmMrPkoHhJ8eqR1/mr6Yu3PI94YiDo9z2IVOcRHSN1G5ERpfQaUMScx60a3PntmukazwRgyR6zYUbcxXpw+IOTnkpjP7uagZkzH1IXB8AzD8rz4UcnHRP7EFe2AbYFaxrqOBcortIG06l+X7cTK8scK0mGT8SznWFjxoHTn1LwLFCbZ0k2l3KNCH+ZcWfr16b4rM7f+elU/3+D0+MMy3RNq/j26B/fs5DlliRdAF9jo6cXtyKumwPGBLktlwHr4WkUIaBeohnHlW7LpmPJK+LyHdis5NS0hRa8L5VM2ekStgBqxTeqbq9iXTd+d+QvE7yt61gkcfxhjtOZe62S4gHJe8o/SRRhQyoX0Kd47BrN4ZZZKaDXZM6v0aLPZuXC1RWazPdOv+8qFBt9kCjAu6qLJboJ5d4LEsrsip5+fQhx2KtLp0X+4/7QHBgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01MePxRrkTBn2ds1oejbM2mD",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Industriestraße 40 Nebenkostenabrechnung 2024",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01L1vT8xXwWZJDmTBB5jpX1L",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Industriestraße 40",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 209,
+   "cache_read": 0,
+   "cache_write": 5002
+  },
+  "request_id": "req_011ChbB7zCBv8WrUD1ZxdVLN",
+  "latency_ms": 2392
+ }
+}

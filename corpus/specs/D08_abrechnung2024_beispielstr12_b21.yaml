@@ -1,0 +1,74 @@
+id: D08
+doc_type: utility_statement
+title: Nebenkostenabrechnung 2024, Kontor Nordlicht GmbH, Einheiten B2.1 und B2.2
+render: text
+traps:
+  - Viele Betraege auf einer Seite (Gesamtkosten, Anteil, Vorauszahlungen, Saldo).
+  - Vorauszahlungen wechseln im Mai 2024 durch den 2. Nachtrag (D03).
+
+pages:
+  - - p: "Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, abrechnung@musterhaus-grundbesitz.example"
+    - space: 4
+    - p: "Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt"
+    - space: 4
+    - p: "Musterstadt, den 16.06.2025"
+    - title: Nebenkostenabrechnung 2024
+    - p: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"
+    - p: "Mietobjekt: Beispielstraße 12, 00000 Musterstadt, Einheiten B2.1 und B2.2, Mietvertrag vom 15.02.2022 in der Fassung des 1. und 2. Nachtrags"
+    - p: "Umlageschlüssel: Mietfläche, zeitanteilig gewichtet. Anteil der Mieterin im Abrechnungsjahr: 13,74 %."
+    - table:
+        header: ["Kostenart", "Gesamtkosten Objekt", "Anteil Mieterin"]
+        widths: [2.2, 1.4, 1.4]
+        rows:
+          - ["Grundsteuer", "18.420,00 EUR", "2.530,91 EUR"]
+          - ["Gebäudeversicherung", "9.860,00 EUR", "1.354,76 EUR"]
+          - ["Hausmeister", "14.400,00 EUR", "1.978,56 EUR"]
+          - ["Reinigung Gemeinschaftsflächen", "11.250,00 EUR", "1.545,75 EUR"]
+          - ["Müllabfuhr", "6.380,00 EUR", "876,61 EUR"]
+          - ["Wasser und Abwasser", "7.940,00 EUR", "1.090,96 EUR"]
+          - ["Allgemeinstrom", "4.120,00 EUR", "566,09 EUR"]
+          - ["Aufzug Wartung", "5.600,00 EUR", "769,44 EUR"]
+          - ["Winterdienst", "2.310,00 EUR", "317,39 EUR"]
+          - ["Verwaltungskosten", "12.000,00 EUR", "1.648,80 EUR"]
+        footer: ["Summe", "92.280,00 EUR", "12.679,27 EUR"]
+    - p: "Geleistete Vorauszahlungen 2024: 4 x 937,20 EUR (Januar bis April) und 8 x 1.083,00 EUR (Mai bis Dezember) = 12.412,80 EUR."
+    - p: "Ergebnis: Nachzahlung der Mieterin in Höhe von 266,47 EUR."
+    - p: "Bitte überweisen Sie den Nachzahlungsbetrag zuzüglich der gesetzlichen Umsatzsteuer bis zum 31.07.2025."
+
+  - - heading: Erläuterungen
+    - p: "(1) Die Kosten der Verwaltung sind nach § 6 Absatz 1 des Mietvertrages umlagefähig."
+    - p: "(2) Der Anteil der Mieterin ergibt sich aus 312,40 m² für die Monate Januar bis April und 361,00 m² für die Monate Mai bis Dezember, bezogen auf die vermietbare Gesamtfläche des Objekts."
+    - p: "(3) Die Belege können nach vorheriger Terminabsprache in den Räumen der Vermieterin eingesehen werden."
+    - p: "(4) Die monatliche Vorauszahlung bleibt mit 1.083,00 EUR unverändert."
+
+absent: []
+
+fields:
+  relates_to_doc:
+    value: D01
+    evidence: [{page: 1, quote: "Mietvertrag vom 15.02.2022 in der Fassung des 1. und 2. Nachtrags"}]
+  period_from:
+    value: "2024-01-01"
+    evidence: [{page: 1, quote: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"}]
+  period_to:
+    value: "2024-12-31"
+    evidence: [{page: 1, quote: "Abrechnungszeitraum: 01.01.2024 bis 31.12.2024"}]
+  total_costs:
+    value: "92280.00"
+    evidence: [{page: 1, quote: "Summe 92.280,00 EUR 12.679,27 EUR"}]
+  tenant_share:
+    value: "12679.27"
+    evidence: [{page: 1, quote: "Summe 92.280,00 EUR 12.679,27 EUR"}]
+  advance_payments:
+    value: "12412.80"
+    evidence: [{page: 1, quote: "8 x 1.083,00 EUR (Mai bis Dezember) = 12.412,80 EUR"}]
+  balance:
+    value: "266.47"
+    evidence: [{page: 1, quote: "Nachzahlung der Mieterin in Höhe von 266,47 EUR"}]
+  balance_type:
+    value: additional_payment
+    evidence: [{page: 1, quote: "Nachzahlung der Mieterin in Höhe von 266,47 EUR"}]
+
+arithmetic:
+  positions_column: 2
+  expect_consistent: true

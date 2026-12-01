@@ -1,0 +1,47 @@
+{
+ "purpose": "agent",
+ "label": "Q03:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "832cc44ea54ade6a4c6c36f366e2a3dd6df3dd21fa87869d3d752c657c6c10b0",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01JzeFYGyUWMaVoXoq7x1A9r",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "service_charge_advance",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_013J7H2434Ar1Rk2E677eXW7",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D10",
+     "field": "service_charge_advance",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 199,
+   "cache_read": 0,
+   "cache_write": 4997
+  },
+  "request_id": "req_011ChbAsHpuoZz979yRFpMd1",
+  "latency_ms": 2242
+ }
+}

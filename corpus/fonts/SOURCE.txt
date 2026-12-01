@@ -1,0 +1,8 @@
+DejaVuSans.ttf and DejaVu-LICENSE.txt are unmodified files from the DejaVu Fonts 2.37 release.
+They are used only to draw the image-only test document (D10).
+
+Source:  https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.zip
+Zip SHA-256:                7576310b219e04159d35ff61dd4a4ec4cdba4f35c00e002a136f00e96a908b0a
+DejaVuSans.ttf SHA-256:     7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954
+DejaVu-LICENSE.txt SHA-256: 7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93
+Retrieved: 2026-12-01

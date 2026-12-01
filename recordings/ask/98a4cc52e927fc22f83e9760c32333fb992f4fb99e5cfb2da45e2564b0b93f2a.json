@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q27:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "98a4cc52e927fc22f83e9760c32333fb992f4fb99e5cfb2da45e2564b0b93f2a",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Es wurden keine Quellen gefunden, daher liegt keine Nebenkostenabrechnung 2024 für die Lagerhalle in der Industriestraße 40 vor.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Es wurden keine Quellen gefunden, daher liegt keine Nebenkostenabrechnung 2024 für die Lagerhalle in der Industriestraße 40 vor.\",\"citations\":[],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1166,
+   "output_tokens": 110,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9zw9ZwnpUvhJ7n5GgA",
+  "latency_ms": 1597
+ }
+}

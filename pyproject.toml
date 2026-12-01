@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lease-desk"
+version = "0.1.0"
+description = "Reads lease PDFs, extracts terms with verbatim quotes, answers questions with citations, and measures how well it works."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic==2.15.0",
+    "pydantic==2.14.4",
+    "pypdf==7.2.0",
+    "numpy==2.5.5",
+    "sqlite-vec==0.1.9",
+    "Jinja2==3.1.6",
+    "PyYAML==6.0.4",
+    "holidays==0.109",
+    "keyring==25.7.0",
+]
+
+[project.optional-dependencies]
+embed = [
+    "onnxruntime==1.32.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==2.5.0",
+]
+corpus = [
+    "fpdf2==2.9.0",
+]
+test = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+    "lease-desk[corpus]",
+]
+
+[project.scripts]
+lease-desk = "lease_desk.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lease_desk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv", "build", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+# The HTML template and its CSS are easier to read unwrapped.
+"lease_desk/report.py" = ["E501"]

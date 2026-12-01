@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q34:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "3750ec5da5890689d6e114b7eb3d3cfa8279ec0dec36c940ba6bf3ad9fc7255b",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"D06, D07\",\"answer\":\"Wohnraum betreffen die Mietverträge D06 (Gartenweg 7) und D07 (Lindenallee 21); D04 ist ein Gewerbemietvertrag.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mietvertrag über Wohnraum\"},{\"source\":\"S3\",\"quote\":\"Wohnungsmietvertrag\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"D06, D07\",\"answer\":\"Wohnraum betreffen die Mietverträge D06 (Gartenweg 7) und D07 (Lindenallee 21); D04 ist ein Gewerbemietvertrag.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Mietvertrag über Wohnraum\"},{\"source\":\"S3\",\"quote\":\"Wohnungsmietvertrag\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4380,
+   "output_tokens": 169,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAT5d2rqxEn2CosspMA",
+  "latency_ms": 1829
+ }
+}

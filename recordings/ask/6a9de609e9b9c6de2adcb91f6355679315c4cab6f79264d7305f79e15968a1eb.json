@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q24:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "6a9de609e9b9c6de2adcb91f6355679315c4cab6f79264d7305f79e15968a1eb",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Das früheste Ende lässt sich nur mit einer Fristberechnung ermitteln, die ich nicht vornehme. Der Mietvertrag enthält einen Kündigungsverzicht von zwei Jahren ab Vertragsschluss, die gesetzlichen Kündigungsfristen gelten danach.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Parteien verzichten wechselseitig für die Dauer von zwei Jahren ab Vertragsschluss auf ihr Recht zur ordentlichen Kündigung.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS+wgKEAgUGAI4AUIIdGhpbmtpbmcSDP6Mx7KPzd/UTuMuHRoMa4LgirMTkr3xg+9VIjAoWKqXeFcZlFbk2drFgc++qLXWZ7vFs8hd5Sx2Q52wDEl7qAgrsrv1GHwFzrkRfEIqmAiliDgEmAHWyRpWoT4vl4hq9Jd982Lgz8bfaGeHNXqdYEw4jaCZPvI5MyWKn5T5/tF8hvZIcUeel2Tr9h4SEc8NZNrOIBaNBPnHU4ksjIPO8zVnePm0r0Msn2N4fV1u9sxJUtMh/sVQ3YrocgmsvwpzUW1vNvPgxCyjB6KPx4/wFklTq0uUZv/ize7O5QtzcXSX1JxuBkaQFjBcWl9ZyuSlaEVLZY4ehBVcK8f7Nz/1CHEjKJuAjCIPlxHKb8YifuJGWZpKQr7w06+tIYnsJvZcStZ4ZvtaIGgehTBkOJJ9v4bGHnJBtXxhTTe7eZBhqPltmFWbXxmxQgCLkj5fIdLFtHkLbXZ76FwGgalemvtQCu0C4TKTaKj/gZHKJsdiKiJXZZ4VW9aZRJkQGFyww9NxDFTtWE7XuH3ppUuog7IvXMtklh9f7/JZJ2Dk3m8oRexTSauts58J6n2Yib12jnaXWbP05I2ULLN1yJXtFTS3FfYFa5lQ6DeZYDAlAIHSesEEml+oLQn1LTmEsbkBXYPZi0nqkyv6E9MNU8Y9hzZx58vn2gKpAiwm3T3SYQn+BrGeIcgT8/jgsvgoy6BFldZD1xCJuZPLmnj5bNvYgIkainkgLEh2EIAQQcBnziS1Qqm7fAeQ7Q4QAzedCUDPIWxFA/H8D7vPwUxv+QFw+tG5v3etSVfKpI6sGe/VTWwFmVDClRyXoEt5/lRrWBLqc8Wzk5iyfjSa3X+LV0lDxGan9BtbSvga/pUqFp1lKxJa/T0bKdkn6hd7QSeRqwJkS3PebbKYTURcKmGPgc4qkJnRLqOVGeFq1Vp7lhCNi0IvmB0hZCIcbRGYReZw/JdgHeFvff84LLUSKVgjSvWmCSW9X5KZYLhETFrlL810f2iwK+Y0Qmmw/t6IKi5ReKLHbMPotCTGkuvt4+WRcjJC3xY7wRiFBW5v5Wc9QUqSerrIy4Vp0nG+8jDqZ4ezV8H7lgfR12G2CtPOeG/1GQJ4xiLcGDATbKU74Rym+TKAp/reEql8nOsho4+nUwN2bZ0rDyS93r71At8kVpi0vKG1SjgAUftxSNd4x6vv+dNlOEzHYAe2a0yzHs/HIqcTtzoV8lbaRKk1KTj6JIABevR0EFNP73JOM8nBpEt5XWEFC1XfMQIdhPWsPfv6fc1B7EXhhxRb/GMoVHLTmD7D2IkaPwY80Jf392/IE1efDwhEa3UUd3JjQiHr43ILFszXiQrsLzHSyfvZZm/5ZDLvXcPtzSOpdZxzwds/lvLvHrBRn+ReskbD+QkRdVSe3hxCY9ujJTujEMyV/680WnwpUFPC7TIUox+Jz4MXMIhiKvU1ucVT4JzlB4aOGlGur0tATz5Ui0wwAjuhaQmW6YRQlJbaLzAVX55ox8O5WiRaGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Das früheste Ende lässt sich nur mit einer Fristberechnung ermitteln, die ich nicht vornehme. Der Mietvertrag enthält einen Kündigungsverzicht von zwei Jahren ab Vertragsschluss, die gesetzlichen Kündigungsfristen gelten danach.\", \"citations\": [{\"source\": \"S4\", \"quote\": \"Die Parteien verzichten wechselseitig für die Dauer von zwei Jahren ab Vertragsschluss auf ihr Recht zur ordentlichen Kündigung.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4539,
+   "output_tokens": 438,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbARCft1jbXp7cf51nwp",
+  "latency_ms": 2958
+ }
+}

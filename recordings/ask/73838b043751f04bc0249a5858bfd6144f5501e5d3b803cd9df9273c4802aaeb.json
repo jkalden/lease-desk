@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q24:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "73838b043751f04bc0249a5858bfd6144f5501e5d3b803cd9df9273c4802aaeb",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Das Enddatum lässt sich nicht ohne Berechnung aus Kündigungsfristen ermitteln; der Mietvertrag nennt nur einen Kündigungsverzicht von zwei Jahren und die gesetzlichen Fristen, die nicht berechnet werden dürfen.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Eine ordentliche Kündigung ist erstmals zum Ablauf dieses Zeitraums zulässig.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Das Enddatum lässt sich nicht ohne Berechnung aus Kündigungsfristen ermitteln; der Mietvertrag nennt nur einen Kündigungsverzicht von zwei Jahren und die gesetzlichen Fristen, die nicht berechnet werden dürfen.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Eine ordentliche Kündigung ist erstmals zum Ablauf dieses Zeitraums zulässig.\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1993,
+   "output_tokens": 205,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9zTGH5KdLAD5cCL7JD",
+  "latency_ms": 1983
+ }
+}

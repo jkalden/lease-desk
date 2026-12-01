@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q17:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "4e7e1ad5d37c22886be5c13ceed76bca1e95137a731a65bbe3c8dfaceffe545d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2029-03-31\", \"answer\": \"Die feste Mietzeit läuft nach dem 1. Nachtrag bis zum 31.03.2029; der 2. Nachtrag ändert diese Laufzeit nicht.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"fest abgeschlossen bis zum 31.03.2029\"}, {\"source\": \"S4\", \"quote\": \"Im Übrigen bleibt der Mietvertrag in der Fassung des 1. Nachtrags unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"2029-03-31\", \"answer\": \"Die feste Mietzeit läuft nach dem 1. Nachtrag bis zum 31.03.2029; der 2. Nachtrag ändert diese Laufzeit nicht.\", \"citations\": [{\"source\": \"S3\", \"quote\": \"fest abgeschlossen bis zum 31.03.2029\"}, {\"source\": \"S4\", \"quote\": \"Im Übrigen bleibt der Mietvertrag in der Fassung des 1. Nachtrags unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4730,
+   "output_tokens": 606,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAPbktU7Fzm8cqRuHKg",
+  "latency_ms": 3508
+ }
+}

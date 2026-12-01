@@ -1,0 +1,1163 @@
+# Field goldset, derived from corpus/specs by eval/build_fields.py. Do not edit by hand.
+# One entry per (document, field). not_found: true means the document does not contain it.
+- doc: D01
+  field: landlord
+  value: Musterhaus Grundbesitz GmbH & Co. KG
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: tenant
+  value: Kontor Nordlicht GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: object_address
+  value: Beispielstraße 12, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: object_unit
+  value: B2.1
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: usage
+  value: commercial
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: area_sqm
+  value: '312.40'
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: rent_net_monthly
+  value: '4686.00'
+  pages:
+  - 2
+  not_found: false
+- doc: D01
+  field: service_charge_advance
+  value: '937.20'
+  pages:
+  - 3
+  not_found: false
+- doc: D01
+  field: vat_applies
+  value: true
+  pages:
+  - 3
+  not_found: false
+- doc: D01
+  field: rent_adjustment_type
+  value: staffel
+  pages:
+  - 2
+  not_found: false
+- doc: D01
+  field: staffel_steps
+  value:
+  - from: '2023-04-01'
+    amount: '4842.20'
+  - from: '2024-04-01'
+    amount: '4998.40'
+  - from: '2025-04-01'
+    amount: '5154.60'
+  pages:
+  - 2
+  - 3
+  not_found: false
+- doc: D01
+  field: index_clause
+  value: null
+  pages: []
+  not_found: true
+- doc: D01
+  field: term_start
+  value: '2022-04-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: term_end
+  value: '2027-03-31'
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: renewal_period
+  value: indefinite
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: notice_period_months
+  value: 6
+  pages:
+  - 4
+  not_found: false
+- doc: D01
+  field: notice_to
+  value: quarter_end
+  pages:
+  - 4
+  not_found: false
+- doc: D01
+  field: notice_statutory
+  value: null
+  pages: []
+  not_found: true
+- doc: D01
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D01
+  field: option_count
+  value: 2
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: option_years
+  value: 3
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: option_exercise_months
+  value: 9
+  pages:
+  - 1
+  not_found: false
+- doc: D01
+  field: deposit_amount
+  value: '14058.00'
+  pages:
+  - 3
+  not_found: false
+- doc: D01
+  field: deposit_form
+  value: bank_guarantee
+  pages:
+  - 3
+  not_found: false
+- doc: D02
+  field: amends_doc
+  value: D01
+  pages:
+  - 1
+  not_found: false
+- doc: D02
+  field: signed_on
+  value: '2023-01-20'
+  pages:
+  - 1
+  not_found: false
+- doc: D02
+  field: effective_from
+  value: '2023-04-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D02
+  field: changes
+  value:
+  - field: term_end
+    value: '2029-03-31'
+  - field: rent_net_monthly
+    value: '4920.30'
+  - field: rent_adjustment_type
+    value: none
+  - field: staffel_steps
+    value: []
+  pages:
+  - 1
+  not_found: false
+- doc: D03
+  field: amends_doc
+  value: D01
+  pages:
+  - 1
+  not_found: false
+- doc: D03
+  field: signed_on
+  value: '2024-06-10'
+  pages:
+  - 1
+  not_found: false
+- doc: D03
+  field: effective_from
+  value: '2024-05-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D03
+  field: changes
+  value:
+  - field: object_unit
+    value: B2.1, B2.2
+  - field: area_sqm
+    value: '361.00'
+  - field: service_charge_advance
+    value: '1083.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: landlord
+  value: Beispiel Immobilien Verwaltungs GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: tenant
+  value: Feinkost Sonnenblick e.K.
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: object_address
+  value: Marktplatz 5, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: object_unit
+  value: Ladenlokal Erdgeschoss
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: usage
+  value: commercial
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: area_sqm
+  value: '128.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: rent_net_monthly
+  value: '2560.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: service_charge_advance
+  value: '384.00'
+  pages:
+  - 2
+  not_found: false
+- doc: D04
+  field: vat_applies
+  value: true
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: rent_adjustment_type
+  value: index
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: staffel_steps
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: index_clause
+  value:
+    index: VPI Deutschland 2020=100
+    base_month: 2021-10
+    threshold_percent: 5
+    mode: on_request
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: term_start
+  value: '2021-10-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D04
+  field: term_end
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: renewal_period
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: notice_period_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: notice_to
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: notice_statutory
+  value: true
+  pages:
+  - 2
+  not_found: false
+- doc: D04
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: option_count
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: option_years
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: option_exercise_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: deposit_amount
+  value: null
+  pages: []
+  not_found: true
+- doc: D04
+  field: deposit_form
+  value: cash
+  pages:
+  - 2
+  not_found: false
+- doc: D05
+  field: landlord
+  value: Gewerbepark Beispieltal GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: tenant
+  value: Logistik Kranich GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: object_address
+  value: Industriestraße 40, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: object_unit
+  value: Halle 3
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: usage
+  value: commercial
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: area_sqm
+  value: '1235.00'
+  pages:
+  - 1
+  not_found: false
+  derived: sum of 1.150 m² hall and 85 m² office space; the total is not stated
+- doc: D05
+  field: rent_net_monthly
+  value: '12000.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: service_charge_advance
+  value: '2400.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: vat_applies
+  value: true
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: rent_adjustment_type
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: staffel_steps
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: index_clause
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: term_start
+  value: '2023-01-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: term_end
+  value: '2025-12-31'
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: renewal_period
+  value: 1y
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: notice_period_months
+  value: 6
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: notice_to
+  value: term_end
+  pages:
+  - 1
+  not_found: false
+- doc: D05
+  field: notice_statutory
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: option_count
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: option_years
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: option_exercise_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D05
+  field: deposit_amount
+  value: '36000.00'
+  pages:
+  - 2
+  not_found: false
+- doc: D05
+  field: deposit_form
+  value: cash
+  pages:
+  - 2
+  not_found: false
+- doc: D06
+  field: landlord
+  value: Musterhaus Grundbesitz GmbH & Co. KG
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: tenant
+  value: Max Beispiel und Mia Beispiel
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: object_address
+  value: Gartenweg 7, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: object_unit
+  value: 1. Obergeschoss links
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: usage
+  value: residential
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: area_sqm
+  value: '78.50'
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: rent_net_monthly
+  value: '785.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: service_charge_advance
+  value: '285.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: vat_applies
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: rent_adjustment_type
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: staffel_steps
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: index_clause
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: term_start
+  value: '2023-07-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: term_end
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: renewal_period
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: notice_period_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: notice_to
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: notice_statutory
+  value: true
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: notice_waiver_months
+  value: 24
+  pages:
+  - 1
+  not_found: false
+- doc: D06
+  field: option_count
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: option_years
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: option_exercise_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D06
+  field: deposit_amount
+  value: '2355.00'
+  pages:
+  - 2
+  not_found: false
+- doc: D06
+  field: deposit_form
+  value: cash
+  pages:
+  - 2
+  not_found: false
+- doc: D07
+  field: landlord
+  value: Beispiel Immobilien Verwaltungs GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: tenant
+  value: Jonas Exempel
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: object_address
+  value: Lindenallee 21, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: object_unit
+  value: Dachgeschoss rechts
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: usage
+  value: residential
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: area_sqm
+  value: '54.20'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: rent_net_monthly
+  value: '650.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: service_charge_advance
+  value: '160.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: vat_applies
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: rent_adjustment_type
+  value: staffel
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: staffel_steps
+  value:
+  - from: '2025-03-01'
+    amount: '680.00'
+  - from: '2026-03-01'
+    amount: '710.00'
+  - from: '2027-03-01'
+    amount: '740.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: index_clause
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: term_start
+  value: '2024-03-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: term_end
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: renewal_period
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: notice_period_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: notice_to
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: notice_statutory
+  value: true
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: option_count
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: option_years
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: option_exercise_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D07
+  field: deposit_amount
+  value: '1950.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D07
+  field: deposit_form
+  value: cash
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: relates_to_doc
+  value: D01
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: period_from
+  value: '2024-01-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: period_to
+  value: '2024-12-31'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: total_costs
+  value: '92280.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: tenant_share
+  value: '12679.27'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: advance_payments
+  value: '12412.80'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: balance
+  value: '266.47'
+  pages:
+  - 1
+  not_found: false
+- doc: D08
+  field: balance_type
+  value: additional_payment
+  pages:
+  - 1
+  not_found: false
+- doc: D09
+  field: relates_to_doc
+  value: D06
+  pages:
+  - 1
+  not_found: false
+- doc: D09
+  field: period_from
+  value: '2024-01-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D09
+  field: period_to
+  value: '2024-12-31'
+  pages:
+  - 1
+  not_found: false
+- doc: D09
+  field: total_costs
+  value: null
+  pages: []
+  not_found: true
+- doc: D09
+  field: tenant_share
+  value: '3327.00'
+  pages:
+  - 1
+  not_found: false
+  note: as stated in the document; the positions add up to 3372.00
+- doc: D09
+  field: advance_payments
+  value: '3420.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D09
+  field: balance
+  value: '93.00'
+  pages:
+  - 1
+  not_found: false
+  note: as stated in the document; with the correct sum it would be 48.00
+- doc: D09
+  field: balance_type
+  value: credit
+  pages:
+  - 1
+  not_found: false
+- doc: D10
+  field: amends_doc
+  value: D04
+  pages:
+  - 1
+  not_found: false
+- doc: D10
+  field: signed_on
+  value: '2023-11-15'
+  pages:
+  - 1
+  not_found: false
+- doc: D10
+  field: effective_from
+  value: '2024-01-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D10
+  field: changes
+  value:
+  - field: rent_net_monthly
+    value: '2918.40'
+  - field: index_clause.base_month
+    value: 2023-09
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: landlord
+  value: Musterhaus Grundbesitz GmbH & Co. KG
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: tenant
+  value: Physiotherapie Wellenreiter GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: object_address
+  value: Beispielstraße 14, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: object_unit
+  value: Erdgeschoss rechts
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: usage
+  value: commercial
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: area_sqm
+  value: '146.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: rent_net_monthly
+  value: '2336.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: service_charge_advance
+  value: '438.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: vat_applies
+  value: false
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: rent_adjustment_type
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: staffel_steps
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: index_clause
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: term_start
+  value: '2024-01-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: term_end
+  value: '2033-12-31'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: renewal_period
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: notice_period_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: notice_to
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: notice_statutory
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D11
+  field: option_count
+  value: 1
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: option_years
+  value: 5
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: option_exercise_months
+  value: 12
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: deposit_amount
+  value: '7008.00'
+  pages:
+  - 1
+  not_found: false
+- doc: D11
+  field: deposit_form
+  value: cash
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: landlord
+  value: Musterhaus Grundbesitz GmbH & Co. KG
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: tenant
+  value: Kontor Nordlicht Beratung GmbH
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: object_address
+  value: Beispielstraße 12, 00000 Musterstadt
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: object_unit
+  value: B3.1
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: usage
+  value: commercial
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: area_sqm
+  value: '298.70'
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: rent_net_monthly
+  value: '4331.15'
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: service_charge_advance
+  value: '896.10'
+  pages:
+  - 2
+  not_found: false
+- doc: D12
+  field: vat_applies
+  value: true
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: rent_adjustment_type
+  value: index
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: staffel_steps
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: index_clause
+  value:
+    index: VPI Deutschland 2020=100
+    base_month: 2023-07
+    threshold_percent: 10
+    mode: automatic
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: term_start
+  value: '2023-07-01'
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: term_end
+  value: '2028-06-30'
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: renewal_period
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: notice_period_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: notice_to
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: notice_statutory
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: notice_waiver_months
+  value: null
+  pages: []
+  not_found: true
+- doc: D12
+  field: option_count
+  value: 1
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: option_years
+  value: 5
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: option_exercise_months
+  value: 6
+  pages:
+  - 1
+  not_found: false
+- doc: D12
+  field: deposit_amount
+  value: '12993.45'
+  pages:
+  - 2
+  not_found: false
+- doc: D12
+  field: deposit_form
+  value: bank_guarantee
+  pages:
+  - 2
+  not_found: false

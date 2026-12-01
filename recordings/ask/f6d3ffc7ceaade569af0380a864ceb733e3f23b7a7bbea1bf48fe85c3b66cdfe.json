@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q27:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "f6d3ffc7ceaade569af0380a864ceb733e3f23b7a7bbea1bf48fe85c3b66cdfe",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keine Nebenkostenabrechnung 2024 für die Industriestraße 40. Der Mietvertrag D05 nennt nur Vorauszahlungen von 2400 EUR monatlich und eine jährliche Abrechnung, aber kein Ergebnis. Die Abrechnungen D08 und D09 betreffen andere Objekte.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Abrechnung erfolgt jährlich.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSygoKEAgUGAI4AUIIdGhpbmtpbmcSDH06vUvI4m5dR8IDJBoMeRO3Ei1b3JywwinmIjCHwLWlHVJ1fboy+w2cBrRlVGjy43N6o3lOB53sIEhKMtSL3PXp2ilPCduFZz6WVuQq5wnMZ12gEZzIb+1iWjJd76aJrw1L/lVPsuS9cz4xgjnbWCFjH8lAsS2rb/AjSLProxaiAYcY6rHSzClqWXNHbxyg0FKgpANsQrrL6nLfdqTzO7XvtLpcjkqMq82NRIlCcXQOAUurQjY0x2x31NvZ9WjVKK/qtWFM8dUnPirWDd0XTdYFMq3XhqmYJ/6AfFAaeevNtKgFrT7LuucqFICnqQ2TBtFkGztQzPZ9U+t850hnhc5uDNdsBb66FiB4cApELtUL9i9xEAwdW1kCL0JBn2GiPJkBCLyFAnCAXqkx304XPjS1JHnfM4SBXOQMDyrvfhsFgpaYN/O7k8+CV+FnZsY6ekygTOBTbAFBOFxrnW9dZxUDW/jjm8nrtBoRszQcXmPSbRqEiOki0YK8opi2c5GQ6/KsrPNCSf9VrK5HIzrzGNKlST4dZ6dz5No9/ln+ev3I/8JMTuevtIxlQfDu1wheiaKyoOzyKu+8dFICTXbqy+DZqawcP2Fv6w2Ljg7nKa7HI9q5n+4rc3wmjki96/OL+DHqHkNtB8Lm/ODvIgl12NBabQXZO/MucKjE8+8EeHzdQHXv4eGNaqDJJyjAZqbaafmKd+6VCtfAJLSUr67nUpnj2Uwy+XT1hYvceEYbim2ui8K8Rkrgktw39CsOozpN23SRfheAmbX5ni3cFYh47MjQDqQoueudKQFd5SZ2SeqksppFQ1p+08lfVfGgFNE9S4aY8NH/jg/Z5yW6de3i5lNWhT4xUsVc5cYsb+a0sbJjZtvwmbdfXsAD76dfA5TSKw+HsyfvATih97n+/cExFJQHdxLBkdv7l6H77lj6Kjhn83ll53BUg95w68IrPajRdjCCgyVP6JCBOuFUHbF/z+caMpxv+u1oCOF9pjxetUhZ/9bRDvpUi34XwlSFbL+JKLmczhe62bOGUkdXPXaSUQkSsXQpWpqqbgWosZeLqAk9R1ZZVRNK6GlifcR5eiDBs316RGf2T7FFkn5crqC2SoPjpIKXlkmuWaQaOTRL18i9SeTqqVU6xA03yh504pYdFjHbMBiboKP9G/HOReVH4wYs+IXGCvs1g8lNw9W3YgB+PoF0LZo7aHqijmZqRZLsHWZXdxs7Q+jxXq6xpM5NfzafwaGJzCd2N8lMb6/VWJfxkVzZgQ23pG6SotdsBOe6h19HI5D+rQsqLeY+O3NCcMp8btId1fog/nmfhw8lkRDlmOlVl+CFlQERu0MqlY+TM82LQzJu4N29oJpxRItoAAiDl1PO9YXLi2GtPLY1wyQlIyYIxG4lWzFolV6oBwK6DiIKRVu/HJ+YTZqywqFPjlRUEQGAxw5f77jOJqREmxW+MqDeQuVccmGwbYtHTiS1a0ntubeuxsaEZFTr9Vz2rdLznhixK7fI3mxgZ1SB6nc92lhkIpel2XHLilmy+Z2goRBVJDEGotj6adx6hd8M8J6zpXO38J9WCvYmYX2ug5jemHtOUhGtf4Wv+etmCuuFDRrURktRtYMEtDm8w6E+xlXl/9F1ZaUJfHgwAWfFc/K9Au36b+HDnRxBSJ7CNC1Zs9uNnfSgGizyCac1ihPi999ORI2rk/+12HJCIKlwxLLqPftiMrcjNItiA8NITJWPpGwrb0NLK2+2WhZHgtnTYVDsjyBuaJIXZ0MfA98bDLlau0y1X/cLGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen enthalten keine Nebenkostenabrechnung 2024 für die Industriestraße 40. Der Mietvertrag D05 nennt nur Vorauszahlungen von 2400 EUR monatlich und eine jährliche Abrechnung, aber kein Ergebnis. Die Abrechnungen D08 und D09 betreffen andere Objekte.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Abrechnung erfolgt jährlich.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4563,
+   "output_tokens": 485,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbARoyfbwTAYVgDNRDfS",
+  "latency_ms": 3318
+ }
+}

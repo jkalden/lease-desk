@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q29:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "1dec560f75bd4f3de33ea10e7e969561db0f48de730b712fed0b793c44f78d8d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS6QcKEAgUGAI4AUIIdGhpbmtpbmcSDEYMzoMf96AOW1SBpBoMYJBQOTw1aLdyTDSWIjA/fOS0jAqWqnYK7gfWCcb/u50gi9LxakhwUrZnzOkT4xSW4usiH6jKEvIm9GGKYiwqhgfBcRd4BlSUsiYgYHRmFB8XwyyDojleIjJZY+VJIIsKr+KIK2Wb47eOMjviBv5rEkrWH4qAGgZPU5ixtb/QOGMOz/C/Q9ZWTxOs02FBcQkoy5LOKh8TbY1aIKzBhbKA19drS0dWYb+OVOrWgWG4lrkF33gSYqKhUpnESaLvZT8wszEFe+SR/2HqNcU+fgbL138rFTycjXuoY3eruyJ6GW0xhXAtQzeoQXXPhOWE1KAKOAMxs8Jq3Ds+AbWXtX2Y6TSdK9g37ZbiLdtlNg6TtOk4miyB9rAxfsvQltQ43RrtXHnRxIaUe3eQM4une/r/ak+zdah9XBg4OTN7qUnreYCsbQFyrQAHWyEJw4W/KpRgGJH2K+zfeeyIjy55NTVf0vsnx/xevbAb2WackiPMlI88gDxVIjTHSlDSQFUOjOkgB8bk+0YToXNsU963kJwcZ1or/THvhUhay0HaQHPggOzjs8F3fDEMrmkWKiHyooIy2UmNM5/6RTpB/60R8ypx5hn9AuIyauER6i7zyi+l1sXtMzsqH4oGF6hlqn7HfObrjBqYj8DqIW8c7utZGz0oRvH8xqX8cQAwlfn5hMxjXxdWD22uyzXxChc2XG3qZ2VgHFqIZJ93gGZsFb+uNCl+SOlhWSf58vDujE2NBK6xnNXB8AM9NgT+SLDCvxpGrXqXAcHhtq3pQRzVjYomuN/eTCTZCorPEO9LIcnbZ0WqU61p8d4LByGeogswjx4VVimSvNudhWG0JLzrz//XQKbzqk92Vmt2Mf7ci4QdnmPfw/V8rapWC7Qnaf0KfAi2vXtj5SPPL+BCn65my5bb/dS1r0cRBqQSh51K5eF6FQBSJOnlZ2IiM9Se+nJF367e/dOJWp+sYmeLJNo31dC26l3cBZtI4T3OdsO3wO9wiC4/XTNd1EUnTKY4Q04aSqzFBbMcwc0tOPUpNtHWmINm5QyUEe2s+nS2WC1T3GtcYOrh7IqolZ3IgWXRjy2YjrQseHtIPsw0FPItSrCz0ApGELMWOsZhxhZuzNd+4+m1XQZTW7RzQN3Kgaeen7SaA+hGzb/ubLiBGrj5Dyah8Co7lvn3UN2hrBLfpTm5YV5Wl09uvQNuGQoqw8JBEFEA2nLmfN0kxQW+5TvfyXJB0S+t8Hsm/7lhrmwH0hY9dmZEpMjMj9X99Qhka350t/7Qji7xzThJFEpJR8wo+hgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01EJyFu445mk2ffiWc7qc5Cu",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kontakt Hausverwaltung Ansprechpartner Telefonnummer",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01RdWRHAYvKTosfLuvp9AgBH",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Musterhaus Grundbesitz Beispielstraße 12 Kontakt",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 311,
+   "cache_read": 7150,
+   "cache_write": 1249
+  },
+  "request_id": "req_011ChbB9TMbqk4bypW6x4ago",
+  "latency_ms": 2808
+ }
+}

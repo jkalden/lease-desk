@@ -1,0 +1,30 @@
+{
+ "purpose": "extract",
+ "label": "D03",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "d77884c05b13377e0096c87b0c7c9c8ce76648f2f91c1ef3fb4efffca6986f6f",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Mietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2024-06-10\",\"quote\":\"Musterstadt, den 10.06.2024\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-05-01\",\"quote\":\"Ab dem 01.05.2024 umfasst der Mietgegenstand\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"area_sqm\\\", \\\"value\\\": \\\"361.00\\\"}\",\"quote\":\"Die Mietfläche beträgt damit insgesamt 361,00 m².\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"service_charge_advance\\\", \\\"value\\\": \\\"1083.00\\\"}\",\"quote\":\"01.05.2024 1.083,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Mietvertrag vom 15.02.2022\",\"quote\":\"zum Gewerbemietvertrag vom 15.02.2022\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2024-06-10\",\"quote\":\"Musterstadt, den 10.06.2024\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-05-01\",\"quote\":\"Ab dem 01.05.2024 umfasst der Mietgegenstand\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"area_sqm\\\", \\\"value\\\": \\\"361.00\\\"}\",\"quote\":\"Die Mietfläche beträgt damit insgesamt 361,00 m².\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"service_charge_advance\\\", \\\"value\\\": \\\"1083.00\\\"}\",\"quote\":\"01.05.2024 1.083,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3377,
+   "output_tokens": 1053,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9afV4rPM6HLx5TdCsP",
+  "latency_ms": 4710
+ }
+}

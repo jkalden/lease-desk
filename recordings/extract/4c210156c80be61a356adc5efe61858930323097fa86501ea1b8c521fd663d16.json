@@ -1,0 +1,30 @@
+{
+ "purpose": "extract",
+ "label": "D10",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "4c210156c80be61a356adc5efe61858930323097fa86501ea1b8c521fd663d16",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Mietvertrag über Gewerberäume vom 30.08.2021\",\"quote\":\"zum Mietvertrag über Gewerberäume vom 30.08.2021\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2023-11-15\",\"quote\":\"Musterstadt, den 15.11.2023\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-01-01\",\"quote\":\"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"rent_net_monthly\\\", \\\"value\\\": \\\"2918.40\\\"}\",\"quote\":\"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"index_clause.base_month\\\", \\\"value\\\": \\\"2023-09\\\"}\",\"quote\":\"ist der Indexstand des Monats September 2023 maßgeblich\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"doc_type\":\"amendment\",\"proposals\":[{\"field\":\"amends_reference\",\"value\":\"Mietvertrag über Gewerberäume vom 30.08.2021\",\"quote\":\"zum Mietvertrag über Gewerberäume vom 30.08.2021\",\"page\":1,\"not_found\":false},{\"field\":\"signed_on\",\"value\":\"2023-11-15\",\"quote\":\"Musterstadt, den 15.11.2023\",\"page\":1,\"not_found\":false},{\"field\":\"effective_from\",\"value\":\"2024-01-01\",\"quote\":\"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"rent_net_monthly\\\", \\\"value\\\": \\\"2918.40\\\"}\",\"quote\":\"Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"change\",\"value\":\"{\\\"field\\\": \\\"index_clause.base_month\\\", \\\"value\\\": \\\"2023-09\\\"}\",\"quote\":\"ist der Indexstand des Monats September 2023 maßgeblich\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3147,
+   "output_tokens": 1137,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAo3A1DtjXxxmKQF4io",
+  "latency_ms": 5291
+ }
+}

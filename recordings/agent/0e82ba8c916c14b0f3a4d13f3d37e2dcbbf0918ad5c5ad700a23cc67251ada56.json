@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q31:r3",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "0e82ba8c916c14b0f3a4d13f3d37e2dcbbf0918ad5c5ad700a23cc67251ada56",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQS0gYKEAgUGAI4AUIIdGhpbmtpbmcSDBaAuIR8Ax/34WPWxxoMYL5XxAnTCu3ZS7eZIjDWSXlQFcQTDYf8AlKubF4i14YVLyQvgAPU2tp1qsyrgX1FRHvaKk1gUvXoT8uwaoUq7wUliwMmZGNYrD7cb4PegxsunsL3zE1HjWeqaquEnjijRLa4FjGmz9mr+O0DfEcwTEcDui8/mkXlzxYbNKJpLoYp4KcgfgPgVo61rwiGQbtPnh9ppN9kE85EeR0ICYUNg1xOxm9LAl1JMVblv2UJ2nmXpGKa42v1tTL6Gdn65eONycSd9PMXLPxFYXWZaORKJUHyp1FFTwWHexjsWz2MDdR27PDkaStq9KxKWttyAEuFf2ZL3ru6b8O9MXumkmJJolvHWqgekh/xbn/xPTWXobceDg3Wm3vOgyNXTTCJetMTeRV1nuJ6zUiRq0HVpSSDem/kwYnQp0kbFh1v0zfXcLYyL5AUKLsO4R5leh6WDzKJ6U+6VSTz74Gr6vkebwH0XM+6oj1j6U2i1wW5F6EiHSuXeBiofNjoP7GWbh3jGvgm7j5nRsoQu+F2SGJhFn8DE775sgw8ec5lZO/nZDcn0Na25zjmec5zt59OQwpmeEiA93IZTpKfUy6m76MZ1B5GKkeJKnDuVFsEWw4Dn7qOxVTHVx+cX2IQKlQz4kIbxF0Ebqg/uHWag8s9Pbt9P8zJqC0qnTamwct5nPbXsTi9NS443Jmv0swUpEu+xBu7nWW3W3FTxN/vwG6DXGrQ+Sdb40KXO6RUFNUAAZOqIxctoShMj2yCY7QJ/sklhH02WhROOyfj3x010XMhyz9aWUZVhCu74RXEjvHNwBuB/dmiOgJDROVU1MbRe2+QPHjeuS6B3bNyIY0Z0Pu4ABp8lvISj/HFJJb3WyOi9ySD+5Kuij9mcrjis8pphfpz0wqrEv+k5fNFU1pLX458+uw//dI+COZqHjs4QlpTaP7lnb8sefheBsfvwjmkoDjl/XcStJA8qMxEQF+UImTo9SIWDiAGuUInXTNlxOfb1a23lum98/PGgT22eqldtXpeItheb0Ca4/8SZcWI3d0/GmtHrfK9W4T56EIZIm+NN4R4EHTvCAcoXazG7dp5bGgIjzHfxAkXGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_017NYiHYddmxyNUf1bUjm4Ho",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D06",
+     "page": 2
+    },
+    "name": "read_page",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01MfdNBsBccVXsYQBU2LUacv",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Stellplatz",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 232,
+   "cache_read": 6138,
+   "cache_write": 1695
+  },
+  "request_id": "req_011ChbBA2zfCgvzwZxn6oAck",
+  "latency_ms": 2513
+ }
+}

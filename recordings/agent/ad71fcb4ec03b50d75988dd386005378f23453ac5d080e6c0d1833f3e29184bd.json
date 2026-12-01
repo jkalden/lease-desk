@@ -1,0 +1,46 @@
+{
+ "purpose": "agent",
+ "label": "Q10:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "ad71fcb4ec03b50d75988dd386005378f23453ac5d080e6c0d1833f3e29184bd",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "id": "toolu_01JVrJDpedstbjmjCwKwX5SJ",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D11",
+     "field": "service_charge_advance",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Nm84GW7Uwt98w4JDCJy49s",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Vorauszahlung Heizung Wasser Betriebskosten",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 191,
+   "cache_read": 0,
+   "cache_write": 5046
+  },
+  "request_id": "req_011ChbAvkhHCkppWohvr2Kzi",
+  "latency_ms": 2484
+ }
+}

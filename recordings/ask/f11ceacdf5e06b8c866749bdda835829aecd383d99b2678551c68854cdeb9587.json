@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q23:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "f11ceacdf5e06b8c866749bdda835829aecd383d99b2678551c68854cdeb9587",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Das Enddatum lässt sich nicht ohne Berechnung der Kündigungsfrist bestimmen; die Quellen enthalten zwar einen unbefristeten Mietvertrag, aber keine Kündigungsfrist für Gewerberaum.\",\"citations\":[{\"source\":\"S2\",\"quote\":\"Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":false,\"value\":null,\"answer\":\"Das Enddatum lässt sich nicht ohne Berechnung der Kündigungsfrist bestimmen; die Quellen enthalten zwar einen unbefristeten Mietvertrag, aber keine Kündigungsfrist für Gewerberaum.\",\"citations\":[{\"source\":\"S2\",\"quote\":\"Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.\"}],\"needs_calculation\":true,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4442,
+   "output_tokens": 190,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAGPeBbpbo6xXJYPGEJ",
+  "latency_ms": 1927
+ }
+}

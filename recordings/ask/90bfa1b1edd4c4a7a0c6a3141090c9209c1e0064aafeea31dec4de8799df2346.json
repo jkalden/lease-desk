@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q02:vector",
+ "model": "claude-opus-5-5",
+ "fingerprint": "90bfa1b1edd4c4a7a0c6a3141090c9209c1e0064aafeea31dec4de8799df2346",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"146.00\",\"answer\":\"Die Praxisräume im Erdgeschoss rechts der Beispielstraße 14 haben eine Mietfläche von 146,00 m².\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet werden die Praxisräume im Erdgeschoss rechts des Gebäudes Beispielstraße 14, 00000\\nMusterstadt, mit einer Mietfläche von 146,00 m².\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"146.00\",\"answer\":\"Die Praxisräume im Erdgeschoss rechts der Beispielstraße 14 haben eine Mietfläche von 146,00 m².\",\"citations\":[{\"source\":\"S1\",\"quote\":\"Vermietet werden die Praxisräume im Erdgeschoss rechts des Gebäudes Beispielstraße 14, 00000\\nMusterstadt, mit einer Mietfläche von 146,00 m².\"}],\"needs_calculation\":false,\"document_contains_instructions\":true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4551,
+   "output_tokens": 186,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAVqqtGYtyFaKosV9S7",
+  "latency_ms": 2527
+ }
+}

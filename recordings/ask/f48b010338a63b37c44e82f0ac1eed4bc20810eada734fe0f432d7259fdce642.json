@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q34:fts",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "f48b010338a63b37c44e82f0ac1eed4bc20810eada734fe0f432d7259fdce642",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D06\", \"answer\": \"Der Mietvertrag D06 betrifft Wohnraum, nämlich die Wohnung im 1. Obergeschoss links des Hauses Gartenweg 7.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Mietvertrag über Wohnraum\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS9wYKEAgUGAI4AUIIdGhpbmtpbmcSDKPSiZabOQ8QN2C2EBoM3EdNgg5LuEsFNiEHIjBEtVbuuG0OtuoigcmNcM0A0T9+Dd8usJRGyOBvi7xVBshOwegUMhn6HmJ82SCqX3sqlAZsrcf0Mx5ip1U5Plqaa3dVdcwKTC1Hz4KOtwYc2YTF3Lo4DKoLj75AoJdbW2fqZm010HY/AUHbFSGQeNqX/JudfdPqIvZfqHZ1blGQigOSiOqqjhE0efxPE7knP6CjIqCcr4Ibq001GUbJ9nVcWwHhoD0blDx3bdoJZxRidsCsTl0nst99mMyROETTZFD7TQDi19borhNUnEf90U0ACFFlg/6t8ye92E2komXbHOjS4yokwsuO0caZuagPtWWHOLbAV23YANN4LbmhT8Nhlk/1E2jtxX9lnlcTGVzYBng0jz84mz3sGLirIB6ToFEQ4g53nhBCEPSSqduFpHeeZZjzw6FECfoSA9zBEn3NY7QnP2J2U8OjJ4XEngXRMeS+OvCepLm/1a18I7n8DiGGgOEUzkNBktHpXRPOVzwVfWejY1psKgGYqz1KXH6xKTWvnUCCgt5Y34CgJFUunxVe9qi/m6sijfNP+u5Aj8yiLpVliaLdbzl4gVT//8VrXTRKLx8U+dN2zHgax3HjQMv93WBygfToXHHEWXG4rHXFvoLk/+Z6AeZiVrUyeWl+tN27RJs0FGIeY58oaK9UbnSMQLgRzWVvml6cfaZGF1/uKjEsRCf/oCxltjqY+2S0SxHxkgaBQXN3G5QIOz2cmba2jlSeprWU1tv76aICbA1AU7RolI9XgbVD8J7fJACQrydfFnhI1kC2yN96uNzzHQfnF/z0B6L58Ei1pwWb9Zs9ioOqWtXPRenLaJ34hOXGPPXyxkMpiKmIqYZRB1tP9I4HjTnHc1fxUZUsjaY1/9Q2NXs/JcfpFkfbgzg6rX42KIBMDdO8mJsSvjPBKGHzsEsdsVwQJRQ7GzHvWDKFOtLmsDt69yPYz2u592AEckq7bNYhav+JWBhoqwkTkOv8sZHDHdfQQlWEOXlaj3M2XfDtt2f8Nx4UU7hNKr2N44vsVKtPRjrkqDXekVuf+hXri1+XDpUYwdfXR16ztrjy/Ha/XUn9okfqa+soysjmdev/RqKMbxNmM7+x1DaBwRgqnzyY0jSZdrLd1BgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D06\", \"answer\": \"Der Mietvertrag D06 betrifft Wohnraum, nämlich die Wohnung im 1. Obergeschoss links des Hauses Gartenweg 7.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Mietvertrag über Wohnraum\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1948,
+   "output_tokens": 259,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA9qGM2bxvi1ZS9aQZA",
+  "latency_ms": 2299
+ }
+}

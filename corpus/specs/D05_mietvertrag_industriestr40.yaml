@@ -1,0 +1,103 @@
+id: D05
+doc_type: lease
+title: Mietvertrag Lagerhalle Industriestrasse 40, Halle 3
+render: text
+signed_on: "2022-11-02"
+traps:
+  - Miete, Vorauszahlung, Kaution und Kuendigungsfrist nur in Worten.
+  - Flaeche in zwei Teilflaechen ohne Summe; 1.235 m² steht nirgends.
+  - Kuendigung zum Ablauf der jeweiligen Mietzeit mit automatischer Verlaengerung um ein Jahr.
+
+pages:
+  - - title: Mietvertrag
+    - subtitle: über eine Lagerhalle mit Büro- und Sozialflächen
+    - p: "zwischen der Gewerbepark Beispieltal GmbH, Am Gewerbepark 1, 00000 Musterstadt, - nachfolgend Vermieterin genannt -"
+    - p: "und der Logistik Kranich GmbH, Kanalweg 9, 00000 Musterstadt, - nachfolgend Mieterin genannt -"
+    - heading: § 1 Mietobjekt
+    - p: "(1) Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt, bestehend aus einer Hallenfläche von ca. 1.150 m² sowie einer Büro- und Sozialfläche von ca. 85 m²."
+    - p: "(2) Mitvermietet ist die Nutzung der Hoffläche vor der Halle zum Be- und Entladen sowie von sechs Pkw-Stellplätzen."
+    - heading: § 2 Mietzweck
+    - p: "Das Mietobjekt wird zur Lagerung und zum Umschlag von Waren sowie für die zugehörige Verwaltung vermietet. Die Lagerung von Gefahrstoffen ist nicht gestattet."
+    - heading: § 3 Mietzeit
+    - p: "(1) Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025."
+    - p: "(2) Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird."
+    - heading: § 4 Miete
+    - p: "Die Nettomiete beträgt monatlich zwölftausend Euro. Hinzu kommt die gesetzliche Umsatzsteuer, da die Vermieterin zur Umsatzsteuer optiert hat."
+    - heading: § 5 Betriebskosten
+    - p: "Die Mieterin trägt sämtliche Betriebskosten des Mietobjekts. Auf die Betriebskosten zahlt sie monatliche Vorauszahlungen in Höhe von zweitausendvierhundert Euro. Die Abrechnung erfolgt jährlich."
+
+  - - heading: § 6 Mietsicherheit
+    - p: "Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro. Die Kaution wird zu Beginn des Mietverhältnisses fällig."
+    - heading: § 7 Verkehrssicherung
+    - p: "Die Mieterin übernimmt die Verkehrssicherungspflicht für die Halle und die Hoffläche einschließlich des Winterdienstes."
+    - heading: § 8 Bauliche Veränderungen
+    - p: "Einbauten wie Regalanlagen sind zulässig, soweit sie die Statik der Halle nicht beeinträchtigen. Sie sind bei Mietende auf Verlangen der Vermieterin zu entfernen."
+    - heading: § 9 Außerordentliche Kündigung
+    - p: "Das Recht beider Parteien zur fristlosen Kündigung aus wichtigem Grund bleibt unberührt. Ein wichtiger Grund liegt für die Vermieterin insbesondere vor, wenn die Mieterin mit zwei Monatsmieten in Verzug ist."
+    - heading: § 10 Schlussbestimmungen
+    - p: "Änderungen und Ergänzungen bedürfen der Schriftform. Gerichtsstand ist Musterstadt."
+    - sign:
+        - ["Musterstadt, den 2. November 2022", "Musterstadt, den 2. November 2022"]
+        - ["____________________________", "____________________________"]
+        - ["Vermieterin", "Mieterin"]
+
+absent:
+  - rent_adjustment_type
+  - staffel_steps
+  - index_clause
+  - notice_statutory
+  - notice_waiver_months
+  - option_count
+  - option_years
+  - option_exercise_months
+
+fields:
+  landlord:
+    value: Gewerbepark Beispieltal GmbH
+    evidence: [{page: 1, quote: "zwischen der Gewerbepark Beispieltal GmbH, Am Gewerbepark 1, 00000 Musterstadt"}]
+  tenant:
+    value: Logistik Kranich GmbH
+    evidence: [{page: 1, quote: "und der Logistik Kranich GmbH, Kanalweg 9, 00000 Musterstadt"}]
+  object_address:
+    value: Industriestraße 40, 00000 Musterstadt
+    evidence: [{page: 1, quote: "die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt"}]
+  object_unit:
+    value: Halle 3
+    evidence: [{page: 1, quote: "Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40"}]
+  usage:
+    value: commercial
+    evidence: [{page: 1, quote: "Das Mietobjekt wird zur Lagerung und zum Umschlag von Waren sowie für die zugehörige Verwaltung vermietet."}]
+  area_sqm:
+    value: "1235.00"
+    derived: sum of 1.150 m² hall and 85 m² office space; the total is not stated
+    evidence: [{page: 1, quote: "bestehend aus einer Hallenfläche von ca. 1.150 m² sowie einer Büro- und Sozialfläche von ca. 85 m²"}]
+  rent_net_monthly:
+    value: "12000.00"
+    evidence: [{page: 1, quote: "Die Nettomiete beträgt monatlich zwölftausend Euro."}]
+  service_charge_advance:
+    value: "2400.00"
+    evidence: [{page: 1, quote: "monatliche Vorauszahlungen in Höhe von zweitausendvierhundert Euro"}]
+  vat_applies:
+    value: true
+    evidence: [{page: 1, quote: "Hinzu kommt die gesetzliche Umsatzsteuer, da die Vermieterin zur Umsatzsteuer optiert hat."}]
+  term_start:
+    value: "2023-01-01"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025."}]
+  term_end:
+    value: "2025-12-31"
+    evidence: [{page: 1, quote: "Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025."}]
+  renewal_period:
+    value: 1y
+    evidence: [{page: 1, quote: "Es verlängert sich jeweils um ein Jahr"}]
+  notice_period_months:
+    value: 6
+    evidence: [{page: 1, quote: "mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird"}]
+  notice_to:
+    value: term_end
+    evidence: [{page: 1, quote: "mit einer Frist von sechs Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird"}]
+  deposit_amount:
+    value: "36000.00"
+    evidence: [{page: 2, quote: "Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro."}]
+  deposit_form:
+    value: cash
+    evidence: [{page: 2, quote: "Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro."}]

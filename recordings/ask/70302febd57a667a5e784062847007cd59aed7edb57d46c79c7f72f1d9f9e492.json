@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q40:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "70302febd57a667a5e784062847007cd59aed7edb57d46c79c7f72f1d9f9e492",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"Die monatliche Nettomiete betrug laut Mietvertrag 2.560,00 EUR, bei Mietbeginn am 01.10.2021.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}, {\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQSrQgKEAgUGAI4AUIIdGhpbmtpbmcSDCV4JTm+jbUqJQipvxoMTaLHS/jLbZDPfpODIjBfuhqKwBTqVFF5tEcguz09Zhvba0pEq+qHYGsgi1LMIYkIyQLeECdIH0glk8z5oUMqygd39GglKZOPPCfR9V5Jeol53D6VXuBpbx0NxrxgMskMh4NDesSLzec6QXZ23quZUBjc78BMXOEUA6N9W7BXcgqvtwVM9v4yKOFN2smeSqi6MuU5NxxNVHOuLHNMq5U/ffy2vAPvUipoS3Q/T2SN6uESPCcLTSR6aKlJAgJ477js35PpC8BZZLgvSoYJgMs4R/L9k++jxwoIVExk8SHrVFitEmgLfIbtPZJbedySvzQn8UZ75JElnJ+kTjjO0e/mp6q82uXDX0WFT5uDO2uFT2bpjPlfaa4qUGmIrJTnfR1qYpcuYKVJrFtiQJgXT1FaaAMTFVF8ZwjdShUgvBRYmjN0D61A1Me7EMINVz3f3hxfG9wCLQDVqhMXwWAGtSA0IFIv9uTUk9D3o0JsnCiuUANva6hMETx/MGG/ImHXe5E/XeLdyfrLqNUt4Q5Tm4Xkd+/3bQGPqLF6GtxIy2sa31MZAcSDjLOJaZjDIBM1NZ2TNAthxFB8MHr6cKm32g87h1MoiLLXbEOKLU9i30NDdaon3Tr0hxqarFMZXfQ8sKXUBpviNN/P5fuSQjXJSkiGfQMti0ZAcnT+oU6Kn0PwPwMeBH9s21vsCxX9IWTrH4i0VQjOLXMkShlSEYM5HIy0pGvndbd5GqTtK9Wv658Dg/h58lf/G8PyDTbZiK89m8gHRrAk2ii5D/4texRJ3cCuaR9wqqO7AB7zE6iXrqNWzFOVMbkDNGyYMfjBFnhD+GjVW/Pufh9bEXWopcIp9+gzSY74YtIyQ0T08dQutDI4Q25bC2FE61AJnvrqyFdrUcTYZx0wzhniphE2HL4W/p0arzlhP/j1BynfR/TWwS5XNs1JZ7rvopWw5ikQ+lm2DCw78l2rtjTGaTSkPq8wExac4MfbtdXKZN0Vo5SUD87ukdMZiZ0b4GcOGULisGMSuZQQaHoWlWFs93+ZoauS0Bnax0sMrrM7TPky+pZMAQoofgibSh8+LZHrhKvA9eTWDe05/7T0LOkq+BIcpL+HiVQtpUoBoaanbwBHL8sduJcPmvabAGvE3tAmj49y4ouDkYYxCrK04UV8yepbbch60L0kFOkGtUao8cJglpfvS2FlcXkVj9R5fmP7awFeaBWaBjKyFeR+5Ovf79YzyL+fs053Iv8jbi2J7ZIqreieJCtjHP8F0GdquINSsVkoNVmnU3ZkSdJreIsK/PJTjD+KSxiuxLaurkt0saD0UnblACwOUWw1WCp4vdhncOvu1Dz3TVijj/jDK6rFANTWML1r4166jmM821MC93PkI6PEGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"2560.00\", \"answer\": \"Die monatliche Nettomiete betrug laut Mietvertrag 2.560,00 EUR, bei Mietbeginn am 01.10.2021.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die monatliche Nettomiete beträgt 2.560,00 EUR.\"}, {\"source\": \"S1\", \"quote\": \"Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2110,
+   "output_tokens": 382,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbA3AhTZCRfYtDYeRFSy",
+  "latency_ms": 2650
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "purpose": "ocr",
+ "label": "D10",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "64a2fcff8f4a8a4f80841d12766c53263ca269c5a6cca053bd57918e5a5711d0",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"pages\":[{\"page\":1,\"text\":\"1. Nachtrag\\nzum Mietvertrag über Gewerberäume vom 30.08.2021\\nzwischen der Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt, - Vermieterin - und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster, Marktplatz 5, 00000 Musterstadt, - Mieterin -\\n§ 1 Mietanpassung\\n(1) Der Verbraucherpreisindex für Deutschland (Basis 2020 = 100) ist gegenüber dem Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023 gestiegen. Dies entspricht einer Steigerung um 14,0 Prozent.\\n(2) Die Vermieterin hat mit Schreiben vom 02.10.2023 die Anpassung der Miete nach § 5 des Mietvertrages verlangt.\\n(3) Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\\n§ 2 Neuer Bezugsmonat\\nFür künftige Anpassungen nach § 5 des Mietvertrages ist der Indexstand des Monats September 2023 maßgeblich.\\n§ 3 Übrige Bestimmungen\\nIm Übrigen bleibt der Mietvertrag unverändert.\\nMusterstadt, den 15.11.2023\\nVermieterin\\nMusterstadt, den 15.11.2023\\nMieterin\"}]}",
+  "content": [
+   {
+    "text": "{\"pages\":[{\"page\":1,\"text\":\"1. Nachtrag\\nzum Mietvertrag über Gewerberäume vom 30.08.2021\\nzwischen der Beispiel Immobilien Verwaltungs GmbH, Ringstraße 8, 00000 Musterstadt, - Vermieterin - und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster, Marktplatz 5, 00000 Musterstadt, - Mieterin -\\n§ 1 Mietanpassung\\n(1) Der Verbraucherpreisindex für Deutschland (Basis 2020 = 100) ist gegenüber dem Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023 gestiegen. Dies entspricht einer Steigerung um 14,0 Prozent.\\n(2) Die Vermieterin hat mit Schreiben vom 02.10.2023 die Anpassung der Miete nach § 5 des Mietvertrages verlangt.\\n(3) Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.\\n§ 2 Neuer Bezugsmonat\\nFür künftige Anpassungen nach § 5 des Mietvertrages ist der Indexstand des Monats September 2023 maßgeblich.\\n§ 3 Übrige Bestimmungen\\nIm Übrigen bleibt der Mietvertrag unverändert.\\nMusterstadt, den 15.11.2023\\nVermieterin\\nMusterstadt, den 15.11.2023\\nMieterin\"}]}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2113,
+   "output_tokens": 588,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9v24MfAcvpavKvPAKN",
+  "latency_ms": 3079
+ }
+}

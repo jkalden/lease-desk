@@ -1,0 +1,50 @@
+{
+ "purpose": "agent",
+ "label": "Q28:r5",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "040c03305d86cdffe8151e272658d0cd49e247e0d943e6f2915ec63557e0ba3a",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSywYKEAgUGAI4AUIIdGhpbmtpbmcSDK7ClURG6je2eLZGhhoMnH5sUsRyAk7/76iKIjDiqAXl748XU/VnPQKaWVEtjFX3+cmY6QHX7Oihvo//SkbT4hye5drpV23GEiaGU8Uq6AWwMRa2O3hukqWQ5L8e6Zvb9yASv3ucQdo0f9oHn9T+EAnzfx0uIkBZEQoxqbof7DXe9E0GDUfVNqac9dmIrAK1OgC3bii/e5T4U/54pvzpqdM5+b4co78eINrqdPlHhAWtLkUZZMs0SDP4ckAUkaQ6JDQIOqq0iywzZt/AacvdSFkA/o5I02xXsKUjxHzJeEHM/JiEOOGnZQtQCCUUJ7ToesV8UvVdGVqx0cSBGf6D2qkYpa5Sw1iR5rchuUT07AVE1QDeX4NmYeypKqStbU5TZYW5IHgnUAjHefiE/IqM4EHW5sAKwLNcfa/k79fYGjlWJ0bmDG5wS4wQzaq/637LLc23sC9d4WkLy8onPI0hdMMIvy2kU58hY/q1P5fTjYkHnY1+7OCezC+fMUqkwHqHoE4ku77+C4a8a5kWl59OTD0Jds74M6MAgWz8jR2G6D6JaBGL+pDG7nlQlwGF/8Nhl3rHPxoNwSXdK7VUZXQHzmtmruGgCoU3skTs2OBq3pbCcr9i/rwYoN7aXloN1M2FwfVJxFcgrQmQcQzFGIpWDkMTPeCiRnxQjQjCtYAqMYjizpiUKn8eanZPN5FdZHENu+zeyT9eO01h8uHYgKdktvfpoJBDU2lbRfKwulhBuan676eLrRUAaYO/XsR+jc6qxutACNODMXTLiIZoa0Cy3LikrPe9qGdgcdmh5SD+RZsYsNV6a3NqRrpsT/DKOtrBiOUZbk9EpL6mk1Pugb+2WQdHVTTtIRq7Oe6DsX2wKruFLGrAnH7iKao1l8A1Mm7chpe2PPiIFNUhLvaCSOUq/AhiSy6JfnZjatjprWeMfVhYBoTKrA4+OnEr2MLFBPkfx46PZEFyMOlEnxbe+8QvqWxNC3ctw3PW4w5BwucsP2Lmj5b3wJjLahOsqDOMKs4A91nG879a5jAkpcpCpS5TBX9c+0tEb+w7ovRPEL0DBlokIh0uSLqoCZMlmAfTl85o3gqB8R+T2TYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_012QtHQ42R1gK6Rv9SjQU72v",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Zahlungseingang Kaution Mieter Max Beispiel Mia Beispiel",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01Y42DcgMbfqdXRgno2bMQtB",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Kautionszahlung Eingang Datum Gartenweg",
+     "mode": "fts"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 237,
+   "cache_read": 7938,
+   "cache_write": 1605
+  },
+  "request_id": "req_011ChbB8x3VGWeQRQv1yCXq5",
+  "latency_ms": 2573
+ }
+}

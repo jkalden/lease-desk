@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q08:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "387be86d7ef4980da5b9488ae45ab41c99a07978567d4d9fac1fdc2ee0588fc1",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"785.00\", \"answer\": \"Die monatliche Nettokaltmiete der Wohnung im Gartenweg 7 beträgt 785,00 EUR.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Nettokaltmiete beträgt monatlich 785,00 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "text": "{\"answerable\": true, \"value\": \"785.00\", \"answer\": \"Die monatliche Nettokaltmiete der Wohnung im Gartenweg 7 beträgt 785,00 EUR.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Die Nettokaltmiete beträgt monatlich 785,00 EUR.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4048,
+   "output_tokens": 138,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAD51RScDG7u8paLz4Q",
+  "latency_ms": 1674
+ }
+}

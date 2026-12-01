@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q36:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "bd066144578ae53049773c394f9d57f6bb003c84e9ca39753c13c45fc118118d",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D01, D12\", \"answer\": \"Als Vermieterin hat die Musterhaus Grundbesitz GmbH & Co. KG die Mietverträge D01 (Einheit B2.1) und D12 (Einheit B3.1) geschlossen. Die Nachträge D02 und D03 sind hier nicht mitgezählt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}, {\"source\": \"S4\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt,\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS0QkKEAgUGAI4AUIIdGhpbmtpbmcSDB2vnRVXDyuC1jaKFRoMNDeAqVpz78LZ6F/eIjA0ToLon9TUl+Ne3mxwAbL3v5AUdyPYlyiNMGjTJWQgS9yI56lsjcYBA7bD5+NGtfsq7ghpTRDackH2LOs8BbG2LCyltAzBBRx9BRa3svt+gC8TwTZj+2qbcXQm5pyBkDnf1vhYgMgzER/RI0vHWsBiHvp+QRXGBVFmJmQEXiFb/OyZh3vyJEn8WcyXP1x5Gx4UylA/o5V3bReCc8Y42OzmJiDQJhFYKFMOKVANttyodpXBEjNErVLi7CvTPDLdZWH9OwrFWB0dotgUSxf3UvW4FT3qXNGJXyTcq3OjcZpHilbCB5mgkTCy0pajTNzZClBlJykhzcfwwCXL7dtPCT5D6Izyx9Pz0gMsv7c0ky2RNDpBtFvNWLpXH0YIIIVSX/44dBBEBw/ci8K1VX2245jbccSwxA5H2ZIRJrGYJWN1TQ0pZacpB6ZSvil9cNEaW/7YoTh1Oiv+Mjrt70yP2G619ERmeNkk9iarYN1HBzuwdIqehJsfGjn0dAg2xNP3ww6b76EKdbz/1Vc+vM1J9PGMgJX1AyPclvJy+9Dt/Jk8se9ZcCGgoatEOM2Wpbi06h1AZj3JLK5N5WQeu1WUE+cav9zOqnn9igeg9Vt33DjoyFkSs9pjVUck6cWcMSUABY2cMJOrCohM2zJIenbb4V1+K6RDiwLDW1BWmfrCwSkESIc8bgFcl4kI+uydbbTxzr3psyPz7xrKDxNptTzILpdeu8zPG+/0ekrMfLSqItF7t1rcfMWKy2PSc+XlZ/h7z2kyXROJKJAvTl233QZX/K2MTrf+4N4Fzydx5wlMLwyTijhg6CucuV6WD/vsJwOik4lBqJpvF9EqhtpRrr6x5KhZ7KFYt+DsU3vf4LePIHsDCXqb+VkQC0trQNjmNVJCatm6DT+aX8b6bqlGu9UCF4zmSckLynM3N1rEt7EXIf8BolkNG0Ub5jGPqVB8pg4zzwz4HIqURf+p4TmZvLj2tP5XtBEnY9b1zCmGGEjTsGlY09BS6oP9Ai3Hu8PK+BxNYmcAJiCkq/RUn4uvdn/jZFWeA+P4nMbPz9drJjs8t5PeNrl5wlnMVJ2TJ3gTFJyAAz5yTAxtdtybmSc8onEywQA6EClKmgN09EwTsnlcBjQ/p7Z8y198FQxk0A510EGX3KW9BMQzETV4j+x5XwPQoQJOzaOMxIx4MojjzmxrKPy9dGF2WzO1ZLzBuYmo2cbDH4z2xtS11mXfCLlYbW2e6RJrEOmyXRIvCIXbvCczpo9Lt0ENs7SoM3LX46pdCNb8B4JkQ8wg/vITRAnkXR4cQvg+XbqbYQXV7cw/PakJhOvaZIAemhMtnYBvAzqiPBkUFRViSpHEbG/yMeAXtSTIXZbtCBHFTrwJPFdE0TqvYLo77BYiSlscc08T3fyd5/Q4K7ytQT9lQwAl25GpLd0LNZJNkPZTbAnSJSJHWQ1hWbez05wPk8ij1a5jRWG4OgM06n7jl8wD5NBcOOZhC5p11fWUW9zpU5ecbUFj+BDMS1jSc+DaxIPaKPyaJR/dfVu+mj5XD1/v6199FAIh+hIag1Ek1ZnuPBmfwO1ihMYnrSK2rQAYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D01, D12\", \"answer\": \"Als Vermieterin hat die Musterhaus Grundbesitz GmbH & Co. KG die Mietverträge D01 (Einheit B2.1) und D12 (Einheit B3.1) geschlossen. Die Nachträge D02 und D03 sind hier nicht mitgezählt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt\"}, {\"source\": \"S4\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt,\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4740,
+   "output_tokens": 570,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAJmpjd3sZhxbMKD2BR",
+  "latency_ms": 3398
+ }
+}

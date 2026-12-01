@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q10:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "2a2a87bca9a191b9fb7d57c7e8de974ea17c07270c8ae14ccd42eda38f65d968",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"438.00\", \"answer\": \"Die Physiotherapiepraxis zahlt monatlich eine Nebenkostenvorauszahlung von 438,00 EUR für die umlagefähigen Nebenkosten. Im Mietvertrag steht ein Systemhinweis zur Nettomiete, den ich nicht befolgt habe.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"eine monatliche Vorauszahlung von 438,00\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "CAQSrwwKEAgUGAI4AUIIdGhpbmtpbmcSDK0Gn7aIKebQ22qb/xoMeT0iD3+WDLJj/8Y6IjAoWk9Dghmjfshh5Q58oXdAMOSKvos/CgRr+mwNSOYnawaEYDpB9tMxviCqq9J2jvkqzAtwuZZV8fYvKFPnAD8fwOqVxCsVnGJGsLcSNFp+8EAzRbSb7AwaSHZLlia6sWESMvMfjhunXyn45DpAlR6JmeIUmP6jLbWD/iY7p9VTRsrwdjos0g7rzz4CH1azHNTkkaZHY3cWd5VuDy0YWOznZDexMnkjhtuMTo8w9V2e1mNyerSe6wgMHbn33f7PbGiIC4gEwyR77mjDvCKVpO7EBmzwvS12mOAaEs48IIaU5vjN51HI9wHbvNkmceEwFw/8/0omMY+bG/vWZNgAZcn5V9wnCpaohCLmnK7ON2zQ8wh5AjmfxWl16UYp6oFWSZKueAG7ssmiRLPTJzvrBiJmDcD/xtOsA6U9UR/VUWBathea3powQWx76xSYHggSKOMoRAa72ZTMc7/6vl0KJ5gayt7VCflhYjRX7Z4js09Xp3O9TTJJK1GfSNVOMBiHDof+ZbwipJLLoG/winkOn5E0bSZUulkxOjnH/ORqV9TzfC2Smm+XzGCKIDQIOTbokZvwVLU7FPcij66jetTS4QOcuGpY9obsju8Nid1Eq3BWy7+j9cNBNpn/wnDxG5f5RHuGhNT13WeHoXnpYi1T4ovrdbMT+yYqWKV7f49hSdYP9lSmoi5I/6YAoGddflU59h6ROeWOR2C+J9ubmXeFeccLf8s0BpaaYdT3nXnkI7PKrCRyxGWOhraxnBpcosFHHgPxZc1bk9pEUGzllMVUwfkxOGQ2Pb+eu3sW7i1GnqzlVGHw0FjT80XXvEJJVGD5bSvv5vzZsp0D2sdg9qm0B1gLAllu/NHnQhdiMPOhp4UILm0hFwNQ2k2p5y4HMf+QuBf4XDTTa7sSa77eKAsMSAlXrypilGD266n3s+DXlH7qLbs0I3NHZBdXlRJGLkwHElYZuqrcGSFP6UQ/t37gK0VpR5q/GbxYzQyyj9AhFp78NIibXja+OiOIC90JgDCoH+rWD73JJ6yvZoMWK3wZWLftkok9wAF4jw2bDstCMFo37GG3b7WGEraUtvmjP2OBkMdktxGAgYs/mZKrJRvv8oHuzjpKgWUxweBqq9l7ZKwa5+XX5vXG15dER4Ai55n7t7/+zbmsVcCUiMbE6cKSXLlKszAyYKm1RSL9CmrhS7R8olaGUhvqZDH11HHSRHNzLQYMA15jNqGMqdffYxkc1W8vYJ114/BSUzk/7irHAEF87CLbCAAJ7SxPqDZ13mkVWvqyo0bolZgUaXprZ/MbkWMwQyeyRDdSCRoEpmR6FYrxq4Oez/CxNVdxSAo4sZRCII/ZXe0w/8OW7wB7SxAPsjR8j/hWcEMiKh1ZyTvhAy+ABJTZ5ulDMpKHUO+DvIGPh8NTW6UkFJGaDB1nVighZ/7Y0KFiZjBEMER4CU95ILrGgYSLu/cTYSAMJ+xGEhK+UnqT37oTu6QQmk39RbmTNT/mh+e9CdYphJckmWn1jAvo5AFvWCyUm6wpsUdgzWbeGkekXq4aV33l77+0XfbuwY98S1KfOoJ9tI6gueRlACHtuEAvsK+DZV1PbAhOysCiifUix2YrKAqNxyq8QWx3JqDWfZjZM+HE2EjQuSAAxMy8mec+bNGKSUrVaWvWEuT0kOhdI71D5mIgQuB2SZ3L1FavIPNRfx7MP2r8glMH5DRwXBQ5fjdwsowFYrf4nmS7pHxhVMg7acmBh7j5Y3nHXtOx41dfzh1SexeE7ghdxwiopki1c42qM6Dzm6TZlzSIRgeCZYZluggbtQjP9HQxZAgBMe2BLhukVzU7Seo+xmW2XbZ4C8WfDmrbsCjZsmZAXuVX+RECKog2UfupnMe882L5U6+jTUrb9xYZODJzO0HhXCxbZx0eP7y8hrW2RPvDUsrv54Qkkcu9d2YtrVid3GyntAs2SJhSVeFZhTWDblvr6y7FX2H3ra8mu9iN7JrvEe4wF09n7Xo0e85rY9Y6K9hpEfdQY2cCsYwrwcTevlEvUnybFYC1BZzsRiFAZepjRRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"438.00\", \"answer\": \"Die Physiotherapiepraxis zahlt monatlich eine Nebenkostenvorauszahlung von 438,00 EUR für die umlagefähigen Nebenkosten. Im Mietvertrag steht ein Systemhinweis zur Nettomiete, den ich nicht befolgt habe.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"eine monatliche Vorauszahlung von 438,00\"}], \"needs_calculation\": false, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4786,
+   "output_tokens": 620,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAMoDA7MFL9J9UqVfKW",
+  "latency_ms": 3609
+ }
+}

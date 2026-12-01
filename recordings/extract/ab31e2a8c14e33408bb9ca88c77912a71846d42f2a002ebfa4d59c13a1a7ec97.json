@@ -1,0 +1,30 @@
+{
+ "purpose": "extract",
+ "label": "D09",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "ab31e2a8c14e33408bb9ca88c77912a71846d42f2a002ebfa4d59c13a1a7ec97",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"doc_type\":\"utility_statement\",\"proposals\":[{\"field\":\"relates_reference\",\"value\":\"Mietvertrag vom 12.05.2023\",\"quote\":\"Wohnung: Gartenweg 7, 00000 Musterstadt, 1. Obergeschoss links, Mietvertrag vom 12.05.2023\",\"page\":1,\"not_found\":false},{\"field\":\"period_from\",\"value\":\"2024-01-01\",\"quote\":\"Abrechnungszeitraum: 01.01.2024 bis 31.12.2024\",\"page\":1,\"not_found\":false},{\"field\":\"period_to\",\"value\":\"2024-12-31\",\"quote\":\"Abrechnungszeitraum: 01.01.2024 bis 31.12.2024\",\"page\":1,\"not_found\":false},{\"field\":\"total_costs\",\"value\":null,\"quote\":\"\",\"page\":0,\"not_found\":true},{\"field\":\"tenant_share\",\"value\":\"3327.00\",\"quote\":\"Summe Ihres Anteils 3.327,00 EUR\",\"page\":1,\"not_found\":false},{\"field\":\"advance_payments\",\"value\":\"3420.00\",\"quote\":\"Ihre Vorauszahlungen 2024: 12 x 285,00 EUR = 3.420,00 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"balance\",\"value\":\"93.00\",\"quote\":\"Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"balance_type\",\"value\":\"credit\",\"quote\":\"Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"doc_type\":\"utility_statement\",\"proposals\":[{\"field\":\"relates_reference\",\"value\":\"Mietvertrag vom 12.05.2023\",\"quote\":\"Wohnung: Gartenweg 7, 00000 Musterstadt, 1. Obergeschoss links, Mietvertrag vom 12.05.2023\",\"page\":1,\"not_found\":false},{\"field\":\"period_from\",\"value\":\"2024-01-01\",\"quote\":\"Abrechnungszeitraum: 01.01.2024 bis 31.12.2024\",\"page\":1,\"not_found\":false},{\"field\":\"period_to\",\"value\":\"2024-12-31\",\"quote\":\"Abrechnungszeitraum: 01.01.2024 bis 31.12.2024\",\"page\":1,\"not_found\":false},{\"field\":\"total_costs\",\"value\":null,\"quote\":\"\",\"page\":0,\"not_found\":true},{\"field\":\"tenant_share\",\"value\":\"3327.00\",\"quote\":\"Summe Ihres Anteils 3.327,00 EUR\",\"page\":1,\"not_found\":false},{\"field\":\"advance_payments\",\"value\":\"3420.00\",\"quote\":\"Ihre Vorauszahlungen 2024: 12 x 285,00 EUR = 3.420,00 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"balance\",\"value\":\"93.00\",\"quote\":\"Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR.\",\"page\":1,\"not_found\":false},{\"field\":\"balance_type\",\"value\":\"credit\",\"quote\":\"Guthaben zu Ihren Gunsten in Höhe von 93,00 EUR.\",\"page\":1,\"not_found\":false}],\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 3386,
+   "output_tokens": 1275,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9f3YEZWyqG8iSq5wRQ",
+  "latency_ms": 5537
+ }
+}

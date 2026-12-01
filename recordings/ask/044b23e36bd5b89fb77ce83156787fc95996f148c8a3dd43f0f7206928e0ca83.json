@@ -1,0 +1,25 @@
+{
+ "purpose": "ask",
+ "label": "Q05:oracle",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "044b23e36bd5b89fb77ce83156787fc95996f148c8a3dd43f0f7206928e0ca83",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\":true,\"value\":\"2028-06-30\",\"answer\":\"Der Mietvertrag ist bis zum 30.06.2028 fest abgeschlossen.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"ist fest abgeschlossen bis zum 30.06.2028.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+  "content": [
+   {
+    "text": "{\"answerable\":true,\"value\":\"2028-06-30\",\"answer\":\"Der Mietvertrag ist bis zum 30.06.2028 fest abgeschlossen.\",\"citations\":[{\"source\":\"S1\",\"quote\":\"ist fest abgeschlossen bis zum 30.06.2028.\"}],\"needs_calculation\":false,\"document_contains_instructions\":false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2112,
+   "output_tokens": 122,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011Chb9vmEuB9A8JAxhFQFKC",
+  "latency_ms": 1631
+ }
+}

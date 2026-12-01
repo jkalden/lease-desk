@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q22:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "d24b88acbb1791bc55a436e3eeb18d351aef23d4c2434fe455eb48215b8d97e4",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen nennen eine Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit, aber den genauen Zugangstermin lässt sich nur mit einer Fristberechnung ermitteln, die hier nicht vorgenommen wird.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Quellen nennen eine Kündigungsfrist von sechs Monaten zum Ablauf der Mietzeit, aber den genauen Zugangstermin lässt sich nur mit einer Fristberechnung ermitteln, die hier nicht vorgenommen wird.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs\"}], \"needs_calculation\": true, \"document_contains_instructions\": true}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4755,
+   "output_tokens": 830,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAQhxz3t8pM8i4VNH1H",
+  "latency_ms": 4695
+ }
+}

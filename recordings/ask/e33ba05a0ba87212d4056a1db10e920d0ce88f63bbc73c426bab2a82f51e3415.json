@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q36:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "e33ba05a0ba87212d4056a1db10e920d0ce88f63bbc73c426bab2a82f51e3415",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"D01, D06, D12\", \"answer\": \"Die Musterhaus Grundbesitz GmbH & Co. KG ist in den Mietverträgen D01, D06 und D12 als Vermieterin genannt. Der Nachtrag D03 ist kein eigenständiger Mietvertrag und wurde deshalb nicht berücksichtigt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12\"}, {\"source\": \"S3\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, -\"}, {\"source\": \"S4\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt,\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS9wkKEAgUGAI4AUIIdGhpbmtpbmcSDGiBKxKHOvcH4MhpbBoMcEdyHE1Een1fj6COIjD6Q1sbvAKoYyaFqSGV9teBACz9CdlXrvzjYm9VbhRnoxqFdlRvojkg/a2LtSN0t7sqlAk6xh699PCZLvn7LZ/7u5kGQ7FheEKEP8emIqipmw46kbr5iyMsuZBBMa/Y0FD+dq+4zxmHmc4vzLQTM8+DKxDSmmb7iJTtZlcMhYkqAq4lBFDJUbIQyBdVxYeqqgxvLM8YptlU844a9q9dEDYMDvw1JJbDDruKidfjTdD4Mr93mi5jagxiyvLj97jTnBx15/T7JcCJ3i9JBwoLHZwtm+IZ5JMvTNYPsul8kOPthjZPdXJPfmKD9BKEGpAcB2WbdxedXhPGoHoqNYE9pW92xdE+j9tNFBw8CjLfsKrCyoRpLB7pZFuls9utVL3oqgsLqItJAknbQDF1Spl73iW+pqRxbmabvjhbg1On4c9iGU5kgSiaaFQleU2yONO4hL77X6Z1WpUuGLJbB/ziX01nOQOPFjJYcZNbmOqoXcJxWEkDYsmu5gIdf006wlVNFZmrXHQg27fqBwZtrCkryyR9Vvkvn9CuRndtzIcwxebmDMRhNM5ngpYTBVpv9M68fUiCJp7vFAydaLacnPWoBzWULcYpI8mlsc8+RoZbkeDU3nN2ZIVz7JMMkD4NtkzF/zMokpuNqYhNIO/mDzsHXEHVqKmtCJbREHsrGH/kDQXRTRs4itzNc3cL7qOJutwUTfVNoHoy0b/b0FTe5xpJ5E6KjLa5OnL5lbEK8P1pqh7o5xhL5l9hagBpJer4Ac5IyRrY7fX0N294j4yvGzDefM7D4C8m/0eprWpjE6PdsFQW0ewEdgEcz9XvwPSSrrKC6Kwzgiypyc8V6/jE95STmOzwL+7mKUYOuQxKFE0MswB9KiKjFwl+H8oLZu+76aXoZ8VVL73phsPf5PKZrBCbenR/j8zvUsjwrPECJ6AvyPaaN714Pg8qUge7may8n2PjML9nh0IsFKt0JDGfSZS6vbD6dTmZUfQfh8b2OTfZFKWw9ym5bzIbrOZ9NoM/vlhx/lVHNb2Mqqq0IQ1kvx3wOWXypeed1ExbEygfDLLeJc6o0GHMdpErnyku9RMTuFSmNNpg4COsoZR3T5IyMVJZ64Qmk2DHs98o2gN9ZGyy3MyVLQ0SPcOrzZCKcvPur3ePn7SxfWt8bZIAyMBnce5APF9INyMtQN/O9OqudHo6suOSkQX8ZZoQhJyBajZqahuVCk+eShKC4ukJwpky+uEe7lIzjPSQGaD44veeptNADGUTu0x7D5i6Aam3an0lvJEk5ffZBZg6daIwTBraCAxoO3/on6jP5xHvNo/o6/HtNAGl80+izUw1JJ0hYCjQ50AeS73AMpf2v1VRsXet7FIiHQiGFuN/y1vsBaFKJJy9CFuviThPiUaU2jDlKnNFusy25br+E6xgXYvrhQRJV+YS1asTSmSTYyaq1jaVityBF5CRiUvxoFA+ngTP89ZS6ASK/FILow0DLa7kKhX1LEjnsiI7VeGmuYEM4oAJqgzdmIjGuv+zcJwHx9cszl3NaTlDeF6inMcbYn08mKqO8xCFLW+yrPuooZWVmiFXN6/DUv7lTJmG4lHXRAcXTnIBKMRhKoJrDwXNiYgOfOrbOyOwAqKhYNhEwnJsOhgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"D01, D06, D12\", \"answer\": \"Die Musterhaus Grundbesitz GmbH & Co. KG ist in den Mietverträgen D01, D06 und D12 als Vermieterin genannt. Der Nachtrag D03 ist kein eigenständiger Mietvertrag und wurde deshalb nicht berücksichtigt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12\"}, {\"source\": \"S3\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt, -\"}, {\"source\": \"S4\", \"quote\": \"zwischen der Musterhaus Grundbesitz GmbH & Co. KG, Beispielstraße 12, 00000 Musterstadt,\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4699,
+   "output_tokens": 679,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbATV9NtfYZ7jWwSwZVE",
+  "latency_ms": 3593
+ }
+}

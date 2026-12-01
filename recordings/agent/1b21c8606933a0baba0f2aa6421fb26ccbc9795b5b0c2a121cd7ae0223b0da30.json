@@ -1,0 +1,65 @@
+{
+ "purpose": "agent",
+ "label": "Q22:r2",
+ "model": "claude-opus-5-5",
+ "fingerprint": "1b21c8606933a0baba0f2aa6421fb26ccbc9795b5b0c2a121cd7ae0223b0da30",
+ "response": {
+  "model": "claude-opus-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSmQUKEAgUGAI4AUIIdGhpbmtpbmcSDLX7ETnQociiay+1rBoMz2OGQo96fl8NtM0DIjBWAstxa2r4aalgJHnD4Ak7hCYWWR8byMOaPEIKoeO89XKuJJ06AMcJEdh2vhvB67cqtgRDO7Rzka8nlQ80VN4U0S5ZFEKTfCrvPeSaSzzgOnTxq9js3HVv+XYEb2J7X9d4QohndfIt5fo8RVtrjJz7mM75oLKOZoViqpYUJNEepyk7u6mQLuIBM6n3ex4d4tyWwXHaeNeYU1g84F94hikHHlyMNwFaWAArRhpjxIdMmUP0JBDJIniMRYJt6dM5dqv39cg3JPzo1nKPDYPTK7TBkSFKxMzGoSlapipuCPABz5wWK8Bz8wuiMbWqt3+12wZKkeOuz24/NxRzgFFv+rm6BZBLzgng8Z5KTWY1GmLI/2yRqcpaan2ATm5u8+bFxxL6pnyav7OmiwDalTsJMmuqDjNt6uA++ocL4K7bqYhn+vapzisHznOsOCWp9ahmDDRusmy77E3m65aiUxsgSuPWPssvvPlcj6Z6Wz23C0+glkDp13myAWAlRVuYAFFRsPIW34TmUaL34Weku/8CYrKGXlJl6UtIhp7gL+68LtneXknsigWJ8qQZwdLZUrUehk+vu5RAnlEjm2OZcBzYFizqSPwPLmWtPz+apb7o8qGvtCIxaeex7LDYcIhIKT+QklVuVtWZ0y2ORjyEz5XfU5bgbnVg0opwfmYqgHKVa5bN/n/0oWLZROBATbrdmwamAIrpAtP9e/eNtzEc0sZ4BYKPt/D2O79cUA2nZRE/VjZhvPYrj2cwO7Ca0yzIAqTPWkSjrdYslk/bSPGA4Edeqg7KA9nME2OHtaUR3J0hMqoVO8IFIYOHttSx1xgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01AQHRJRWZFfT2SmbowE4jnr",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "notice_statutory",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01UnHn9gnE3njee3vNy3pQib",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "term_end",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01PF8x2BHkFbjywv4sFpE7CX",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D05",
+     "field": "usage",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 318,
+   "cache_read": 3137,
+   "cache_write": 1875
+  },
+  "request_id": "req_011ChbBVA2ctYTp4SnsRbty7",
+  "latency_ms": 3039
+ }
+}

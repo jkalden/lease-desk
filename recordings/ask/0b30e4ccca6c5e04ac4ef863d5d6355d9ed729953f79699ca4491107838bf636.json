@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q21:hybrid",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "0b30e4ccca6c5e04ac4ef863d5d6355d9ed729953f79699ca4491107838bf636",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Frist lässt sich nicht direkt angeben, weil sie neun Monate vor dem Ende der festen Mietzeit liegt. Dieses Ende ist laut 1. Nachtrag der 31.03.2029, die Frist müsste daraus berechnet werden.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Option ist jeweils spätestens neun Monate vor Ablauf der Mietzeit durch schriftliche\"}, {\"source\": \"S4\", \"quote\": \"ist das Mietverhältnis fest abgeschlossen bis zum\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "CAQS2w8KEAgUGAI4AUIIdGhpbmtpbmcSDMubVUQFe99djSCRJxoMpsDLtb5ESXbVJqOMIjCOvGrkf2xy7FOhHhdxWhqHlWcFkq+dipIBuB4ijANXtqhc8OpisX9mUn9rNWkmueQq+A5inCvcdbDITUDmyX1yMCUYmBdJbEqzmGd2Ht6QG45znJG05TnSmezBFfYDNnlZJfFhv0xRyFZt2pZnLbqQxwObLd60o0AWBMB8BT0yFGdHwSrqWb9CZo1O0Strf+ijO2oCKv0lfGTUtimjPlgV6HtLG8rXiI242ZRLy+4YB5CVGRqNZCfWoC5F8aUvQ6m0YMjDIasp4n+UpxgWg7hkjmP57+e2kOIYzCZJrOD6JHDoOG+IfokUye+GMzyr+dHbnIWtGWKor77AYHSpJO+jnu8lHZi5IUE+BrKT4iLjLcchnUcz8gGhl3LwHJbjFRDpsLHFfn3zyo5glhChi1elyF85bJjMYaUlbSaANDlu5Y8ifti9qFSWJdKGzzJ1uupQzzyyoH8NirM38VkijkD5G/iGbgPEqlMdcTd5h0ROas5WV+Ovsiw3bBsyVBoGUHSbTNNfKEsMPIdAqHkTBPtJ/gVryIo6VjWxJMoCgNQml4jrJ0tFZLcimRZTGNMvYsbO122HwYnzk4IHV1iggstidqoB0zfh1JhAhOfJHoVSD+qOvfesNym/yM6wrMbQmZ4ybsaGOzNVyof2M5yk+7iYivqnSOC5LnlhzqwHpAcf/gwIGF6yzRk1XYPict7CzABSpajw1lgo6a2HYc+IwnHxVYHHzAW/hMFAWl3KbnveZyz9Bd89eN8HpAw2tta+huJoZw8fdc+B3wpPOcdxZczZ0B/PEIJG6DmZ3ZG0yDZJ5YCRV7S6NllXcdmyU8Bo1n4cjDc4YEMyxRpCFWREhx6SFKkpLSkXtZ0U+iYDXPKIKqFn8Y5jzFeEGf8GVgwJWR2DZnfw/W80Nswta29LqrdZSq8/MH+V2jSD1vKl5wmwhlQy7AVLhAze+aJx05UdoZENG5k0eSoLxoMaGQGCbSGVLTf0e3sVrhKQOTSAwvkbNi8S9DISjDtyfs18+CBQi9ldnezExWxauETlDsqo1H9rhKw7R3Mpl2oBs/2Q5wZT8FOUvd7sWXHrHIPsYE+UvbmvWqLwCFxEMFIhVRtTmL5H50zE4Ol2VjtpKs7xgIrWOeFL2/X9JK9py4myL0MtpKDx09oZHfvSvzppG5n/gZ/46QjJA4w4mfTttRk7MmV5qQILbJGWOuahshzIMszAlsAZMNg3lJvLYeyHVUcD8ghs3xry0lX2gqviTFzktA5Lgsz5bAbl5x0+ZWB1Q1/PsnWC4VVMS1KFeGfMrTs59vXIGF2Uy4zfMhXOMh3wgYlc1RbKfOzf31frNMsZFh9AjQiBTtTjZ9EB6Yyom6abfIPN0QnYSqXLZ0uhWiFr9iE23nj0/HG8VvkRsYTeAIBQH7mnloE6sjvGw8KuiaE+LMcx7i3R1Q1wnY1kpMZ2ERBGc62HEpYZZG90rz1CFUtEIb8SqGgFK+Mcjnjeblz6iFPaCRHmf8egS3j5cHVQyLihVKBU9Y+S7/HvAtJLaQYLs34jrXHFZepdEq572EL4jdQin+WJPvFNzFm9NgHg75Fof0h3UJTVqGnBHQjSZMu3u9xJJTjGoqfesskD7zrvjTL8vHaQ1aBb+GbSGEbw7jwVWJm54cQ5n/p8jJl8ACmvNA1CRsZL67r1pLEIrjmLUv8Ycx9DWuCH4qiL9PT5ePCiOccIwpslEnRJ/YM1rdLzMAQb1ryfusHjSoEWTYQ/X1+cf6XbKG+8IkE7m2WtFaDkukbWG/B84cBwp72zU/KzyuoLMMgdwMvgvlgYnrxUHmK6Z6UhVZMaJZWdPWTtjhNCOF12bJ+IJTwNM4QLcwTtf/jB2XzfIS5cKa4mZSyymHhwnC/rhOBliv1ruEkSSMJ2lO+SKzY1zNNJCthaTp74gsWmS2pTsl3anWNlh1E5eIPfUHEgxSWYdALowbaib1DcDoc8hf4LQwUNqbvFMl/mts7NrTTePOamU7oa7QbKal7jtxyJVvpV1gWVL0jf1pL4pGkMZBJvFN6ppW+pvPvNnTm3ioQTIlXIWs0lrcrtYBw1Z5R1876kHqdXEbDxhca1i72PVd/Gv/bZri/McMMYpEBAxye6/WaIhml8pufoCouLo+nX1XL4TdTHe8NRsLn4zuUi4wP6gXMKzgArrsDNBDngG0/NOrkZodfQwPDD4KyYq5kS1hjVzUfFB0EN2BtgM2YB8OgF/aON5Q3VYHPMshzcpoGnuhBJIsg6UvwUyGay1/VpWwbVsz/Dx2wd+qRZdDsPFc9HEoJAI7pviNSSONB3+/WU+e4TL7vWsf39na+YEHljzQmcn5IMAGWeAT/LLFjVGWH3ECopd+vAJHpo/zY6LZBFJYPcZRmO+vfaa7Gn5C3Q+s4FCGFQ7N02AsnTJW+Bq6eZDAuuHfCYJNJOucjaOFPyK+Q6QxurFQiDORZEC4/J0TAF05KZzQKlp34wg97TGev65MUyjL/EClzcJGRchRl+q9IGh5sNzQosgOA9VHmSbaUqCzBcksUk4bXxslh9y9M46LpWm+DdXezEU98C3Xh1fg98Q4icbtjCdjx39yaiXwJ/5nOMTkXTG2yhP35N0YL0LtH2BH6mGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": false, \"value\": null, \"answer\": \"Die Frist lässt sich nicht direkt angeben, weil sie neun Monate vor dem Ende der festen Mietzeit liegt. Dieses Ende ist laut 1. Nachtrag der 31.03.2029, die Frist müsste daraus berechnet werden.\", \"citations\": [{\"source\": \"S2\", \"quote\": \"Die Option ist jeweils spätestens neun Monate vor Ablauf der Mietzeit durch schriftliche\"}, {\"source\": \"S4\", \"quote\": \"ist das Mietverhältnis fest abgeschlossen bis zum\"}], \"needs_calculation\": true, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4732,
+   "output_tokens": 802,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAQNMH1CjLawZqGB1E1",
+  "latency_ms": 4570
+ }
+}

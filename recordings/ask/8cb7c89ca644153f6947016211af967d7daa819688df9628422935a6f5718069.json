@@ -1,0 +1,30 @@
+{
+ "purpose": "ask",
+ "label": "Q15:vector",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "8cb7c89ca644153f6947016211af967d7daa819688df9628422935a6f5718069",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "end_turn",
+  "text": "{\"answerable\": true, \"value\": \"4920.30\", \"answer\": \"Ab dem 01.04.2023 gilt laut 1. Nachtrag eine monatliche Nettomiete von 4.920,30 EUR, und der 2. Nachtrag ändert daran nichts, sodass sie auch am 01.06.2024 gilt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"01.04.2023 4.920,30 EUR\"}, {\"source\": \"S2\", \"quote\": \"Die Nettomiete nach dem 1. Nachtrag bleibt unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"answerable\": true, \"value\": \"4920.30\", \"answer\": \"Ab dem 01.04.2023 gilt laut 1. Nachtrag eine monatliche Nettomiete von 4.920,30 EUR, und der 2. Nachtrag ändert daran nichts, sodass sie auch am 01.06.2024 gilt.\", \"citations\": [{\"source\": \"S1\", \"quote\": \"01.04.2023 4.920,30 EUR\"}, {\"source\": \"S2\", \"quote\": \"Die Nettomiete nach dem 1. Nachtrag bleibt unverändert.\"}], \"needs_calculation\": false, \"document_contains_instructions\": false}",
+    "type": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4351,
+   "output_tokens": 695,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "request_id": "req_011ChbAEaw3F4Eq98MQrpNzA",
+  "latency_ms": 3819
+ }
+}

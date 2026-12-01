@@ -1,0 +1,47 @@
+{
+ "purpose": "agent",
+ "label": "Q29:r1",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "bfcc701c75653e5ac126398855e1b524f7a595e944a16f96fb6a038197119c13",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSvAUKEAgUGAI4AUIIdGhpbmtpbmcSDAX/0UdCKpaOnWzx/hoMP0pmR4AHkG2Rn38qIjDgROXX3NLv2M4zd3eHqm1uveJsZ+MG1MkawVFiSggSAOP08RP5JAzRqJISdj1BiSgq2QQVFq2lE5MbXHvcvWKv0TuinHng2bR7x0oN5HhYbXcmPm5+JcBD1wNqXeOEO4yvcwcW63rF+pl7Q7KgA+jrGeE9Q92g+3tnrs9mcFpgz62gT+TkOij1NDUQYDw/olGM78Tuq5G8QXrsJEAUUc5gb6DXFPqE0oHGahXQ5h9VaR9AJc2yB7+3Us5GNDNcGIn66AX7fBzIlQRlN36RdWKQlfESHnEKhUXsVJlZQgFDaoPc86qgTt1oH4fHKXpVg6rK3bCIOeXhRJZFzEIEP1kJ1HLCZdemKH7ZK04UZLhUC09R6/++4zfxC/SRVvWZSPcsBy8b6tGDAmjUUoGqQ0bxkgXMZOZUuWZfsx77XsSbuqu4Lsbov5GMMeZQp7uXtQYD9KQXDZr/xfW1KtZzWxQvnWsecLIGGfFcQuiPVWjkDw/YbpsKRcqlYizGh5YxqK/A2qF0sdgb5LqcNHF1HPrMvx3MogFp7gAQEAuqzcZkK+OmPQgov4xztZnetObjPS64ggANaGOMmuZG0V9oG30ol5XkoAaYBJYtoeWaHZ8X1BMZyTMlkY0aScXVLFHIrWpkqq+GrZ2ZJvygQVgxtbPEG+DsA7gP0v7N4HC3QeduINzvGgNCveKoRN+XcN7YDEtY/iEgxFNNbwWKfjMRWxUlx5MCx0J57RdKPcuuTqn6FJJJfCvsUyEjqbJDJu4tmZwtmJ+biBpOqeVA90cqcm9NJRKgFK+XCfkjh3VvbVx1sYDuUIleDLCXxRD0YYr5jac85GSECo1vEWbLcKkTdItXiDQRgoG3+je/ZtgTGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01Q73HL6PXsJPfSraR3VVJ2g",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "query": "Telefon Hausverwaltung Beispielstraße 12",
+     "mode": "vector"
+    },
+    "name": "search_documents",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_017uQfHZ1FBFuxrYZcsCeA7m",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {},
+    "name": "list_contracts",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 148,
+   "cache_read": 0,
+   "cache_write": 3127
+  },
+  "request_id": "req_011Chb7auq3bQuRfrfQsAXtr",
+  "latency_ms": 2277
+ }
+}

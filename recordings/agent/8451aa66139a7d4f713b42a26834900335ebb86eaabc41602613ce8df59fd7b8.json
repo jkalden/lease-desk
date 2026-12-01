@@ -1,0 +1,91 @@
+{
+ "purpose": "agent",
+ "label": "Q23:r2",
+ "model": "claude-haiku-5-5",
+ "fingerprint": "8451aa66139a7d4f713b42a26834900335ebb86eaabc41602613ce8df59fd7b8",
+ "response": {
+  "model": "claude-haiku-5-5",
+  "stop_reason": "tool_use",
+  "text": "",
+  "content": [
+   {
+    "signature": "CAQSkgYKEAgUGAI4AUIIdGhpbmtpbmcSDPd79vXxIOm6jpE3JBoMt1JaTixTEqUuj4niIjDEJpai3XT9HjiNwMAB1e4yTzk1sdS+Gt9flgEJfpgX3fKazlECy1i8DJA5fh4BSg8qrwXTj2kJYX5Qze7GAyousCdKFaPCq9dC7u4nSdM2jBADvEXoPcfUhS9Bs69PAlTqo8EMoBGxMuLu3v0SK1IaO2gCtAyBquU0f4QzADM4FwZHPg6YgwXFiNby8PsTylyVKso9+r3QBSRdQv4HZDPtJIbRB8DblRa+JK7Z55wLNsgBK/uGuWasM1XdY6nu8qdrVL5AzBZ8PA9QQQQmIsfrnPYOlD0+8SRuFav9+H7B/DvhepuivmnhZ1J+RZtjiEWUOSsJxv8uHBqtMG0wiGQ7bYm//a3YO3366XiJS5i8RgoycFZ6Zrr91t+mFya2/W18vfoMeWmf6w+RsNQcepqw3UGpBvqeYcVWrqebCQrphOTxT71hYMcRkVgoPhLkftw9bWvjOBrbp+e1xcEgO+us06jW44PnFtxnmN0LCs6s7wx8ApFcqblra9O5zPF+l3gy5zgj8ysva0HOhn8OLsG5FLoVFc7s0nwevnmf0aw9NWTN6YnV1jZcKyze/W6wkAM8Nhoxmn/7ng/e8853esisz5FHwFsCqz0COFor4ircfYFoT945xfh+UxotdRXbVyEPYhDYVGtVt52pFYNJdbnPK3cD2Q/q/t27o4j1NRR+znb3Jjl4ffeDvPEpYPb+L6BccxVbqGy8EJTzAQfo7JCVaxkWq0u3dtXUB6UEeV8To+6ERNHsXyLNhFpCTx6wm6p6SQ+ieALtrp8ixEaqb6PVczT85OeK7O6EB7Vo6gHX1Wf6M1mIC6JWsn3sgWcRUqihdEekv+EP50kUqkEsE2B/1SL4ciwuzfI6MLbr6NOABf8cm7hf0O747SSaP+2TdsfH3UnNsvC5ATKcGTI+b1nxUK4B1uhTzMJkJSULGgC4mF5k6YbWYGtHS6xq9REBuOM2q3DZGHAVE5giPcNWqGsTux4YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "id": "toolu_01JptQnc5aGSAR9F1ksxkPF7",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "notice_period_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_018opRNR4xh1FEKVJVRcdNoP",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "notice_to",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01V9brCjjBAvXYHenevQRRcE",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "term_end",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_016Tfq7oBDAd4mj8ei9RfjU9",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "renewal_period",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   },
+   {
+    "id": "toolu_01D9nBqRmqHeHU49f2nV1HmY",
+    "caller": {
+     "type": "direct"
+    },
+    "input": {
+     "doc_id": "D04",
+     "field": "notice_waiver_months",
+     "as_of": null
+    },
+    "name": "get_field",
+    "type": "tool_use"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 532,
+   "cache_read": 0,
+   "cache_write": 5050
+  },
+  "request_id": "req_011ChbB4ye7XHnBtJrc82mA1",
+  "latency_ms": 3225
+ }
+}

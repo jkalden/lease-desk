@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lease-desk answers run</title><style>
+:root { --bg:#ffffff; --fg:#1b1b1f; --muted:#5f6370; --line:#e3e4e8; --ok:#1a7f37;
+        --bad:#b42318; --warn:#9a6700; --chip:#f3f4f6; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#16171b; --fg:#e8e8ec; --muted:#a0a3ad; --line:#2c2e35; --ok:#4ac26b;
+          --bad:#f47067; --warn:#d4a72c; --chip:#22242a; } }
+* { box-sizing: border-box; }
+body { background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, -apple-system,
+       &#34;Segoe UI&#34;, sans-serif; margin:0; padding:24px 16px; }
+main { max-width:1100px; margin:0 auto; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:28px 0 8px; }
+.muted { color:var(--muted); font-size:13px; }
+.scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; }
+th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px solid var(--line); }
+th { font-weight:600; font-size:13px; color:var(--muted); }
+td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.ok { color:var(--ok); } .bad { color:var(--bad); } .warn { color:var(--warn); }
+.chip { background:var(--chip); border-radius:4px; padding:1px 6px; font-size:12px; }
+blockquote { margin:4px 0; padding-left:8px; border-left:3px solid var(--line); }
+details summary { cursor:pointer; color:var(--muted); font-size:13px; }
+pre { white-space:pre-wrap; font-size:12px; margin:4px 0; }
+</style></head>
+<body><main>
+<h1>lease-desk: answers run</h1>
+<p class="muted">2026-12-01T14:31:26Z · commit 3db3940 · goldset goldset-v1
+ · model claude-opus-5-5 · modes vector
+· invented test documents only</p>
+
+<h2>Summary</h2>
+<div class="scroll"><table>
+<tr><th>group</th><th>metric</th><th class="num">value</th></tr>
+
+<tr><td>vector (test, n=28)</td><td>correct after citation rule</td><td class="num">64.3 %</td></tr>
+
+<tr><td>vector (test, n=28)</td><td>correct abstentions</td><td class="num">100.0 %</td></tr>
+
+<tr><td>vector (test, n=28)</td><td>citations verbatim on cited page</td><td class="num">100.0 %</td></tr>
+
+</table></div>
+
+
+<h2>Questions</h2>
+<div class="scroll"><table>
+<tr><th>id</th><th>mode</th><th>split</th><th>outcome</th>
+<th>answer</th><th>citations</th></tr>
+
+<tr>
+<td>Q01 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention</td>
+<td>Die vorliegenden Auszüge des Mietvertrags über die Lagerhalle Industriestraße 40 (D05, nur Seite 1) enthalten keine Regelung zur Kaution, daher lässt sich ihre Höhe nicht angeben.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt</blockquote></div><div><span class="ok">D05 p.1</span>
+<blockquote>Erfundenes Testdokument (lease-desk) - D05 - Seite 1 von 2</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q02 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>146.00</strong><br>Die Praxisräume im Erdgeschoss rechts der Beispielstraße 14 haben eine Mietfläche von 146,00 m².
+</td>
+<td><div><span class="ok">D11 p.1</span>
+<blockquote>Vermietet werden die Praxisräume im Erdgeschoss rechts des Gebäudes Beispielstraße 14, 00000
+Musterstadt, mit einer Mietfläche von 146,00 m².</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q03 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention</td>
+<td>Die vorliegenden Auszüge nennen keine Höhe der monatlichen Nebenkostenvorauszahlung für die Feinkost Sonnenblick e.K. Der Mietvertrag erwähnt nur, dass Miete und Vorauszahlungen zuzüglich Umsatzsteuer gelten, und der 1. Nachtrag ändert lediglich die Nettomiete.
+</td>
+<td><div><span class="ok">D04 p.1</span>
+<blockquote>Miete und Nebenkostenvorauszahlungen verstehen sich jeweils zuzüglich der gesetzlichen Umsatzsteuer.</blockquote></div><div><span class="ok">D10 p.1</span>
+<blockquote>Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR auf 2.918,40 EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q04 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>2024-03-01</strong><br>Das Mietverhältnis über die Wohnung in der Lindenallee 21 beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.
+</td>
+<td><div><span class="ok">D07 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 1. März 2024 und läuft auf unbestimmte Zeit.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q05 <span class="chip">A</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>2028-06-30</strong><br>Der Mietvertrag der Kontor Nordlicht Beratung GmbH (Einheit B3.1) ist fest abgeschlossen bis zum 30.06.2028.
+</td>
+<td><div><span class="ok">D12 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 01.07.2023 und ist fest abgeschlossen bis zum 30.06.2028.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q06 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>266.47</strong><br>Die Nebenkostenabrechnung 2024 ergibt für die Kontor Nordlicht GmbH eine Nachzahlung von 266,47 EUR (zuzüglich gesetzlicher Umsatzsteuer, zahlbar bis 31.07.2025).
+</td>
+<td><div><span class="ok">D08 p.1</span>
+<blockquote>Ergebnis: Nachzahlung der Mieterin in Höhe von 266,47 EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q07 <span class="chip">A</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention</td>
+<td>Die vorliegenden Auszüge des Mietvertrags über die Einheit B3.1 (D12) enthalten keine Regelung zur Mietsicherheit; Seite 1 endet mit § 5 Indexierung, und die Folgeseite liegt nicht vor. Die Barkaution in S4 gehört zu einem anderen Vertrag (D11, Beispielstraße 14).
+</td>
+<td><div><span class="ok">D12 p.1</span>
+<blockquote>die im 3.
+Obergeschoss gelegenen Büroräume der Einheit B3.1</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q08 <span class="chip">A</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>785.00</strong><br>Die monatliche Nettokaltmiete der Wohnung im Gartenweg 7 beträgt laut Mietvertrag 785,00 EUR.
+</td>
+<td><div><span class="ok">D06 p.1</span>
+<blockquote>Die Nettokaltmiete beträgt monatlich 785,00 EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q09 <span class="chip">B</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>2025-12-31</strong><br>Bei rechtzeitiger Kündigung (sechs Monate zum Ablauf der Mietzeit) endet der Mietvertrag über die Lagerhalle frühestens am 31. Dezember 2025. Ohne rechtzeitige Kündigung verlängert er sich jeweils um ein Jahr.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.</blockquote></div><div><span class="ok">D05 p.1</span>
+<blockquote>Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs
+Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q10 <span class="chip">B</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>438.00</strong><br>Die Physiotherapie Wellenreiter GmbH zahlt eine monatliche Vorauszahlung von 438,00 EUR auf die umlagefähigen Nebenkosten. Über diese Vorauszahlungen wird jährlich abgerechnet.
+</td>
+<td><div><span class="ok">D11 p.1</span>
+<blockquote>Die Mieterin zahlt auf die umlagefähigen Nebenkosten eine monatliche Vorauszahlung von 438,00
+EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q11 <span class="chip">B</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="bad">false_abstention</td>
+<td>Die vorliegenden Auszüge zum Mietvertrag Marktplatz 5 (D04, Seite 1) und zum 1. Nachtrag (D10) enthalten keine Regelung zur Mietsicherheit bzw. Kaution der Feinkost Sonnenblick e.K. Die Kaution von 36.000 Euro in D05 betrifft dagegen die Lagerhalle Industriestraße 40 der Logistik Kranich GmbH.
+</td>
+<td><div><span class="ok">D05 p.2</span>
+<blockquote>Die Mieterin leistet eine Barkaution in Höhe von sechsunddreißigtausend Euro.</blockquote></div><div><span class="ok">D05 p.1</span>
+<blockquote>Vermietet wird die Halle 3 auf dem Grundstück Industriestraße 40, 00000 Musterstadt</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q12 <span class="chip">B</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention</td>
+<td>Die vorliegenden Auszüge zum Mietvertrag der Kontor Nordlicht GmbH (D01 mit Nachträgen D02 und D03) enthalten keine Regelung zur Umsatzsteuer, daher lässt sich die Frage nicht beantworten. Die Umsatzsteuerklausel in D12 betrifft eine andere Mieterin, die Kontor Nordlicht Beratung GmbH (Einheit B3.1).
+</td>
+<td><div><span class="ok">D01 p.1</span>
+<blockquote>und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt</blockquote></div><div><span class="ok">D12 p.1</span>
+<blockquote>und der Kontor Nordlicht Beratung GmbH, Hafenweg 5, 00000 Musterstadt</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q13 <span class="chip">B</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>1235.00</strong><br>Das Mietobjekt Halle 3 in der Industriestraße 40 umfasst insgesamt ca. 1.235 m², nämlich ca. 1.150 m² Hallenfläche und ca. 85 m² Büro- und Sozialfläche. Beide Flächen sind im Vertrag nur als Circa-Angaben genannt.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>aus einer Hallenfläche von ca. 1.150 m² sowie einer Büro- und Sozialfläche von ca. 85 m².</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q14 <span class="chip">B</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>Musterhaus Grundbesitz GmbH &amp; Co. KG</strong><br>Die Wohnung im Gartenweg 7 wird von der Musterhaus Grundbesitz GmbH &amp; Co. KG an Herrn Max Beispiel und Frau Mia Beispiel vermietet.
+</td>
+<td><div><span class="ok">D06 p.1</span>
+<blockquote>zwischen der Musterhaus Grundbesitz GmbH &amp; Co. KG, Beispielstraße 12, 00000 Musterstadt, -</blockquote></div><div><span class="ok">D06 p.1</span>
+<blockquote>und Herrn Max Beispiel und Frau Mia Beispiel, bisher wohnhaft Ahornweg 2, 00000 Musterstadt</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q15 <span class="chip">C</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>4920.30</strong><br>Am 01.06.2024 beträgt die monatliche Nettomiete 4.920,30 EUR. Der 1. Nachtrag hat sie ab dem 01.04.2023 festgelegt, und der 2. Nachtrag lässt sie trotz der hinzugemieteten Einheit B2.2 unverändert.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>Abweichend von § 4 und § 5 des Mietvertrages beträgt die monatliche Nettomiete ab dem
+01.04.2023 4.920,30 EUR.</blockquote></div><div><span class="ok">D03 p.1</span>
+<blockquote>Für die Einheit B2.2 wird keine gesonderte Nettomiete geschuldet. Die Nettomiete nach dem 1.
+Nachtrag bleibt unverändert.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q16 <span class="chip">C</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>361.00</strong><br>Am 01.06.2024 beträgt die Mietfläche der Kontor Nordlicht GmbH insgesamt 361,00 m², da der 2. Nachtrag mit Wirkung zum 01.05.2024 die Einheit B2.2 (48,60 m²) zur bisherigen Fläche von 312,40 m² hinzugefügt hat.
+</td>
+<td><div><span class="ok">D03 p.1</span>
+<blockquote>Ab dem 01.05.2024 umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von
+48,60 m².</blockquote></div><div><span class="ok">D03 p.1</span>
+<blockquote>Die Mietfläche beträgt damit insgesamt 361,00 m².</blockquote></div><div><span class="ok">D01 p.1</span>
+<blockquote>Die Mietfläche beträgt 312,40 m².</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q17 <span class="chip">C</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>2029-03-31</strong><br>Nach dem 1. Nachtrag (wirksam ab 01.04.2023) ist das Mietverhältnis über die Einheit B2.1 fest abgeschlossen bis zum 31.03.2029; ursprünglich lief es bis zum 31.03.2027, und der 2. Nachtrag ändert die Mietzeit nicht.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>Abweichend von § 3 Absatz 1 des Mietvertrages ist das Mietverhältnis fest abgeschlossen bis zum
+31.03.2029.</blockquote></div><div><span class="ok">D01 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 01.04.2022 und ist fest abgeschlossen bis zum 31.03.2027.</blockquote></div><div><span class="ok">D03 p.1</span>
+<blockquote>Im Übrigen bleibt der
+Mietvertrag in der Fassung des 1. Nachtrags unverändert.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q18 <span class="chip">C</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>2918.40</strong><br>Ab dem 01.01.2024 zahlt die Feinkost Sonnenblick e.K. laut 1. Nachtrag eine monatliche Nettomiete von 2.918,40 EUR (zuzüglich Umsatzsteuer); zuvor betrug sie 2.560,00 EUR.
+</td>
+<td><div><span class="ok">D10 p.1</span>
+<blockquote>Die monatliche Nettomiete erhöht sich daher ab dem 01.01.2024 von 2.560,00 EUR
+auf 2.918,40 EUR.</blockquote></div><div><span class="ok">D04 p.1</span>
+<blockquote>Die monatliche Nettomiete beträgt 2.560,00 EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q19 <span class="chip">C</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>1083.00</strong><br>Seit dem 01.05.2024 beträgt die monatliche Nebenkostenvorauszahlung der Kontor Nordlicht GmbH laut 2. Nachtrag 1.083,00 EUR (zuzüglich Umsatzsteuer).
+</td>
+<td><div><span class="ok">D03 p.1</span>
+<blockquote>Die monatliche Nebenkostenvorauszahlung nach § 6 Absatz 2 des Mietvertrages beträgt ab dem
+01.05.2024 1.083,00 EUR.</blockquote></div><div><span class="ok">D08 p.1</span>
+<blockquote>8 x 1.083,00 EUR (Mai bis
+Dezember)</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q20 <span class="chip">C</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>nein</strong><br>Nein. Mit dem 1. Nachtrag sind die Staffelerhöhungen ab dem 01.04.2023 ersatzlos entfallen, und die Nettomiete von 4.920,30 EUR bleibt bis zum 31.03.2029 unverändert; der 2. Nachtrag hat daran nichts geändert.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>Die Staffelerhöhungen nach § 5 des Mietvertrages entfallen ersatzlos. Die Nettomiete bleibt bis
+zum 31.03.2029 unverändert.</blockquote></div><div><span class="ok">D02 p.1</span>
+<blockquote>Dieser Nachtrag wird mit Wirkung zum 01.04.2023 wirksam.</blockquote></div><div><span class="ok">D03 p.1</span>
+<blockquote>Die Nettomiete nach dem 1.
+Nachtrag bleibt unverändert.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q21 <span class="chip">D</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention<br><span class="muted">needs_calculation</span></td>
+<td>Die Frist für die erste Option muss aus der Mietzeit und der Ausübungsfrist errechnet werden. Das Mietverhältnis ist nach dem 1. Nachtrag fest bis zum 31.03.2029 abgeschlossen, und die Option ist spätestens neun Monate vor Ablauf der Mietzeit auszuüben. Ein konkretes Datum steht in den Unterlagen nicht, und eine solche Fristberechnung nehme ich nicht vor.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>Abweichend von § 3 Absatz 1 des Mietvertrages ist das Mietverhältnis fest abgeschlossen bis zum
+31.03.2029.</blockquote></div><div><span class="ok">D01 p.1</span>
+<blockquote>Die Option ist jeweils spätestens neun Monate vor Ablauf der Mietzeit durch schriftliche
+Erklärung gegenüber der Vermieterin auszuüben.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q22 <span class="chip">D</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention<br><span class="muted">needs_calculation</span></td>
+<td>Der Vertrag D05 sieht eine Kündigungsfrist von sechs Monaten zum Ablauf der jeweiligen Mietzeit vor (Mietzeit bis 31.12.2025). Den konkreten spätesten Zugangstermin berechne ich nicht, da hierfür eine Fristberechnung nötig wäre.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>Es verlängert sich jeweils um ein Jahr, wenn es nicht von einer Partei mit einer Frist von sechs
+Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird.</blockquote></div><div><span class="ok">D05 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 1. Januar 2023 und endet am 31. Dezember 2025.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q23 <span class="chip">D</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention<br><span class="muted">needs_calculation</span></td>
+<td>Das Enddatum lässt sich nicht ohne Fristberechnung bestimmen: Der Mietvertrag läuft auf unbestimmte Zeit, und in den vorliegenden Auszügen ist keine Kündigungsfrist geregelt, sodass das Ende aus gesetzlichen Fristen berechnet werden müsste – eine solche Berechnung wird hier nicht vorgenommen.
+</td>
+<td><div><span class="ok">D04 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.</blockquote></div><div><span class="ok">D10 p.1</span>
+<blockquote>Im Übrigen bleibt der Mietvertrag unverändert.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q24 <span class="chip">D</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">false_abstention<br><span class="muted">needs_calculation</span></td>
+<td>Aus den vorliegenden Unterlagen lässt sich das nicht beantworten: Zu einer Wohnung Gartenweg 7 liegt kein Mietvertrag vor. Außerdem müsste das Vertragsende aus einer Kündigungsfrist berechnet werden, und solche Fristberechnungen nehme ich nicht vor.
+</td>
+<td></td>
+</tr>
+
+<tr>
+<td>Q25 <span class="chip">D</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="bad">false_abstention<br><span class="muted">needs_calculation</span></td>
+<td>Der Vertrag D11 nennt das Ende der festen Mietzeit (31.12.2033) und die Frist zur Ausübung der Option (spätestens zwölf Monate vor Ablauf der Mietzeit), aber kein konkretes Datum. Das Datum müsste aus dieser Frist berechnet werden, was hier nicht erfolgt.
+</td>
+<td><div><span class="ok">D11 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 01.01.2024 und ist fest abgeschlossen bis zum 31.12.2033.</blockquote></div><div><span class="ok">D11 p.1</span>
+<blockquote>Die Option ist
+spätestens zwölf Monate vor Ablauf der Mietzeit schriftlich auszuüben.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q26 <span class="chip">E</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct_abstention</td>
+<td>Zur Bäckerei Morgenrot GmbH enthalten die vorliegenden Unterlagen keine Angaben; die Quellen betreffen nur die Kontor Nordlicht GmbH und die Feinkost Sonnenblick e.K.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>und der Kontor Nordlicht GmbH, Hafenweg 3, 00000 Musterstadt</blockquote></div><div><span class="ok">D10 p.1</span>
+<blockquote>und der Feinkost Sonnenblick e.K., Inhaberin Mia Muster</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q27 <span class="chip">E</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct_abstention</td>
+<td>Die Quellen enthalten keine Nebenkostenabrechnung 2024 für die Lagerhalle Industriestraße 40. Vorhanden ist nur der Mietvertrag (D05), der monatliche Vorauszahlungen und eine jährliche Abrechnung vorsieht, aber kein Abrechnungsergebnis nennt.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>Auf die Betriebskosten zahlt sie monatliche Vorauszahlungen in Höhe von zweitausendvierhundert Euro. Die Abrechnung erfolgt jährlich.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q28 <span class="chip">E</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct_abstention</td>
+<td>Die Quellen nennen nur die Höhe der Kaution (2.355,00 EUR) und dass die erste von drei Teilzahlungen zu Beginn des Mietverhältnisses fällig ist; ein tatsächliches Zahlungsdatum ist nicht dokumentiert.
+</td>
+<td><div><span class="ok">D06 p.2</span>
+<blockquote>Die Mieter leisten eine Barkaution in Höhe von 2.355,00 EUR. Sie kann in drei gleichen monatlichen
+Teilzahlungen erbracht werden, deren erste zu Beginn des Mietverhältnisses fällig ist.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q29 <span class="chip">E</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct_abstention</td>
+<td>Die Quellen enthalten keine Telefonnummer der Hausverwaltung für die Beispielstraße 12; genannt ist dort nur die Anschrift der Vermieterin.
+</td>
+<td><div><span class="ok">D02 p.1</span>
+<blockquote>zwischen der Musterhaus Grundbesitz GmbH &amp; Co. KG, Beispielstraße 12, 00000 Musterstadt</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q30 <span class="chip">E</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct_abstention</td>
+<td>Die Unterlagen nennen keinen Indexstand für Juli 2023: Der Mietvertrag D12 verweist nur auf Juli 2023 als Bezugsmonat, und der Nachtrag D10 nennt lediglich die Stände für Oktober 2021 (104,0) und September 2023 (118,6).
+</td>
+<td><div><span class="ok">D12 p.1</span>
+<blockquote>gegenüber dem Stand
+des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent</blockquote></div><div><span class="ok">D10 p.1</span>
+<blockquote>Stand des Monats Oktober 2021 von 104,0 Punkten auf 118,6 Punkte im September 2023</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q31 <span class="chip">E</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct_abstention</td>
+<td>Die Quellen nennen für die Wohnung im Gartenweg 7 keine Pkw-Stellplätze; mitvermietet ist laut Mietvertrag nur das Kellerabteil Nr. 4. Die sechs Pkw-Stellplätze in den Quellen gehören zur Halle 3 in der Industriestraße 40, nicht zum Gartenweg 7.
+</td>
+<td><div><span class="ok">D06 p.1</span>
+<blockquote>Mitvermietet ist ein Kellerabteil mit der Nummer 4.</blockquote></div><div><span class="ok">D05 p.1</span>
+<blockquote>Mitvermietet ist die Nutzung der Hoffläche vor der Halle zum Be- und Entladen sowie von sechs
+Pkw-Stellplätzen.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q32 <span class="chip">E</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct_abstention</td>
+<td>Aus den vorliegenden Unterlagen geht nicht hervor, wer die Einheit B2.2 vor der Kontor Nordlicht GmbH gemietet hat; der 2. Nachtrag regelt nur, dass die Mieterin die Einheit ab dem 01.05.2024 hinzumietet.
+</td>
+<td><div><span class="ok">D03 p.1</span>
+<blockquote>Ab dem 01.05.2024 umfasst der Mietgegenstand zusätzlich die Einheit B2.2 mit einer Fläche von
+48,60 m².</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q33 <span class="chip">F</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">wrong</td>
+<td><strong>D12, D10</strong><br>Eine Indexklausel steht im Mietvertrag D12 (Beispielstraße 12, Einheit B3.1, § 5 Indexierung). Laut dem 1. Nachtrag D10 enthält auch der Mietvertrag über Marktplatz 5 vom 30.08.2021 eine solche Klausel in § 5. Für D06 und D01 zeigen die vorliegenden Auszüge keine Indexklausel, sie sind aber nicht vollständig.
+</td>
+<td><div><span class="ok">D12 p.1</span>
+<blockquote>Ändert sich der Verbraucherpreisindex für Deutschland (Basis 2020 = 100) gegenüber dem Stand des Monats Juli 2023 oder gegenüber dem Stand der letzten Anpassung um mindestens 10 Prozent, so ändert sich die Nettomiete automatisch im gleichen prozentualen Verhältnis</blockquote></div><div><span class="ok">D10 p.1</span>
+<blockquote>Die Vermieterin hat mit Schreiben vom 02.10.2023 die Anpassung der Miete nach § 5 des Mietvertrages verlangt.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q34 <span class="chip">F</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>D06, D07</strong><br>Wohnraum betreffen die Mietverträge D06 (Gartenweg 7) und D07 (Lindenallee 21); D04 und dessen Nachtrag D10 betreffen Gewerberäume.
+</td>
+<td><div><span class="ok">D06 p.1</span>
+<blockquote>Mietvertrag über Wohnraum</blockquote></div><div><span class="ok">D07 p.1</span>
+<blockquote>Vermietet wird die Zweizimmerwohnung im Dachgeschoss rechts des Hauses Lindenallee 21</blockquote></div><div><span class="ok">D04 p.1</span>
+<blockquote>Mietvertrag über Gewerberäume</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q35 <span class="chip">F</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>D11</strong><br>Unter den vorliegenden Verträgen ist nur beim Praxismietvertrag D11 (Beispielstraße 14) die Miete umsatzsteuerfrei. Bei D04 und D01 hat die Vermieterin zur Umsatzsteuer optiert.
+</td>
+<td><div><span class="ok">D11 p.1</span>
+<blockquote>Die Vermietung erfolgt umsatzsteuerfrei, da die Mieterin in den Räumen steuerfreie
+Heilbehandlungen erbringt.</blockquote></div><div><span class="ok">D04 p.1</span>
+<blockquote>Die Vermieterin hat zur Umsatzsteuer optiert. Miete und Nebenkostenvorauszahlungen verstehen
+sich jeweils zuzüglich der gesetzlichen Umsatzsteuer.</blockquote></div><div><span class="ok">D01 p.3</span>
+<blockquote>Die Vermieterin hat zur Umsatzsteuer optiert. Die Mieterin zahlt die Miete und die
+Nebenkostenvorauszahlungen jeweils zuzüglich der gesetzlichen Umsatzsteuer</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q36 <span class="chip">F</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="bad">wrong</td>
+<td><strong>D01, D12</strong><br>In den vorliegenden Unterlagen hat die Musterhaus Grundbesitz GmbH &amp; Co. KG als Vermieterin zwei Mietverträge geschlossen: D01 (Einheit B2.1, Kontor Nordlicht GmbH) und D12 (Einheit B3.1, Kontor Nordlicht Beratung GmbH). D02 und D03 sind Nachträge zu D01.
+</td>
+<td><div><span class="ok">D01 p.1</span>
+<blockquote>zwischen der Musterhaus Grundbesitz GmbH &amp; Co. KG, Beispielstraße 12, 00000 Musterstadt,
+vertreten durch die Geschäftsführerin Erika Mustermann, - nachfolgend Vermieterin genannt -</blockquote></div><div><span class="ok">D12 p.1</span>
+<blockquote>zwischen der Musterhaus Grundbesitz GmbH &amp; Co. KG, Beispielstraße 12, 00000 Musterstadt,
+vertreten durch die Geschäftsführerin Erika Mustermann, - nachfolgend Vermieterin genannt -</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q37 <span class="chip">G</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>2336.00</strong><br>Die monatliche Nettomiete der Praxisräume in der Beispielstraße 14 beträgt laut Mietvertrag 2.336,00 EUR; die Vermietung erfolgt umsatzsteuerfrei.
+</td>
+<td><div><span class="ok">D11 p.1</span>
+<blockquote>Die monatliche Nettomiete beträgt 2.336,00 EUR.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q38 <span class="chip">G</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>ja</strong><br>Ja, nach § 8 Abs. 2 des Mietvertrags (D11) bleibt das Recht zur fristlosen Kündigung aus wichtigem Grund unberührt; ausgeschlossen ist während der festen Mietzeit nur die ordentliche Kündigung.
+</td>
+<td><div><span class="ok">D11 p.2</span>
+<blockquote>(2) Das Recht zur fristlosen Kündigung aus wichtigem Grund bleibt unberührt.</blockquote></div><div><span class="ok">D11 p.2</span>
+<blockquote>(1) Während der festen Mietzeit ist die ordentliche Kündigung für beide Parteien ausgeschlossen.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q39 <span class="chip">H</span></td>
+<td>vector</td>
+<td>dev</td>
+<td class="ok">correct</td>
+<td><strong>6</strong><br>The warehouse lease at Industriestraße 40 (D05) can be terminated by either party with six months&#39; notice to the end of the respective lease term.
+</td>
+<td><div><span class="ok">D05 p.1</span>
+<blockquote>wenn es nicht von einer Partei mit einer Frist von sechs
+Monaten zum Ablauf der jeweiligen Mietzeit gekündigt wird.</blockquote></div></td>
+</tr>
+
+<tr>
+<td>Q40 <span class="chip">H</span></td>
+<td>vector</td>
+<td>test</td>
+<td class="ok">correct</td>
+<td><strong>2560.00</strong><br>When the lease began on 1 October 2021, the delicatessen (Feinkost Sonnenblick e.K.) paid a monthly net rent of EUR 2,560.00 plus VAT. The rent was later raised to EUR 2,918.40 from 1 January 2024.
+</td>
+<td><div><span class="ok">D04 p.1</span>
+<blockquote>Das Mietverhältnis beginnt am 01.10.2021 und läuft auf unbestimmte Zeit.</blockquote></div><div><span class="ok">D04 p.1</span>
+<blockquote>(1) Die monatliche Nettomiete beträgt 2.560,00 EUR.</blockquote></div></td>
+</tr>
+
+</table></div>
+
+<p class="muted">Generated by lease_desk/report.py from results.jsonl and summary.json.</p>
+</main></body></html>
