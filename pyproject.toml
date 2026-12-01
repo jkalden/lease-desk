@@ -31,6 +31,10 @@ embed = [
 corpus = [
     "fpdf2==2.9.0",
 ]
+photos = [
+    "Pillow==13.0.0",
+    "pillow-heif==1.9.0",
+]
 test = [
     "pytest==9.2.0",
     "ruff==0.17.6",

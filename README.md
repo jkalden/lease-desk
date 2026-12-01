@@ -168,14 +168,20 @@ amounts but no document text. API calls are refused until you record your decisi
 
 ```
 python -m lease_desk private init C:\path\outside\any\repo --allow-api
-# copy your PDFs into <folder>\pdf and an index series (CSV) into <folder>\index
-set LEASE_DESK_PRIVATE_DIR=C:\path\outside\any\repo
-python -m lease_desk private ingest
-python -m lease_desk private extract --max-usd 1.00
+# copy your PDFs into <folder>\pdf, or phone photos into <folder>\photos\<document name>\,
+# and an index series (CSV) into <folder>\index
+$env:LEASE_DESK_PRIVATE_DIR = "C:\path\outside\any\repo"   # PowerShell; cmd: set ...=...
+python -m lease_desk private ingest        # photos become image-only PDFs, no text yet
+python -m lease_desk private extract --max-usd 1.00   # transcribes pages without text first
 python -m lease_desk private review
 python -m lease_desk private calendar          # writes <folder>\output\termine.ics
 python -m lease_desk private ask "Bis wann muss die Option ausgeübt werden?"
 ```
+
+Photos: one subfolder per document, one photo per page, pages in file name order (a phone's
+document scanner that saves a PDF works too). Reading photos needs `pip install -e ".[photos]"`
+(Pillow, plus pillow-heif for HEIC, the iPhone default). The text is transcribed by `extract`,
+four pages per request; values read from photos always go to review.
 
 ## Built with
 

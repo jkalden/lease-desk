@@ -161,7 +161,8 @@ def build_parser() -> argparse.ArgumentParser:
         parser.add_argument("--dir", type=Path, help="data folder (or LEASE_DESK_PRIVATE_DIR)")
         return parser
 
-    p = with_dir(psub.add_parser("ingest", help="read the PDFs from <dir>/pdf"))
+    p = with_dir(psub.add_parser(
+        "ingest", help="read the PDFs from <dir>/pdf and the photos from <dir>/photos"))
     p.add_argument("--embed", choices=["onnx"], default=None)
     p.set_defaults(func=cmd_private_ingest)
 
@@ -198,11 +199,18 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-def extract_all(db: Path, pdf_folder: Path, llm, model: str, embedder=None) -> int:
+def extract_all(db: Path, pdf_folder: Path | list[Path], llm, model: str, embedder=None) -> int:
     """Transcribe pages without text, extract and verify every document, link amendments.
-    Prints ids and counts only, never document text."""
+    Prints ids and counts only, never document text. `pdf_folder` may be a list of
+    folders; each PDF is looked up in them in order."""
     from lease_desk import contracts, extract, ocr, store
     from lease_desk.llm import LLMError
+
+    folders = [Path(f) for f in pdf_folder] if isinstance(pdf_folder, list) else [Path(pdf_folder)]
+
+    def pdf_path(filename: str) -> Path:
+        return next((f / filename for f in folders if (f / filename).exists()),
+                    folders[0] / filename)
 
     con = store.connect(db)
     outcomes, failed = {}, 0
@@ -210,8 +218,7 @@ def extract_all(db: Path, pdf_folder: Path, llm, model: str, embedder=None) -> i
         docs = con.execute("SELECT doc_id, filename FROM documents ORDER BY doc_id").fetchall()
         for doc_id, filename in docs:
             try:
-                ocr.transcribe_missing(con, doc_id, Path(pdf_folder) / filename, llm, model,
-                                       embedder)
+                ocr.transcribe_missing(con, doc_id, pdf_path(filename), llm, model, embedder)
                 outcomes[doc_id] = extract.extract_document(con, doc_id, llm, model)
             except LLMError as exc:
                 failed += 1
@@ -259,21 +266,47 @@ def cmd_private_init(args: argparse.Namespace) -> int:
         raise SystemExit(f"error: {exc}") from exc
     print(f"data folder ready: {ws.root}")
     print(f"  put the contracts (PDF) into {ws.pdf}")
+    print(f"  or photos into {ws.photos}, one subfolder per document")
     print(f"  API calls: {'allowed' if ws.api_allowed else 'NOT allowed (use --allow-api)'}")
     print(f"  tip: set {private.ENV_DIR}={ws.root} to skip --dir")
     return 0
 
 
 def cmd_private_ingest(args: argparse.Namespace) -> int:
-    from lease_desk import store
+    """PDFs from <dir>/pdf and photo documents from <dir>/photos. Photos become image-only
+    PDFs in <dir>/photos-pdf; their text is transcribed later, by extract."""
+    from lease_desk import photos, store
 
     ws = _private(args)
+    pdfs = sorted(ws.pdf.glob("*.pdf"))
+    try:
+        converted = photos.convert_folder(ws.photos, ws.photos_pdf)
+    except photos.PhotoError as exc:
+        raise SystemExit(f"error: {exc}") from exc
+    taken = {store.doc_id_for(p).lower() for p in pdfs}
+    clash = sorted(doc.name for doc, _, _ in converted
+                   if store.doc_id_for(Path(f"{doc.name}.pdf")).lower() in taken)
+    if clash:
+        raise SystemExit(f"error: a PDF and a photo document share a name: {', '.join(clash)}. "
+                         "Rename one of them.")
+    from_photos = {pdf: (doc, written) for doc, pdf, written in converted}
+
+    embedder = _embedder(args.embed)
     con = store.connect(ws.db)
     try:
-        for path in sorted(ws.pdf.glob("*.pdf")):
-            report = store.ingest_pdf(con, path, _embedder(args.embed))
-            note = (f", {report['pages_without_text']} without text (extract will transcribe)"
-                    if report["pages_without_text"] else "")
+        for path in [*pdfs, *from_photos]:
+            report = store.ingest_pdf(con, path, embedder, keep_transcripts=True)
+            notes = []
+            if path in from_photos:
+                doc, written = from_photos[path]
+                notes.append(f"from {len(doc.pages)} photos"
+                             + ("" if written else ", photos unchanged"))
+            if report["transcripts_kept"]:
+                notes.append(f"{report['transcripts_kept']} transcribed pages kept")
+            if report["pages_without_text"]:
+                notes.append(f"{report['pages_without_text']} without text "
+                             "(extract will transcribe)")
+            note = "".join(f", {n}" for n in notes)
             print(f"{report['doc_id']}: {report['pages']} pages, {report['chunks']} chunks{note}")
     finally:
         con.close()
@@ -288,7 +321,7 @@ def cmd_private_extract(args: argparse.Namespace) -> int:
         llm = private.make_llm(ws, args.max_usd)
     except private.PrivateModeError as exc:
         raise SystemExit(f"error: {exc}") from exc
-    return extract_all(ws.db, ws.pdf, llm, args.model, _embedder(args.embed))
+    return extract_all(ws.db, [ws.pdf, ws.photos_pdf], llm, args.model, _embedder(args.embed))
 
 
 def cmd_private_review(args: argparse.Namespace) -> int:

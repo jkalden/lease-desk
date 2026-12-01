@@ -61,6 +61,11 @@ The short list is in the README. More detail here.
   without personal data if that matters.
 - `review --quotes` and `ask` print quotes on screen by design; they are not written to files.
 - Nothing is measured on real contracts: the published numbers come from the invented corpus.
+- Photos are tested with invented pages drawn by the tests, not with real phone photos. The
+  transcription error rate was measured on one scanned page only (Haiku 7.5 %, Opus 0.0 %);
+  photos with shadows, glare or curved pages will do worse, and every value from them goes to
+  review.
+- HEIC photos (the iPhone default) need the optional `pillow-heif` package.
 
 ## Measurement
 

@@ -12,6 +12,8 @@ Rules, enforced in code:
 
 Layout of the data folder:
     pdf/                 the contracts (PDF), put there by the owner
+    photos/              or phone photos: one subfolder per document, one photo per page
+    photos-pdf/          image-only PDFs made from photos/ by ingest (text comes at extract)
     index/               index series as CSV (e.g. downloaded consumer price index)
     output/              calendar files and other results
     lease-desk.db        database (text, chunks, vectors, verified terms)
@@ -65,6 +67,14 @@ class Workspace:
         return self.root / "pdf"
 
     @property
+    def photos(self) -> Path:
+        return self.root / "photos"
+
+    @property
+    def photos_pdf(self) -> Path:
+        return self.root / "photos-pdf"
+
+    @property
     def index(self) -> Path:
         return self.root / "index"
 
@@ -91,7 +101,7 @@ def init(root: Path, allow_api: bool) -> Workspace:
     root = Path(root)
     _check_location(root)  # before creating anything
     root.mkdir(parents=True, exist_ok=True)
-    for sub in ("pdf", "index", "output"):
+    for sub in ("pdf", "photos", "index", "output"):
         (root / sub).mkdir(exist_ok=True)
     settings_path = root / SETTINGS
     settings = (json.loads(settings_path.read_text(encoding="utf-8"))

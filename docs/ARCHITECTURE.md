@@ -8,8 +8,10 @@
    never crosses a page, so every hit maps to one citable page. Lines repeated on every page
    (footers) are dropped. One SQLite file holds documents, pages, chunks, two FTS5 indexes
    (unicode61 and trigram) and, optionally, vectors.
-2. **Transcription** (`ocr.py`). Pages without text go to Claude as a PDF document block. The
-   transcript is stored with `source = ocr_llm` and indexed like any page.
+2. **Transcription** (`ocr.py`), run by `extract`, not by ingest. Pages without text go to
+   Claude as a PDF document block: up to four missing pages with the whole PDF, more in
+   batches of four, each batch as a PDF of only those pages so the answer fits `max_tokens`.
+   The transcript is stored with `source = ocr_llm` after every batch and indexed like any page.
 3. **Vectors** (`embed.py`, `vector_index.py`). multilingual-e5-small runs in onnxruntime:
    tokenize, run, mean-pool over real tokens, normalize. Vectors are stored as float32 BLOBs
    and in a sqlite-vec `vec0` table; an exact numpy index sits behind the same interface.
@@ -43,7 +45,12 @@
    repository (checked before anything is created and on every command) holds PDFs, database,
    index series, outputs and the cost ledger. Model calls run in `live` mode, so nothing is
    recorded. The console shows ids, counts, dates and amounts, not page text. API calls are
-   refused unless the folder records the owner's consent (`--allow-api`).
+   refused unless the folder records the owner's consent (`--allow-api`). Phone photos
+   (`photos.py`) are accepted next to PDFs: each subfolder of `photos/` is one document, its
+   images the pages in name order. Ingest turns them into an image-only PDF (upright from the
+   EXIF orientation, grayscale, at most 2000 px, no photo metadata), so their text comes from
+   the transcription step like a scan's. Ingesting an unchanged file again keeps its
+   transcripts, so they are not paid for twice.
 
 ## The model layer (`llm.py`)
 

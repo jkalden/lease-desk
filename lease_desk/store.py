@@ -139,39 +139,58 @@ def embed_chunks(con: sqlite3.Connection, chunk_ids: list[int], chunks: list[Chu
         vector_index.add_vectors(con, chunk_ids, vectors)
 
 
-def ingest_pdf(con: sqlite3.Connection, path: Path, embedder: Embedder | None = None) -> dict:
+def ingest_pdf(con: sqlite3.Connection, path: Path, embedder: Embedder | None = None, *,
+               keep_transcripts: bool = False) -> dict:
     """Read one PDF, replace any earlier version of it, return a short report.
 
-    With an embedder, the chunks also get vectors for vector and hybrid search.
+    With an embedder, the chunks also get vectors for vector and hybrid search. With
+    keep_transcripts, pages the model already transcribed keep that text when the file
+    is unchanged (same SHA-256), so ingesting again does not mean paying for it again.
     """
     data = Path(path).read_bytes()
+    sha = hashlib.sha256(data).hexdigest()
     doc_id = doc_id_for(Path(path))
     pages = read_pages(data)
-    with_text = [p for p in pages if p.has_text_layer]
-    source = "text" if len(with_text) == len(pages) else ("none" if not with_text else "mixed")
+    kept: dict[int, str] = {}
+    if keep_transcripts:
+        old = con.execute("SELECT sha256 FROM documents WHERE doc_id = ?", (doc_id,)).fetchone()
+        if old is not None and old[0] == sha:
+            kept = {row[0]: row[1] for row in con.execute(
+                "SELECT page_no, text_raw FROM pages WHERE doc_id = ? AND source = 'ocr_llm'",
+                (doc_id,))}
+    rows = []
+    for page in pages:
+        if page.has_text_layer:
+            rows.append((page.page_no, page.text, "text"))
+        elif page.page_no in kept:
+            rows.append((page.page_no, kept[page.page_no], "ocr_llm"))
+        else:
+            rows.append((page.page_no, page.text, "none"))
+    sources = {s for _, _, s in rows}
+    source = sources.pop() if len(sources) == 1 else ("mixed" if sources else "text")
 
     with con:
         _delete_document(con, doc_id)
         con.execute(
             "INSERT INTO documents (doc_id, sha256, filename, page_count, text_source) "
             "VALUES (?, ?, ?, ?, ?)",
-            (doc_id, hashlib.sha256(data).hexdigest(), Path(path).name, len(pages), source),
+            (doc_id, sha, Path(path).name, len(pages), source),
         )
-        for page in pages:
+        for page_no, text, page_source in rows:
             con.execute(
                 "INSERT INTO pages (doc_id, page_no, text_raw, text_norm, source) "
                 "VALUES (?, ?, ?, ?, ?)",
-                (doc_id, page.page_no, page.text, normalize(page.text),
-                 "text" if page.has_text_layer else "none"),
+                (doc_id, page_no, text, normalize(text), page_source),
             )
-        chunks = chunk_document(doc_id, [p.text if p.has_text_layer else "" for p in pages])
+        chunks = chunk_document(doc_id, [t if s != "none" else "" for _, t, s in rows])
         chunk_ids = insert_chunks(con, chunks)
         if embedder is not None:
             embed_chunks(con, chunk_ids, chunks, embedder)
     return {
         "doc_id": doc_id,
         "pages": len(pages),
-        "pages_without_text": len(pages) - len(with_text),
+        "pages_without_text": sum(s == "none" for _, _, s in rows),
+        "transcripts_kept": len([1 for _, _, s in rows if s == "ocr_llm"]),
         "chunks": len(chunks),
     }
 
