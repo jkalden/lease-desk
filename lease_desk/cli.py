@@ -148,6 +148,47 @@ def build_parser() -> argparse.ArgumentParser:
     cal.add_argument("--ics", type=Path, help="also write a calendar file")
     cal.set_defaults(func=cmd_calendar)
 
+    priv = sub.add_parser("private", help="your own contracts in a data folder outside any repo")
+    psub = priv.add_subparsers(dest="private_command", metavar="<step>", required=True)
+
+    p = psub.add_parser("init", help="create the data folder")
+    p.add_argument("path", type=Path)
+    p.add_argument("--allow-api", action="store_true",
+                   help="record that contract texts may be sent to the Anthropic API")
+    p.set_defaults(func=cmd_private_init)
+
+    def with_dir(parser):
+        parser.add_argument("--dir", type=Path, help="data folder (or LEASE_DESK_PRIVATE_DIR)")
+        return parser
+
+    p = with_dir(psub.add_parser("ingest", help="read the PDFs from <dir>/pdf"))
+    p.add_argument("--embed", choices=["onnx"], default=None)
+    p.set_defaults(func=cmd_private_ingest)
+
+    p = with_dir(psub.add_parser("extract", help="extract and verify terms (calls the API)"))
+    p.add_argument("--model", default="claude-haiku-5-5")
+    p.add_argument("--max-usd", type=float, default=1.0)
+    p.add_argument("--embed", choices=["onnx"], default=None)
+    p.set_defaults(func=cmd_private_extract)
+
+    p = with_dir(psub.add_parser("review", help="list values that code could not confirm"))
+    p.add_argument("--quotes", action="store_true", help="also show the quotes (on screen)")
+    p.set_defaults(func=cmd_private_review)
+
+    p = with_dir(psub.add_parser("ask", help="ask the agent (calls the API)"))
+    p.add_argument("question")
+    p.add_argument("--model", default="claude-haiku-5-5")
+    p.add_argument("--max-usd", type=float, default=0.5)
+    p.add_argument("--vectors", action="store_true", help="use vector search (needs the model)")
+    p.set_defaults(func=cmd_private_ask)
+
+    p = with_dir(psub.add_parser("calendar", help="rent adjustments and deadlines"))
+    p.add_argument("--index", type=Path, help="CSV, default: the first file in <dir>/index")
+    p.add_argument("--as-of", help="YYYY-MM-DD, default today")
+    p.add_argument("--horizon", type=int, default=36)
+    p.add_argument("--ics", type=Path, help="default: <dir>/output/termine.ics")
+    p.set_defaults(func=cmd_private_calendar)
+
     report = sub.add_parser("report", help="write report.html for a run in eval/results")
     report.add_argument("run_dir", type=Path)
     report.set_defaults(func=cmd_report)
@@ -157,24 +198,21 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-def cmd_extract(args: argparse.Namespace) -> int:
-    """Transcribe pages without text, extract and verify every document, link amendments."""
+def extract_all(db: Path, pdf_folder: Path, llm, model: str, embedder=None) -> int:
+    """Transcribe pages without text, extract and verify every document, link amendments.
+    Prints ids and counts only, never document text."""
     from lease_desk import contracts, extract, ocr, store
-    from lease_desk.llm import LLM, AnthropicTransport, Budget, CostLedger, LLMError
+    from lease_desk.llm import LLMError
 
-    con = store.connect(args.db)
-    llm = LLM(mode=args.llm, recordings=args.recordings, ledger=CostLedger(args.ledger),
-              budget=Budget(args.max_usd, args.max_usd + CostLedger(args.ledger).total()),
-              transport=None if args.llm == "replay" else AnthropicTransport(), run_id="cli")
-    embedder = _embedder(args.embed)
+    con = store.connect(db)
     outcomes, failed = {}, 0
     try:
         docs = con.execute("SELECT doc_id, filename FROM documents ORDER BY doc_id").fetchall()
-        folder = Path(args.pdf_folder)
         for doc_id, filename in docs:
             try:
-                ocr.transcribe_missing(con, doc_id, folder / filename, llm, args.model, embedder)
-                outcomes[doc_id] = extract.extract_document(con, doc_id, llm, args.model)
+                ocr.transcribe_missing(con, doc_id, Path(pdf_folder) / filename, llm, model,
+                                       embedder)
+                outcomes[doc_id] = extract.extract_document(con, doc_id, llm, model)
             except LLMError as exc:
                 failed += 1
                 print(f"{doc_id}: not extracted ({exc.kind})")
@@ -189,6 +227,128 @@ def cmd_extract(args: argparse.Namespace) -> int:
     cost = sum(r.cost_usd for r in llm.results if not r.replayed)
     print(f"{len(outcomes)} documents extracted, {failed} failed, cost {cost:.4f} USD")
     return 0 if not failed else 2
+
+
+def cmd_extract(args: argparse.Namespace) -> int:
+    from lease_desk.llm import LLM, AnthropicTransport, Budget, CostLedger
+
+    llm = LLM(mode=args.llm, recordings=args.recordings, ledger=CostLedger(args.ledger),
+              budget=Budget(args.max_usd, args.max_usd + CostLedger(args.ledger).total()),
+              transport=None if args.llm == "replay" else AnthropicTransport(), run_id="cli")
+    return extract_all(args.db, args.pdf_folder, llm, args.model, _embedder(args.embed))
+
+
+# --------------------------------------------------------------------------- private mode
+
+
+def _private(args: argparse.Namespace):
+    from lease_desk import private
+
+    try:
+        return private.open_workspace(args.dir)
+    except private.PrivateModeError as exc:
+        raise SystemExit(f"error: {exc}") from exc
+
+
+def cmd_private_init(args: argparse.Namespace) -> int:
+    from lease_desk import private
+
+    try:
+        ws = private.init(args.path, args.allow_api)
+    except private.PrivateModeError as exc:
+        raise SystemExit(f"error: {exc}") from exc
+    print(f"data folder ready: {ws.root}")
+    print(f"  put the contracts (PDF) into {ws.pdf}")
+    print(f"  API calls: {'allowed' if ws.api_allowed else 'NOT allowed (use --allow-api)'}")
+    print(f"  tip: set {private.ENV_DIR}={ws.root} to skip --dir")
+    return 0
+
+
+def cmd_private_ingest(args: argparse.Namespace) -> int:
+    from lease_desk import store
+
+    ws = _private(args)
+    con = store.connect(ws.db)
+    try:
+        for path in sorted(ws.pdf.glob("*.pdf")):
+            report = store.ingest_pdf(con, path, _embedder(args.embed))
+            note = (f", {report['pages_without_text']} without text (extract will transcribe)"
+                    if report["pages_without_text"] else "")
+            print(f"{report['doc_id']}: {report['pages']} pages, {report['chunks']} chunks{note}")
+    finally:
+        con.close()
+    return 0
+
+
+def cmd_private_extract(args: argparse.Namespace) -> int:
+    from lease_desk import private
+
+    ws = _private(args)
+    try:
+        llm = private.make_llm(ws, args.max_usd)
+    except private.PrivateModeError as exc:
+        raise SystemExit(f"error: {exc}") from exc
+    return extract_all(ws.db, ws.pdf, llm, args.model, _embedder(args.embed))
+
+
+def cmd_private_review(args: argparse.Namespace) -> int:
+    from lease_desk import store
+
+    ws = _private(args)
+    con = store.connect(ws.db, read_only=True)
+    try:
+        rows = con.execute("SELECT doc_id, field, reason, pages_json, quote FROM terms "
+                           "WHERE status = 'review' ORDER BY doc_id, field").fetchall()
+    finally:
+        con.close()
+    for doc_id, field, reason, pages, quote in rows:
+        print(f"{doc_id}  {field:24} {reason:20} pages {pages}")
+        if args.quotes and quote:
+            print(f"    \"{quote}\"")
+    print(f"{len(rows)} values to review")
+    return 0
+
+
+def cmd_private_ask(args: argparse.Namespace) -> int:
+    from lease_desk import agent, private, store, tools, vector_index
+
+    ws = _private(args)
+    try:
+        llm = private.make_llm(ws, args.max_usd)
+    except private.PrivateModeError as exc:
+        raise SystemExit(f"error: {exc}") from exc
+    con = store.connect(ws.db, read_only=True)
+    try:
+        has_vectors = con.execute("SELECT 1 FROM sqlite_master WHERE name = 'embed_meta'"
+                                  ).fetchone() is not None
+        embedder = _embedder("onnx") if has_vectors and args.vectors else None
+        index = vector_index.open_index(con) if embedder else None
+        result = agent.run(tools.ToolContext(con, embedder, index), args.question, llm,
+                           args.model, label="private")
+    finally:
+        con.close()
+    if result.answerable:
+        print(f"{result.value}\n{result.text}")
+    else:
+        why = f" ({result.reason})" if result.reason else ""
+        print(f"Nicht in den Unterlagen{why}: {result.text}")
+    for c in result.citations:
+        print(f"  [{c['doc']} S. {c['page']}, {'geprüft' if c['verified'] else 'NICHT geprüft'}]"
+              f" \"{c['quote']}\"")
+    cost = sum(r.cost_usd for r in llm.results)
+    print(f"({len(result.steps)} tool calls, {cost:.4f} USD)")
+    return 0
+
+
+def cmd_private_calendar(args: argparse.Namespace) -> int:
+    ws = _private(args)
+    args.db = ws.db
+    if args.ics is None:
+        args.ics = ws.output / "termine.ics"
+    if args.index is None:
+        candidates = sorted(ws.index.glob("*.csv"))
+        args.index = candidates[0] if candidates else None
+    return cmd_calendar(args)
 
 
 def cmd_calendar(args: argparse.Namespace) -> int:

@@ -53,6 +53,15 @@ The short list is in the README. More detail here.
 - The calendar is not measured against a goldset; its rules are covered by unit tests on the
   invented corpus and series only.
 
+## Private mode
+
+- In private mode contract texts are sent to the Anthropic API (after explicit consent);
+  what happens to them there is governed by Anthropic's terms, not by this tool.
+- File names become document ids and appear in the console and the cost ledger; name files
+  without personal data if that matters.
+- `review --quotes` and `ask` print quotes on screen by design; they are not written to files.
+- Nothing is measured on real contracts: the published numbers come from the invented corpus.
+
 ## Measurement
 
 - One run per configuration; run-to-run variance is not reported.

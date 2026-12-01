@@ -19,7 +19,6 @@ for the test corpus; real contracts need the official series.
 
 from __future__ import annotations
 
-import csv
 import re
 import sqlite3
 from dataclasses import dataclass, field
@@ -29,7 +28,7 @@ from pathlib import Path
 
 from lease_desk import contracts, deadlines
 from lease_desk.normalize import normalize
-from lease_desk.values import parse_date, parse_decimal
+from lease_desk.values import MONTHS, parse_date, parse_decimal
 
 DISCLAIMER = "Berechnung aus den Vertragswerten, keine Rechtsberatung."
 
@@ -59,11 +58,21 @@ class IndexSeries:
 
     @classmethod
     def from_csv(cls, path: Path) -> IndexSeries:
-        lines = [line for line in Path(path).read_text(encoding="utf-8").splitlines()
-                 if line.strip() and not line.startswith("#")]
-        values = {row["month"].strip(): Decimal(row["value"].strip())
-                  for row in csv.DictReader(lines)}
-        return cls(values, Path(path).name)
+        """month,value lines; also accepts download formats such as "2023;September;118,6",
+        "09/2023;118,6" or "2023-09;118,6". Lines without a month and a value are skipped."""
+        raw = Path(path).read_bytes()
+        text = raw.decode("utf-8") if _is_utf8(raw) else raw.decode("cp1252")
+        values: dict[str, Decimal] = {}
+        for line in text.splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            month = _month_key(line)
+            numbers = re.findall(r"(?<![\d/.-])\d{2,3}[.,]\d(?:\d)?(?![\d/-])", line)
+            if month and numbers:
+                values[month] = Decimal(numbers[-1].replace(",", "."))
+        if not values:
+            raise ValueError(f"{path}: no 'month,value' lines found")
+        return cls(dict(sorted(values.items())), Path(path).name)
 
     def available(self, as_of: date) -> list[str]:
         """Months whose value is published by `as_of`. Assumption: a month's value is
@@ -73,6 +82,27 @@ class IndexSeries:
             return deadlines.month_end(year, mon + 1)
 
         return sorted(m for m in self.values if published(m) <= as_of)
+
+
+def _is_utf8(raw: bytes) -> bool:
+    try:
+        raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    return True
+
+
+def _month_key(line: str) -> str | None:
+    if m := re.search(r"\b(\d{4})-(\d{2})\b", line):
+        return f"{m[1]}-{m[2]}"
+    if m := re.search(r"\b(\d{1,2})/(\d{4})\b", line):
+        return f"{m[2]}-{int(m[1]):02d}"
+    lowered = line.lower()
+    if m := re.search(r"\b(\d{4})\b", lowered):
+        for name, number in MONTHS.items():
+            if re.search(rf"\b{name}\b", lowered):
+                return f"{m[1]}-{number:02d}"
+    return None
 
 
 def _month_label(month: str) -> str:

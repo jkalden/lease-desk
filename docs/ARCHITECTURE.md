@@ -39,6 +39,12 @@
    mode); option deadlines; term ends and, for renewing terms, the next open notice deadline.
    Output as a list and as an RFC 5545 calendar file written by hand.
 
+11. **Private mode** (`private.py`, `lease-desk private ...`). A data folder outside every git
+   repository (checked before anything is created and on every command) holds PDFs, database,
+   index series, outputs and the cost ledger. Model calls run in `live` mode, so nothing is
+   recorded. The console shows ids, counts, dates and amounts, not page text. API calls are
+   refused unless the folder records the owner's consent (`--allow-api`).
+
 ## The model layer (`llm.py`)
 
 The only module that talks to the API. Each request has a fingerprint over everything that can

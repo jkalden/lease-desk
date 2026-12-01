@@ -157,6 +157,24 @@ contracts use the official consumer price index series.
 `--llm record` calls the API for requests that are not recorded yet; `--max-usd` stops a run
 before it could exceed its budget.
 
+## Using it on your own contracts
+
+Private mode keeps real contracts in a data folder outside every git repository (checked on
+every command), runs model calls live without recording them, and prints ids, counts, dates and
+amounts but no document text. API calls are refused until you record your decision with
+`--allow-api`; check Anthropic's data processing terms before you do.
+
+```
+python -m lease_desk private init C:\path\outside\any\repo --allow-api
+# copy your PDFs into <folder>\pdf and an index series (CSV) into <folder>\index
+set LEASE_DESK_PRIVATE_DIR=C:\path\outside\any\repo
+python -m lease_desk private ingest
+python -m lease_desk private extract --max-usd 1.00
+python -m lease_desk private review
+python -m lease_desk private calendar          # writes <folder>\output\termine.ics
+python -m lease_desk private ask "Bis wann muss die Option ausgeübt werden?"
+```
+
 ## Built with
 
 Python 3.12+, Anthropic SDK (structured output, tool use, PDF input), pypdf, fpdf2, SQLite FTS5,
