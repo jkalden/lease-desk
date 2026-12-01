@@ -41,7 +41,7 @@ The pipeline reads at most four pages and does not calculate deadlines by design
 | Claude Haiku 5.5 | 99 % | 65 % | 0.8 % | 7 % | 7.5 % | $0.0017 |
 | Claude Opus 5.5 | 98 % | 68 % | 0.8 % | 4 % | 0.0 % | $0.047 |
 
-Measured 2026-12-01 on goldset-v1 (frozen before any search code existed). With 28 test questions a share has a 95 % margin of roughly ±18 points. Costs are computed from the token counts returned with each response.
+Measured 2026-12-01 on goldset v1 (hashes in `eval/goldset/GOLDSET.lock`). With 28 test questions a share has a 95 % margin of roughly ±18 points. Costs are computed from the token counts returned with each response.
 
 Published runs in `eval/results/`: `20261201T141629Z-retrieval`, `20261201T143304Z-extraction-claude-haiku-5-5`, `20261201T143325Z-extraction-claude-opus-5-5`, `20261201T142849Z-answers-page-claude-haiku-5-5`, `20261201T143126Z-answers-page-claude-opus-5-5`, `20261201T143857Z-agent-claude-haiku-5-5`, `20261201T144458Z-agent-claude-opus-5-5`.
 <!-- results:end -->
@@ -115,8 +115,10 @@ python -m lease_desk demo
 ## How the numbers are produced
 
 - **Goldset first.** 40 questions (12 dev, 28 test, split by a seeded draw per category) and 196
-  expected fields were fixed and hashed (`eval/goldset/GOLDSET.lock`, git tag `goldset-v1`)
-  before any search code existed. Field values are derived from the document specs by a script,
+  expected fields were fixed and hashed (`eval/goldset/GOLDSET.lock`) before any search code
+  existed. The order is recorded in the private development history (a `goldset-v1` tag three
+  minutes before the first search commit); this repository starts with a fresh history, so here
+  only the hashes can be checked. Field values are derived from the document specs by a script,
   not by a model.
 - **Deterministic graders.** Amounts are compared as numbers, dates as dates, lists as sets.
   No model grades another model. An oracle (perfect answers) scores 100 %, a model that always

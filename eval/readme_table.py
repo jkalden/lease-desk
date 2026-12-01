@@ -109,7 +109,7 @@ def render(published: dict) -> str:
     dates = sorted({_summary(r)["meta"]["created_at"][:10] for r in _all_runs(published)})
     lines += [
         "",
-        f"Measured {', '.join(dates)} on goldset-v1 (frozen before any search code existed). "
+        f"Measured {', '.join(dates)} on goldset v1 (hashes in `eval/goldset/GOLDSET.lock`). "
         "With 28 test questions a share has a 95 % margin of roughly ±18 points. "
         "Costs are computed from the token counts returned with each response.",
         "",
