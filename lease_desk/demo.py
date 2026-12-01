@@ -12,11 +12,22 @@ from __future__ import annotations
 
 import json
 import tempfile
+from datetime import date
 from pathlib import Path
 
 import yaml
 
-from lease_desk import agent, contracts, deadlines, extract, ocr, store, tools, vector_index
+from lease_desk import (
+    agent,
+    contracts,
+    deadlines,
+    extract,
+    ocr,
+    rent_schedule,
+    store,
+    tools,
+    vector_index,
+)
 from lease_desk.embed import ReplayEmbedder
 from lease_desk.llm import LLM, Budget, CostLedger
 
@@ -26,6 +37,8 @@ RECORDINGS = ROOT / "recordings"
 VECTORS = RECORDINGS / "embeddings" / "multilingual-e5-small.json"
 MODEL = "claude-haiku-5-5"
 QUESTIONS = ["Q15", "Q21", "Q24", "Q37", "Q26"]
+INDEX_CSV = ROOT / "corpus" / "index" / "beispielindex.csv"
+CALENDAR_AS_OF = date(2026, 12, 1)  # fixed, so the demo shows the same dates every time
 
 
 def _line(text: str = "") -> None:
@@ -88,6 +101,12 @@ def run() -> int:
             result = deadlines.calculate("bgb_580a_2", {"receipt": "2026-02-10"})
             _line(f"Shop lease D04, notice received 10.02.2026 -> ends "
                   f"{result.result.strftime('%d.%m.%Y')} ({result.legal_basis})")
+
+            _heading(f"Rent calendar as of {CALENDAR_AS_OF:%d.%m.%Y} (invented index series)")
+            series = rent_schedule.IndexSeries.from_csv(INDEX_CSV)
+            for event in rent_schedule.calendar(con, series, CALENDAR_AS_OF):
+                mark = "" if event.verified else "  [unverified]"
+                _line(f"{event.when:%d.%m.%Y}  {event.doc_id}  {event.title}{mark}")
 
             _heading("Agent answers (replayed)")
             ctx = tools.ToolContext(con, embedder, vector_index.open_index(con))

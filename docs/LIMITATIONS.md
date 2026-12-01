@@ -42,6 +42,17 @@ The short list is in the README. More detail here.
   declarations, no assessment of whether a clause is valid.
 - Public holidays are nationwide unless a federal state is given.
 
+## Rent calendar
+
+- The index check needs base month, threshold and mode from the extraction; if one is missing
+  the calendar asks for a manual check instead of guessing.
+- Comparator ("mehr als" vs. "mindestens"), unit (percent vs. points) and a minimum interval
+  ("frühestens nach Ablauf eines Jahres") are read from the clause's wording with patterns;
+  other formulations fall back to "at least" and an explicit assumption.
+- Publication of an index value is assumed at the end of the following month.
+- The calendar is not measured against a goldset; its rules are covered by unit tests on the
+  invented corpus and series only.
+
 ## Measurement
 
 - One run per configuration; run-to-run variance is not reported.

@@ -45,6 +45,15 @@ def save_terms(con: sqlite3.Connection, outcomes: dict[str, DocExtraction]) -> N
                 terms = {**terms, key: links[doc_id]}
                 con.execute("UPDATE documents SET parent_doc_id = ? WHERE doc_id = ?",
                             (links[doc_id].value, doc_id))
+            clause_quotes = [
+                {"page": c.proposal.page, "quote": c.proposal.quote}
+                for c in outcomes[doc_id].checked
+                if c.proposal.field in SOURCE_FIELDS["index_clause"] and c.proposal.quote
+            ]
+            if clause_quotes:  # all quotes of the clause; the calendar reads its wording
+                con.execute("INSERT INTO terms VALUES (?, ?, ?, 0, 'info', '', '[]', '')",
+                            (doc_id, "index_clause_quotes",
+                             json.dumps(clause_quotes, ensure_ascii=False)))
             for field, term in terms.items():
                 quote, page = _quote(outcomes[doc_id], field)
                 con.execute(

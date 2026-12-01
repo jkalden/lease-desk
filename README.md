@@ -66,6 +66,10 @@ Published runs in `eval/results/`: `20261201T141629Z-retrieval`, `20261201T14330
 - **Deadline rules are a calculator, not legal advice.** Five rules with typed parameters.
   Whether Saturday counts as a working day is left open: when it changes the result, both dates
   are shown. Validity of clauses is not assessed.
+- **The rent calendar proposes, it does not decide.** It reads the threshold wording ("mehr als"
+  vs. "mindestens", percent vs. points) and a minimum interval from the clause, assumes an index
+  value is published at the end of the following month, and marks entries built on values from
+  the review list. It does not check whether an index clause is valid or send any request.
 - **Search.** German compounds and synonyms defeat full-text search (Mehrwertsteuer vs.
   Umsatzsteuer). The small multilingual embedding model helps; fusing both rankings did not help
   further on this corpus. The pipeline reads at most four pages, so questions about "all
@@ -89,6 +93,8 @@ ask       search -> whole pages as numbered sources -> answer + quotes -> quotes
 agent     list_contracts, search_documents, read_page, get_field, calc_deadline (all read-only);
           a date in the answer must come from a tool result
 deadlines option, notice, renewal, § 580a Abs. 2 BGB, § 573c Abs. 1 BGB, with public holidays
+calendar  next staffel steps, index clause checked against an index series (threshold reached
+          since when, resulting rent, from when), option and notice deadlines -> list and .ics
 ```
 
 More detail in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and the reasons behind each choice in
@@ -141,7 +147,12 @@ python -c "from huggingface_hub import hf_hub_download as d; [d('intfloat/multil
 python -m lease_desk ingest corpus/pdf --embed onnx
 python -m lease_desk search "Kaution Lagerhalle" --mode vector
 python -m lease_desk deadline bgb_580a_2 receipt=2026-02-10
+python -m lease_desk extract --model claude-haiku-5-5            # calls the API
+python -m lease_desk calendar --index corpus/index/beispielindex.csv --ics build/termine.ics
 ```
+
+`corpus/index/beispielindex.csv` is an invented series that matches the test documents. For real
+contracts use the official consumer price index series.
 
 `--llm record` calls the API for requests that are not recorded yet; `--max-usd` stops a run
 before it could exceed its budget.

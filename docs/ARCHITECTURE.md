@@ -33,6 +33,11 @@
    a tool result.
 9. **Deadlines** (`deadlines.py`). Typed parameters, results with steps, assumptions and legal
    basis; holidays from the `holidays` package.
+10. **Rent calendar** (`rent_schedule.py`, `ics.py`). From each lease's terms after all
+   amendments: future staffel steps; the index clause against a CSV series (comparator and unit
+   read from the clause's wording, minimum interval from its page, effective date by clause
+   mode); option deadlines; term ends and, for renewing terms, the next open notice deadline.
+   Output as a list and as an RFC 5545 calendar file written by hand.
 
 ## The model layer (`llm.py`)
 
