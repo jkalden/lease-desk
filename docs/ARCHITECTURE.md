@@ -18,7 +18,9 @@
    a PDF document block. Up to four missing pages go out in one request with the whole PDF.
    Larger sets are sent four at a time, each batch as a PDF of only those pages, so the answer
    fits `max_tokens`. Every batch is stored with `source = ocr_llm` as soon as it arrives and is
-   indexed like any page; a later run continues with the pages still missing.
+   indexed like any page; a later run continues with the pages still missing. A batch that is
+   cut off anyway is sent again one page at a time. Private mode sends two pages per batch
+   with a higher limit, because its transcripts carry marks (item 13).
 4. **Vectors** (`embed.py`, `vector_index.py`). multilingual-e5-small runs in onnxruntime:
    tokenize, run, mean-pool over real tokens, normalize. Vectors are stored as float32 BLOBs
    and in a sqlite-vec `vec0` table; an exact numpy index sits behind the same interface.
@@ -29,7 +31,8 @@
    (shared normalization with the index), the value must follow from the quote (amounts incl.
    German number words, dates in several formats, keywords for enums), the page must not be a
    transcript, the quote must not sit inside an instruction aimed at AI systems, and no other
-   accepted value may conflict. Outcome: `accepted`, `review` (with reason) or `not_found`.
+   accepted value may conflict. In private mode a field the model calls unclear goes to review
+   as well. Outcome: `accepted`, `review` (with reason) or `not_found`.
 7. **Contract state** (`amendments.py`, `contracts.py`). Proposals are assembled into terms,
    amendments and statements are linked to their lease by the contract date in their reference,
    and staffel steps and amendments are applied in date order.
@@ -44,17 +47,35 @@
    basis; holidays from the `holidays` package.
 11. **Rent calendar** (`rent_schedule.py`, `ics.py`). From each lease's terms after all
    amendments: future staffel steps; the index clause against a CSV series (comparator and unit
-   read from the clause's wording, minimum interval from its page, effective date by clause
-   mode); option deadlines; term ends and, for renewing terms, the next open notice deadline.
-   Output as a list and as an RFC 5545 calendar file written by hand.
+   read from the clause's wording, minimum interval and a cut-off day for requests ("Zugang
+   bis zum 20. des Monats") from its page, effective date by clause
+   mode, automatic clauses chained step by step); option deadlines; term ends and, for
+   renewing terms, the next open notice deadline. A lease without a date in the horizon is
+   listed with the reason, so none drops out silently. Output as a list and as an RFC 5545
+   calendar file written by hand.
 12. **Private mode** (`private.py`, `lease-desk private ...`). A data folder outside every git
    repository holds PDFs, photos, database, index series, outputs and the cost ledger; the
    location is checked before anything is created and on every command. Model calls run in
    `live` mode, so nothing is recorded. The console shows ids, counts, dates and amounts, never
    page text. API calls are refused unless the folder records the owner's consent
    (`--allow-api`). When ingest reads a file whose SHA-256 has not changed, pages the model has
-   already transcribed keep their text, and the next `extract` does not pay for them again. A photo folder with a
-   new or removed photo gets a new PDF, and its pages are transcribed again.
+   already transcribed keep their text, and the next `extract` does not pay for them again. A
+   photo folder with a new or removed photo gets a new PDF, and its pages are transcribed again.
+13. **Questions to the owner** (`clarify.py`, private mode). Transcription and extraction run
+   with a stricter prompt here. The transcript marks each doubt as `[?best reading?]` or
+   `[unleserlich]`; `extract` skips a document while such marks remain. Extraction also returns
+   a list of unclear fields with a question each; verify.py sends those fields to review (rule
+   6). `lease-desk private clarify` asks, in this order: the marked readings (the answer
+   replaces the mark in the page text), every value on the review list and every unclear
+   field, the index clause wording the calendar's patterns cannot settle (comparator,
+   unit, minimum interval), the base month of a clause that names none, and the renewal
+   period of a fixed term that has ended. Answers are stored in `answers` with the document's SHA-256.
+   `contracts.terms_of` applies them, so the calendar, the agent and the review list all see
+   the owner's value as accepted. An answer for an older version of a file is ignored.
+   `lease-desk private viewer` (`viewer.py`) asks the same questions on a local web page: the
+   page image on the left, the read text on the right with an arrow at the doubtful spot. It
+   listens on 127.0.0.1 only, refuses requests addressed to any other host, and accepts
+   answers only with a token embedded in the page.
 
 ## The model layer (`llm.py`)
 

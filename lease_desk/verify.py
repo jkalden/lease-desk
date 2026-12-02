@@ -5,10 +5,12 @@ A proposal is accepted only if all of these hold:
   2. its value follows from the quote (amounts, dates, numbers, keywords, names),
   3. the page text did not come from a model transcription,
   4. the quote is not part of an instruction aimed at AI systems,
-  5. no other accepted proposal gives the same field a different value.
-Everything else goes to review with a reason. A quote check proves where a value
-came from, not that the document is right; rule 4 and 5 exist because a planted
-sentence can pass rule 1.
+  5. no other accepted proposal gives the same field a different value,
+  6. in private mode: the model did not list the field as unclear.
+Everything else goes to review with a reason. Rule 6 only ever sends more values to
+review, so trusting the model's doubt is safe; its confidence never accepts anything.
+A quote check proves where a value came from, not that the document is right; rule 4
+and 5 exist because a planted sentence can pass rule 1.
 """
 
 from __future__ import annotations
@@ -61,6 +63,7 @@ class Checked:
     proposal: Proposal
     status: str  # accepted | review | not_found
     reason: str = ""  # quote_not_found | value_not_in_quote | ocr_source | injection | conflict
+    #                   | unclear
 
 
 # --------------------------------------------------------------------------- value checks
@@ -194,10 +197,16 @@ def _conflict_key(proposal: Proposal) -> str:
 
 
 def verify(proposals: list[Proposal], page_texts: dict[int, str],
-           ocr_pages: set[int] | None = None) -> list[Checked]:
+           ocr_pages: set[int] | None = None,
+           unclear_fields: set[str] | None = None) -> list[Checked]:
     ocr_pages = ocr_pages or set()
+    unclear_fields = unclear_fields or set()
     flagged = {page: injection_sentences(text) for page, text in page_texts.items()}
     checked = [check(p, page_texts, ocr_pages, flagged) for p in proposals]
+    # Rule 6: a field the model called unclear is asked, not accepted.
+    checked = [replace(c, status="review", reason="unclear")
+               if c.status == "accepted" and c.proposal.field in unclear_fields else c
+               for c in checked]
 
     # Rule 5: one field, two different accepted values -> both to review.
     by_field: dict[str, set[str]] = {}

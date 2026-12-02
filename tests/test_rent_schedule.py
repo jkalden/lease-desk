@@ -121,3 +121,42 @@ def test_ics_escapes_text():
     text = ics.to_ics([event], stamp=datetime(2026, 12, 1, tzinfo=UTC)).replace("\r\n ", "")
     assert "SUMMARY:DX: Miete\\; neu\\, hoch" in text
     assert "Zeile 1\\nZeile 2" in text
+
+
+def test_every_lease_without_a_date_says_why(con):
+    events, notes = rent_schedule.calendar_with_notes(con, None, AS_OF)
+    assert not any(e.kind == "index" for e in events)
+    assert any("keine Indexreihe hinterlegt" in line for line in notes["D04"])
+    with_events = {e.doc_id for e in events}
+    leases = {r[0] for r in con.execute("SELECT doc_id FROM documents WHERE doc_type = 'lease'")}
+    assert leases <= with_events | set(notes)
+
+
+def test_notes_for_an_open_ended_lease():
+    state = {"staffel_steps": {"value": [{"from": "2022-04-01", "amount": "850.00"}]},
+             "term_start": {"value": "2020-04-01"}, "notice_waiver_months": {"value": 120},
+             "notice_period_months": {"value": 3}, "notice_to": {"value": "quarter_end"}}
+    lines = rent_schedule._notes(state, AS_OF, SERIES, [], [])
+    assert "alle Stufen liegen zurück (letzte ab 01.04.2022)" in lines[0]
+    assert "unbestimmte Zeit); Kündigungsfrist 3 Monate zum Quartalsende" in lines[1]
+    assert "frühestens zum 31.03.2030." in lines[2]
+
+
+def test_a_term_renewing_by_five_years_moves_in_five_year_steps():
+    state = {"term_end": {"value": "2004-03-31", "source_doc": "DX", "status": "accepted",
+                          "pages": [1]},
+             "renewal_years": {"value": 5},
+             "notice_period_months": {"value": 12, "status": "accepted"}}
+    (notice,) = rent_schedule.term_events("DX", state, date(2026, 12, 2))
+    assert "zum 31.03.2029" in notice.title and notice.when == date(2028, 3, 31)
+    assert "um 5 Jahre" in "\n".join(notice.details)
+    state["renewal_years"]["value"] = 0
+    assert rent_schedule.term_events("DX", state, date(2026, 12, 2)) == []
+    assert "ohne automatische Verlängerung" in rent_schedule._notes(
+        state, date(2026, 12, 2), None, [], [])[0]
+
+
+def test_the_last_change_is_the_latest_staffel_step_that_has_begun():
+    state = {"staffel_steps": {"value": [{"from": "2019-04-01"}, {"from": "2030-01-01"}]}}
+    assert rent_schedule._last_change(None, "DX", {"source_doc": "DX"}, state,
+                                      date(2026, 12, 2)) == "2019-04-01"

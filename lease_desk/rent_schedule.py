@@ -4,8 +4,9 @@ For every lease, after all amendments:
   - staffel      the next staffel steps with date and amount
   - index        whether the index clause's threshold is reached, since which month, the
                  resulting rent and from when it can apply (automatic clauses: from the month
-                 after the index change; clauses "on request": from the month after the request
-                 is received, not earlier than the minimum interval after the last change)
+                 after the index change, step by step; clauses "on request": from the month
+                 after the request is received, not earlier than the minimum interval after
+                 the last change)
   - option       the latest day to exercise a renewal option
   - term end     the end of a fixed term, and for renewing terms the latest notice day
 
@@ -125,23 +126,51 @@ class ClauseWording:
     unit: str  # percent | points
     min_months: int | None  # minimum interval since the last change, if the contract says so
     quotes: list[dict]
+    # what the patterns could not read and the owner has not answered yet
+    unsure: list[str] = field(default_factory=list)
+    base_month: str | None = None  # the owner's answer when the clause names no base month
+    # "on request" clauses: a request received after this day of the month takes effect a
+    # month later ("Zugang bis zum 20. des Monats")
+    cutoff_day: int | None = None
 
 
 def clause_wording(con: sqlite3.Connection, doc_id: str) -> ClauseWording:
+    """Comparator, unit and minimum interval of an index clause, read from its wording.
+    The owner's answers (private clarify) come first; what neither the answers nor the
+    patterns settle is listed in `unsure`."""
     term = contracts.terms_of(con, doc_id).get("index_clause_quotes")
     quotes = term["value"] if term else []
+    answers = contracts.answers_of(con, doc_id)
+    unsure: list[str] = []
+
+    def answered(name: str):
+        answer = answers.get(name)
+        return answer["value"] if answer and answer["kind"] == "corrected" else None
+
     text = normalize(" ".join(q["quote"] for q in quotes)).lower()
     # "mindestens 10 Prozent" includes 10; "mehr als 5 Prozent" / "über 5" does not.
     # \büber\b keeps "gegenüber" (in almost every clause) from counting as "über".
-    if re.search(r"mindestens|oder mehr", text):
+    if answered("index_comparator"):
+        comparator = answered("index_comparator")
+    elif re.search(r"mindestens|oder mehr", text):
         comparator = ">="
     elif re.search(r"mehr als|\büber\b|übersteig", text):
         comparator = ">"
     else:
         comparator = ">="
-    unit = "points" if re.search(r"\bpunkte?n?\b", text) else "percent"
+        unsure.append("index_comparator")
+    if answered("index_unit"):
+        unit = answered("index_unit")
+    elif re.search(r"\bpunkte?n?\b", text):
+        unit = "points"
+    elif re.search(r"prozent|%|v\.\s?h\.|vom hundert", text):
+        unit = "percent"
+    else:
+        unit = "percent"
+        unsure.append("index_unit")
     # The minimum interval is often in a neighbouring paragraph: search the clause's section.
     min_months = None
+    cutoff_day = None
     pages = {q["page"] for q in quotes}
     for page in sorted(pages):
         row = con.execute("SELECT text_raw FROM pages WHERE doc_id = ? AND page_no = ?",
@@ -150,7 +179,17 @@ def clause_wording(con: sqlite3.Connection, doc_id: str) -> ClauseWording:
         if re.search(r"frühestens nach ablauf eines jahres|frühestens nach (zwölf|12) monat",
                      page_text):
             min_months = 12
-    return ClauseWording(comparator, unit, min_months, quotes)
+        # "sofern der Zugang bis zum 20. des Monats erfolgt ist, andernfalls zum 1. des
+        # übernächsten Monats"
+        if m := re.search(r"zugang[^.]{0,60}?bis zum (\d{1,2})\s*\.\s*(?:des|eines) "
+                          r"(?:laufenden )?monats", page_text):
+            cutoff_day = int(m[1]) if 1 <= int(m[1]) <= 28 else None
+    if answered("index_min_months") is not None:
+        min_months = answered("index_min_months") or None  # 0: the contract names none
+    elif min_months is None:
+        unsure.append("index_min_months")
+    return ClauseWording(comparator, unit, min_months, quotes, unsure,
+                         answered("index_base_month"), cutoff_day)
 
 
 def index_event(con: sqlite3.Connection, doc_id: str, state: dict, series: IndexSeries,
@@ -160,12 +199,17 @@ def index_event(con: sqlite3.Connection, doc_id: str, state: dict, series: Index
     if not clause_term or not rent_term:
         return None
     clause = clause_term["value"] or {}
-    base_month, threshold = clause.get("base_month"), clause.get("threshold_percent")
-    if not base_month or threshold is None or base_month not in series.values:
-        return Event(as_of, doc_id, "index", "Indexklausel: Basismonat oder Schwelle fehlt",
-                     ["Bitte Klausel manuell prüfen."], verified=False,
-                     sources=[f"{doc_id}"])
     wording = clause_wording(con, doc_id)
+    base_month = clause.get("base_month") or wording.base_month
+    threshold = clause.get("threshold_percent")
+    if not base_month or threshold is None or base_month not in series.values:
+        missing = "Basismonat" if not base_month else (
+            "Schwelle" if threshold is None else
+            f"Indexwert für {_month_label(base_month)} in {series.name}")
+        return Event(as_of, doc_id, "index", f"Indexklausel: {missing} fehlt",
+                     ["Bitte Klausel manuell prüfen."
+                      + (" Den Basismonat fragt `private clarify`." if not base_month else "")],
+                     verified=False, sources=[f"{doc_id}"])
     base = series.values[base_month]
     threshold = Decimal(str(threshold))
     rent = parse_decimal(rent_term["value"])
@@ -174,19 +218,36 @@ def index_event(con: sqlite3.Connection, doc_id: str, state: dict, series: Index
     sources = sorted({f"{clause_term['source_doc']} S. {p}" for p in clause_term["pages"]}
                      | {f"{rent_term['source_doc']} S. {p}" for p in rent_term["pages"]})
 
-    def change(month: str) -> Decimal:
-        value = series.values[month]
-        return value - base if wording.unit == "points" else (value / base - 1) * 100
+    def change(month: str, since: str = base_month) -> Decimal:
+        value, start = series.values[month], series.values[since]
+        return value - start if wording.unit == "points" else (value / start - 1) * 100
 
-    def reached(month: str) -> bool:
-        return change(month) > threshold if wording.comparator == ">" else \
-            change(month) >= threshold
+    def reached(month: str, since: str = base_month) -> bool:
+        return change(month, since) > threshold if wording.comparator == ">" else \
+            change(month, since) >= threshold
 
     hit = next((m for m in available if reached(m)), None)
     unit = "Punkte" if wording.unit == "points" else "%"
     rule = f"{'mehr als' if wording.comparator == '>' else 'mindestens'} {threshold} {unit}"
     details = [f"Basis: {_month_label(base_month)} = {base} ({series.name})", f"Schwelle: {rule}"]
     assumptions = ["Ein Indexwert gilt am Ende des Folgemonats als veröffentlicht."]
+    if not clause.get("base_month"):
+        details.append(f"Basismonat {_month_label(base_month)} laut Ihrer Antwort; die Klausel "
+                       "nennt keinen.")
+    named = str(clause.get("index") or "")
+    if named and not re.search(r"verbraucherpreisindex|\bvpi\b", normalize(named).lower()):
+        assumptions.append(f"Die Klausel nennt \"{named}\". Gerechnet ist mit der hinterlegten "
+                           f"Reihe {series.name}; ob sie an deren Stelle tritt, ist nicht "
+                           "geprüft.")
+        verified = False
+    if "index_comparator" in wording.unsure:
+        assumptions.append("Wortlaut der Schwelle nicht erkannt, 'mindestens' angenommen; "
+                           "bitte klären (private clarify).")
+    if "index_unit" in wording.unsure:
+        assumptions.append("Einheit der Schwelle nicht erkannt, Prozent angenommen; "
+                           "bitte klären (private clarify).")
+    if {"index_comparator", "index_unit"} & set(wording.unsure):
+        verified = False
 
     if hit is None:
         latest = available[-1] if available else base_month
@@ -205,26 +266,58 @@ def index_event(con: sqlite3.Connection, doc_id: str, state: dict, series: Index
                    f"(Faktor {factor:.4f}).")
 
     if clause.get("mode") == "automatic":
-        effective = _first_of_next_month(deadlines.month_end(*map(int, hit.split("-"))))
-        title = f"Indexmiete ändert sich automatisch ab {effective:%d.%m.%Y}"
-        details.append("Klausel: Anpassung ohne Erklärung ab dem Folgemonat der Indexänderung.")
-        when = effective
+        # Each change is measured from the previous one ("jeweils gegenüber der letzten
+        # Änderung"), so the steps are chained and rounded to cents one by one.
+        details.pop()  # the one-step factor above does not apply
+        since, current = base_month, rent
+        steps = []
+        for month in available:
+            if month > since and reached(month, since):
+                current = (current * series.values[month] / series.values[since]).quantize(
+                    Decimal("0.01"), ROUND_HALF_UP)
+                steps.append((month, _first_of_next_month(
+                    deadlines.month_end(*map(int, month.split("-")))), current))
+                since = month
+        for month, effective, amount in steps:
+            details.append(f"Stufe: {_month_label(month)} = {series.values[month]}, "
+                           f"Nettomiete ab {effective:%d.%m.%Y}: {amount:.2f} EUR.")
+        details.append(f"Seit {_month_label(since)}: Veränderung {change(latest, since):.1f} "
+                       f"{unit} bis {_month_label(latest)}, nächste Stufe noch nicht erreicht.")
+        details.append("Klausel: Anpassung ohne Erklärung ab dem Folgemonat der Indexänderung, "
+                       "jeweils gegenüber der letzten Änderung.")
+        assumptions.append(f"Seit {_month_label(base_month)} ist keine andere Mietänderung "
+                           "erfasst.")
+        last_effective = steps[-1][1]
+        title = (f"Indexmiete laut Klausel {current:.2f} EUR seit {last_effective:%d.%m.%Y} "
+                 f"({len(steps)} Stufe{'n' if len(steps) > 1 else ''} seit "
+                 f"{_month_label(base_month)})")
+        when = max(as_of, last_effective)
     else:
-        last_change = parse_date(_last_change(con, doc_id, rent_term))
+        last_change = parse_date(_last_change(con, doc_id, rent_term, state, as_of))
+        cutoff = wording.cutoff_day
         earliest = _first_of_next_month(as_of)
+        if cutoff and as_of.day > cutoff:  # too late for next month
+            earliest = _first_of_next_month(earliest)
         if last_change and wording.min_months:
             floor = deadlines.add_months(last_change, wording.min_months)
             details.append(f"Letzte Mietänderung {last_change:%d.%m.%Y}; Mindestabstand "
                            f"{wording.min_months} Monate laut Vertrag: frühestens ab "
                            f"{floor:%d.%m.%Y}.")
             earliest = max(earliest, floor)
-        elif wording.min_months is None:
+        elif "index_min_months" in wording.unsure:
             assumptions.append("Kein Mindestabstand seit der letzten Änderung im Vertrag "
-                               "gefunden; bitte prüfen.")
+                               "gefunden; bitte prüfen (private clarify).")
+        before = earliest - timedelta(days=1)
+        deadline = before.replace(day=cutoff) if cutoff else before
         title = (f"Indexanpassung verlangen: {new_rent:.2f} EUR ab {earliest:%d.%m.%Y} "
-                 f"bei Zugang bis {earliest - timedelta(days=1):%d.%m.%Y}")
-        details.append("Klausel: Anpassung auf schriftliches Verlangen ab dem Folgemonat des "
-                       "Zugangs; nicht rückwirkend.")
+                 f"bei Zugang bis {deadline:%d.%m.%Y}")
+        if cutoff:
+            details.append(f"Klausel: Anpassung auf schriftliches Verlangen ab dem Folgemonat "
+                           f"des Zugangs, wenn es bis zum {cutoff}. zugeht, sonst ab dem "
+                           f"übernächsten Monat; nicht rückwirkend.")
+        else:
+            details.append("Klausel: Anpassung auf schriftliches Verlangen ab dem Folgemonat "
+                           "des Zugangs; nicht rückwirkend.")
         when = as_of if _publication(hit) <= as_of else _publication(hit)
     for quote in wording.quotes[:2]:
         details.append(f"Zitat ({doc_id} S. {quote['page']}): \"{quote['quote']}\"")
@@ -232,13 +325,20 @@ def index_event(con: sqlite3.Connection, doc_id: str, state: dict, series: Index
     return Event(when, doc_id, "index", title, details, verified, sources)
 
 
-def _last_change(con: sqlite3.Connection, lease_id: str, rent_term: dict) -> str | None:
-    """Date of the last rent change: the amendment's effective date, else the term start."""
+def _last_change(con: sqlite3.Connection, lease_id: str, rent_term: dict,
+                 state: dict | None = None, as_of: date | None = None) -> str | None:
+    """Date of the last rent change: the amendment's effective date, else the latest staffel
+    step that has begun, else the term start."""
     source = rent_term["source_doc"]
     if source != lease_id:
         row = con.execute("SELECT effective_from FROM documents WHERE doc_id = ?",
                           (source,)).fetchone()
         return row[0] if row else None
+    steps = [parse_date(s.get("from"))
+             for s in ((state or {}).get("staffel_steps", {}).get("value") or [])]
+    begun = [s for s in steps if s and (as_of is None or s <= as_of)]
+    if begun:
+        return max(begun).isoformat()
     start = contracts.terms_of(con, lease_id).get("term_start", {})
     return None if start.get("not_found", True) else start["value"]
 
@@ -285,17 +385,18 @@ def term_events(doc_id: str, state: dict, as_of: date) -> list[Event]:
                                 f"Option spätestens ausüben (Mietende {end:%d.%m.%Y})",
                                 result.steps, verified and months_term["status"] == "accepted",
                                 sources))
-    renewal, _ = value("renewal_period")
+    years = renewal_years(state)
     notice, notice_term = value("notice_period_months")
-    if renewal == "1y" and notice:
+    if years and notice:
         # the first term end whose notice deadline has not passed yet
         while deadlines.latest_receipt(end, int(notice)) < as_of:
-            end = deadlines.add_months(end + timedelta(days=1), 12) - timedelta(days=1)
+            end = deadlines.add_months(end + timedelta(days=1), 12 * years) - timedelta(days=1)
         latest = deadlines.notice_latest(end, int(notice))
+        span = "ein Jahr" if years == 1 else f"{years} Jahre"
         events.append(Event(latest.result, doc_id, "notice",
                             f"Letzter Tag für die Kündigung zum {end:%d.%m.%Y}",
-                            [*latest.steps, "Ohne Kündigung verlängert sich der Vertrag "
-                             "um ein Jahr."], verified and notice_term["status"] == "accepted",
+                            [*latest.steps, f"Ohne Kündigung verlängert sich der Vertrag "
+                             f"um {span}."], verified and notice_term["status"] == "accepted",
                             sources))
     elif end >= as_of:
         events.append(Event(end, doc_id, "term_end", "Ende der festen Mietzeit",
@@ -303,18 +404,89 @@ def term_events(doc_id: str, state: dict, as_of: date) -> list[Event]:
     return events
 
 
+def renewal_years(state: dict) -> int | None:
+    """Years a fixed term renews by unless notice is given: one for renewal_period 1y,
+    otherwise the owner's answer (private clarify; 0 means it does not renew)."""
+    renewal = state.get("renewal_period", {}).get("value")
+    if renewal == "1y":
+        return 1
+    answer = state.get("renewal_years", {}).get("value")
+    return int(answer) if answer is not None else None
+
+
 def calendar(con: sqlite3.Connection, series: IndexSeries | None, as_of: date,
              horizon_months: int = 36) -> list[Event]:
+    return calendar_with_notes(con, series, as_of, horizon_months)[0]
+
+
+def calendar_with_notes(con: sqlite3.Connection, series: IndexSeries | None, as_of: date,
+                        horizon_months: int = 36) -> tuple[list[Event], dict[str, list[str]]]:
+    """The events within the horizon, and per lease the reasons it has none (or why part of
+    it was not checked), so that a lease never just drops out of the calendar."""
     until = deadlines.add_months(as_of, horizon_months)
     events: list[Event] = []
+    notes: dict[str, list[str]] = {}
     leases = [r[0] for r in con.execute(
         "SELECT doc_id FROM documents WHERE doc_type = 'lease' ORDER BY doc_id")]
     for lease in leases:
         state = contracts.state(con, lease, None)
-        events += staffel_events(lease, state, as_of)
-        events += term_events(lease, state, as_of)
+        mine = staffel_events(lease, state, as_of) + term_events(lease, state, as_of)
         if series is not None:
             event = index_event(con, lease, state, series, as_of)
             if event:
-                events.append(event)
-    return sorted((e for e in events if e.when <= until), key=lambda e: (e.when, e.doc_id))
+                mine.append(event)
+        inside = [e for e in mine if e.when <= until]
+        events += inside
+        lines = _notes(state, as_of, series, inside, [e for e in mine if e.when > until])
+        if lines:
+            notes[lease] = lines
+    return sorted(events, key=lambda e: (e.when, e.doc_id)), notes
+
+
+def _notes(state: dict, as_of: date, series: IndexSeries | None, inside: list[Event],
+           later: list[Event]) -> list[str]:
+    def value(name):
+        return state.get(name, {}).get("value")
+
+    lines = []
+    clause = value("index_clause")
+    if clause and series is None:
+        lines.append("Indexklausel vorhanden, aber keine Indexreihe hinterlegt (CSV im Ordner "
+                     "index bzw. --index): nicht geprüft.")
+    kinds = {e.kind for e in inside}
+    steps = [parse_date(s.get("from")) for s in value("staffel_steps") or []]
+    steps = [s for s in steps if s]
+    if steps and max(steps) <= as_of and "staffel" not in kinds:
+        lines.append(f"Staffelmiete: alle Stufen liegen zurück (letzte ab "
+                     f"{max(steps):%d.%m.%Y}).")
+    end = parse_date(value("term_end"))
+    notice, to = value("notice_period_months"), value("notice_to")
+    terms = f"Kündigungsfrist {notice} Monate" + (f" zum {_NOTICE_TO.get(to, to)}" if to else "") \
+        if notice else "keine Kündigungsfrist ausgelesen"
+    if kinds & {"option", "notice", "term_end"}:
+        pass  # the term has a date in the calendar
+    elif end is None:
+        lines.append(f"Kein festes Mietende ausgelesen (unbestimmte Zeit); {terms}.")
+        start, waiver = parse_date(value("term_start")), value("notice_waiver_months")
+        if start and waiver:
+            last = deadlines.add_months(start, int(waiver)) - timedelta(days=1)
+            lines.append(f"Kündigungsverzicht {waiver} Monate ab Mietbeginn: Kündigung "
+                         f"frühestens zum {last:%d.%m.%Y}"
+                         + (" (abgelaufen)." if last < as_of else "."))
+    elif end < as_of and renewal_years(state) is None:
+        lines.append(f"Feste Mietzeit endete am {end:%d.%m.%Y}. Ob und um wie viel sich der "
+                     "Vertrag verlängert, steht nicht in den Werten; `private clarify` fragt "
+                     "danach.")
+    elif end < as_of and renewal_years(state) == 0:
+        lines.append(f"Feste Mietzeit endete am {end:%d.%m.%Y}; laut Ihrer Antwort ohne "
+                     f"automatische Verlängerung. {terms}.")
+    for event in sorted((e for e in later if e.kind not in kinds), key=lambda e: e.when)[:2]:
+        lines.append(f"Nächster Termin außerhalb des Zeitraums: {event.when:%d.%m.%Y} "
+                     f"{event.title}.")
+    if clause and series is not None and "index" not in kinds:
+        lines.append("Indexklausel: keine Prüfung möglich.")
+    return lines or ([] if inside else ["Keine Termine aus den ausgelesenen Werten."])
+
+
+_NOTICE_TO = {"month_end": "Monatsende", "quarter_end": "Quartalsende",
+              "year_end": "Jahresende", "term_end": "Ende der Mietzeit"}

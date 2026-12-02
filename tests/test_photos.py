@@ -119,7 +119,7 @@ class Transcriber:
                      for p in range(1, n + 1)]
             text = json.dumps({"pages": pages})
         else:
-            text = json.dumps({"doc_type": "other", "proposals": [],
+            text = json.dumps({"doc_type": "other", "proposals": [], "unclear": [],
                                "document_contains_instructions": False})
         return {"model": request.model, "stop_reason": "end_turn", "text": text,
                 "usage": {"input_tokens": 0, "output_tokens": 0, "cache_read": 0,
@@ -148,10 +148,10 @@ def test_photos_are_ingested_without_text_and_transcribed_later_in_batches(photo
     assert (ws.photos_pdf / "Nachtrag Lager.pdf").exists()
 
     assert main(["private", "extract"]) == 0
-    assert fake.ocr_calls == [4, 2]  # 6 pages in batches of ocr.BATCH_PAGES
+    assert fake.ocr_calls == [2, 2, 2]  # 6 pages in batches of ocr.CAREFUL_BATCH_PAGES
     con = store.connect(ws.db, read_only=True)
     try:
-        assert store.page_text(con, "Nachtrag Lager", 5).startswith("Abschrift Aufruf 2 Seite 1")
+        assert store.page_text(con, "Nachtrag Lager", 5).startswith("Abschrift Aufruf 3 Seite 1")
         assert {r["source"] for r in store.pages_of(con, "Nachtrag Lager")} == {"ocr_llm"}
     finally:
         con.close()
@@ -169,7 +169,7 @@ def test_ingesting_again_keeps_paid_transcripts_until_the_photos_change(photo_wo
     out = capsys.readouterr().out
     assert "photos unchanged, 6 transcribed pages kept" in out
     main(["private", "extract"])
-    assert fake.ocr_calls == [4, 2]  # nothing transcribed twice
+    assert fake.ocr_calls == [2, 2, 2]  # nothing transcribed twice
 
     make_photo(ws.photos / "Nachtrag Lager" / "IMG_0007.jpg", "Erfundene Seite 7")
     later = time.time() + 5
@@ -177,7 +177,7 @@ def test_ingesting_again_keeps_paid_transcripts_until_the_photos_change(photo_wo
     assert main(["private", "ingest"]) == 0
     assert "7 pages, 0 chunks, from 7 photos, 7 without text" in capsys.readouterr().out
     main(["private", "extract"])
-    assert fake.ocr_calls == [4, 2, 4, 3]  # a new PDF: all pages read again
+    assert fake.ocr_calls == [2, 2, 2, 2, 2, 2, 1]  # a new PDF: all pages read again
 
 
 def test_a_pdf_and_a_photo_document_with_the_same_name_are_refused(photo_workspace):

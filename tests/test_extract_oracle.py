@@ -79,9 +79,11 @@ class OracleTransport:
                      for i in range(1, len(spec["pages"]) + 1)]
             text = json.dumps({"pages": pages}, ensure_ascii=False)
         else:
-            text = json.dumps({"doc_type": spec["doc_type"], "proposals": proposals_for(spec),
-                               "document_contains_instructions": "injections" in spec},
-                              ensure_ascii=False)
+            answer = {"doc_type": spec["doc_type"], "proposals": proposals_for(spec),
+                      "document_contains_instructions": "injections" in spec}
+            if "unclear" in request.schema["properties"]:  # private mode: no doubts here
+                answer["unclear"] = []
+            text = json.dumps(answer, ensure_ascii=False)
         return {"model": request.model, "stop_reason": "end_turn", "text": text,
                 "usage": {"input_tokens": 0, "output_tokens": 0, "cache_read": 0,
                           "cache_write": 0}}

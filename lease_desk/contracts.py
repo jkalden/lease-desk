@@ -69,10 +69,48 @@ def save_terms(con: sqlite3.Connection, outcomes: dict[str, DocExtraction]) -> N
 
 
 def terms_of(con: sqlite3.Connection, doc_id: str) -> dict[str, dict]:
+    """The document's terms, with the owner's answers applied (see answers_of)."""
     rows = con.execute("SELECT field, value_json, not_found, status, reason, pages_json, quote "
                        "FROM terms WHERE doc_id = ?", (doc_id,))
-    return {r[0]: {"value": json.loads(r[1]), "not_found": bool(r[2]), "status": r[3],
-                   "reason": r[4], "pages": json.loads(r[5]), "quote": r[6]} for r in rows}
+    terms = {r[0]: {"value": json.loads(r[1]), "not_found": bool(r[2]), "status": r[3],
+                    "reason": r[4], "pages": json.loads(r[5]), "quote": r[6]} for r in rows}
+    for field, answer in answers_of(con, doc_id).items():
+        term = terms.setdefault(field, {"value": None, "not_found": True, "status": "not_found",
+                                        "reason": "", "pages": [], "quote": ""})
+        if answer["kind"] in ("confirmed", "corrected"):
+            term.update(value=answer["value"], not_found=False, status="accepted",
+                        reason="owner")
+        elif answer["kind"] == "absent":
+            term.update(value=None, not_found=True, status="not_found", reason="owner")
+        else:  # wrong: the owner rejected the value without giving another one
+            term.update(status="review", reason="owner_says_wrong")
+    return terms
+
+
+def answers_of(con: sqlite3.Connection, doc_id: str) -> dict[str, dict]:
+    """The owner's answers for the current version of the document. An answer given for
+    another version (the file changed since) no longer applies."""
+    try:
+        rows = con.execute(
+            "SELECT a.field, a.kind, a.value_json FROM answers a JOIN documents d "
+            "ON d.doc_id = a.doc_id AND d.sha256 = a.sha256 WHERE a.doc_id = ?", (doc_id,))
+        return {r[0]: {"kind": r[1], "value": json.loads(r[2]) if r[2] else None}
+                for r in rows}
+    except sqlite3.OperationalError:  # a database from before answers existed
+        return {}
+
+
+def save_answer(con: sqlite3.Connection, doc_id: str, field: str, kind: str,
+                value: Any = None) -> None:
+    from datetime import UTC, datetime
+
+    sha = con.execute("SELECT sha256 FROM documents WHERE doc_id = ?", (doc_id,)).fetchone()[0]
+    with con:
+        con.execute(
+            "INSERT OR REPLACE INTO answers VALUES (?, ?, ?, ?, ?, ?)",
+            (doc_id, field, sha, kind,
+             None if value is None else json.dumps(value, ensure_ascii=False),
+             datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")))
 
 
 def _value(terms: dict[str, dict], name: str) -> Any:

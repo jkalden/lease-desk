@@ -11,7 +11,14 @@ from dataclasses import dataclass, field
 
 from lease_desk import store
 from lease_desk.llm import LLM, Request, Result
-from lease_desk.schemas import ENUM_VALUES, FIELDS_BY_TYPE, Extraction, json_schema
+from lease_desk.schemas import (
+    ENUM_VALUES,
+    FIELDS_BY_TYPE,
+    CarefulExtraction,
+    Extraction,
+    Unclear,
+    json_schema,
+)
 from lease_desk.verify import Checked, document_has_injection, verify
 
 PROMPT_VERSION = "extract-v2"
@@ -69,6 +76,23 @@ Rules:
 
 {_FORMATS}"""
 
+# Private mode: long real contracts plus the list of doubts need more room than the corpus.
+CAREFUL_MAX_TOKENS = 32000
+
+# Private mode: the owner answers questions, so the model must not settle doubts itself.
+SYSTEM_CAREFUL = SYSTEM + """
+
+The owner of these contracts answers questions about them. Never settle a doubt yourself. \
+List a field in unclear when the document leaves room for doubt about it:
+- two passages state different values, or digits and number words disagree,
+- the wording can be read in more than one way,
+- the value only follows from an interpretation or a calculation,
+- text is handwritten, crossed out, added later, or marked [im Original unleserlich],
+- the value depends on an annex or another document that is not included.
+Give your best proposal anyway. Write the question in German, short, so the owner can \
+answer it with the paper contract in hand, and name the possible readings. A field the \
+document simply does not mention is not unclear."""
+
 
 @dataclass
 class DocExtraction:
@@ -78,6 +102,7 @@ class DocExtraction:
     model_flagged_instructions: bool
     code_flagged_instructions: bool
     results: list[Result] = field(default_factory=list)
+    unclear: list[Unclear] = field(default_factory=list)
 
 
 def document_text(doc_id: str, filename: str, pages: list[sqlite3.Row]) -> str:
@@ -90,25 +115,41 @@ def document_text(doc_id: str, filename: str, pages: list[sqlite3.Row]) -> str:
 
 
 def extract_document(con: sqlite3.Connection, doc_id: str, llm: LLM, model: str,
-                     effort: str = "medium", run_id: str = "") -> DocExtraction:
+                     effort: str = "medium", run_id: str = "", *,
+                     careful: bool = False) -> DocExtraction:
+    """careful=True (private mode): the model also lists doubtful fields with a question
+    for the owner; those fields go to review and their questions are stored."""
     doc = con.execute("SELECT filename FROM documents WHERE doc_id = ?", (doc_id,)).fetchone()
     pages = store.pages_of(con, doc_id)
+    schema = CarefulExtraction if careful else Extraction
+    extra = {"max_tokens": CAREFUL_MAX_TOKENS} if careful else {}
     request = Request(
-        purpose="extract", label=doc_id, model=model, system=SYSTEM, effort=effort,
-        schema=json_schema(Extraction),
+        purpose="extract", label=doc_id, model=model,
+        system=SYSTEM_CAREFUL if careful else SYSTEM, effort=effort,
+        schema=json_schema(schema), **extra,
         content=[{"type": "text", "text": document_text(doc_id, doc["filename"], pages)}],
     )
-    extraction, result = llm.structured(request, Extraction)
+    extraction, result = llm.structured(request, schema)
+    unclear = list(extraction.unclear) if careful else []
 
     page_texts = {p["page_no"]: p["text_raw"] for p in pages}
     ocr_pages = {p["page_no"] for p in pages if p["source"] == "ocr_llm"}
-    checked = verify(extraction.proposals, page_texts, ocr_pages)
+    checked = verify(extraction.proposals, page_texts, ocr_pages,
+                     unclear_fields={u.field for u in unclear})
     outcome = DocExtraction(
         doc_id=doc_id, doc_type=extraction.doc_type, checked=checked,
         model_flagged_instructions=extraction.document_contains_instructions,
         code_flagged_instructions=document_has_injection(page_texts), results=[result],
+        unclear=unclear,
     )
     save(con, outcome, run_id, model)
+    if careful:
+        with con:
+            con.execute("DELETE FROM unclear WHERE doc_id = ?", (doc_id,))
+            con.executemany(
+                "INSERT INTO unclear (doc_id, field, page_no, quote, question) "
+                "VALUES (?, ?, ?, ?, ?)",
+                [(doc_id, u.field, u.page, u.quote, u.question) for u in unclear])
     return outcome
 
 

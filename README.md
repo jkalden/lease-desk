@@ -70,9 +70,11 @@ Published runs in `eval/results/`: `20261201T141629Z-retrieval`, `20261201T14330
   parameters. When it changes the result whether Saturday counts as a working day, both dates
   are shown. Whether a clause is valid is not assessed.
 - The rent calendar only proposes dates. It reads the threshold wording ("mehr als" vs.
-  "mindestens", percent vs. points) and a minimum interval from the clause, assumes an index
-  value is published at the end of the following month, and marks entries built on values from
-  the review list. It does not check whether an index clause is valid and sends no request.
+  "mindestens", percent vs. points), a minimum interval and a cut-off day for requests from the
+  clause, assumes an index value is published at the end of the following month, and marks
+  entries built on values from the review list. An automatic clause is applied step by step,
+  assuming no other rent change in between. It does not check whether an index clause is valid
+  and sends no request.
 - German compounds and synonyms defeat full-text search (Mehrwertsteuer vs. Umsatzsteuer). The
   small multilingual embedding model helps; fusing both rankings did not help further on this
   corpus. The pipeline reads at most four pages, so it often misses questions about "all
@@ -80,6 +82,9 @@ Published runs in `eval/results/`: `20261201T141629Z-retrieval`, `20261201T14330
 - Each configuration was measured once, so run-to-run variance is not in the tables. Responses
   are recorded and replay exactly.
 - Photo input is tested with pages the tests draw themselves, not with real phone photos.
+- In private mode the model itself decides which readings and passages are doubtful. A
+  misreading it is sure of is not marked; values from photos are still asked one by one. How
+  often it marks a doubt is not measured.
 
 ## How it works
 
@@ -94,6 +99,8 @@ extract   pages without text first: Claude transcribes them, at most 4 per reque
           quote verbatim on that page? value follows from the quote? not a transcript?
           not inside an instruction to AI systems? no conflicting value?   -> accepted | review
           amendments linked by contract date; terms on a date computed in code
+clarify   (private mode) doubtful readings, unclear and unconfirmed values, unclear clause
+          wording -> asked of the owner; answers override the extracted values
 
 ask       search -> whole pages as numbered sources -> answer + quotes -> quotes checked;
           no verified quote -> "not in the documents"
@@ -101,7 +108,8 @@ agent     list_contracts, search_documents, read_page, get_field, calc_deadline 
           a date in the answer must come from a tool result
 deadlines option, notice, renewal, § 580a Abs. 2 BGB, § 573c Abs. 1 BGB, with public holidays
 calendar  next staffel steps, index clause checked against an index series (threshold reached
-          since when, resulting rent, from when), option and notice deadlines -> list and .ics
+          since when, resulting rent, from when), option and notice deadlines -> list and .ics;
+          a lease without a date is listed with the reason
 ```
 
 More detail in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and the reasons behind each choice in
@@ -161,7 +169,8 @@ python -m lease_desk calendar --index corpus/index/beispielindex.csv --ics build
 ```
 
 `corpus/index/beispielindex.csv` is an invented series that matches the test documents. For real
-contracts use the official consumer price index series.
+contracts use the official consumer price index (Destatis, GENESIS table 61111-0002, monthly
+values) as `month,value` lines or one of the download formats `IndexSeries.from_csv` accepts.
 
 `--llm record` calls the API for requests that are not recorded yet; `--max-usd` stops a run
 before it could exceed its budget.
@@ -180,21 +189,38 @@ python -m lease_desk private init C:\path\outside\any\repo --allow-api
 $env:LEASE_DESK_PRIVATE_DIR = "C:\path\outside\any\repo"   # PowerShell; cmd: set ...=...
 python -m lease_desk private ingest        # photos become image-only PDFs, no text yet
 python -m lease_desk private extract --max-usd 1.00   # transcribes pages without text first
+python -m lease_desk private viewer --open # the same questions in the browser, photo beside text
+python -m lease_desk private clarify       # or in the terminal
+python -m lease_desk private extract       # again, if clarify said so
 python -m lease_desk private review
 python -m lease_desk private calendar          # writes <folder>\output\termine.ics
 python -m lease_desk private ask "Bis wann muss die Option ausgeübt werden?"
 ```
 
 For photos, make one subfolder per document with one photo per page; the pages follow the file
-names (`IMG_9` before `IMG_10`). A PDF from the phone's document scanner works as well. Photos
+names (`IMG_9` before `IMG_10`). Give every amendment a subfolder of its own: one photographed
+into the lease's folder is read as part of the lease and not applied as an amendment. A PDF from the phone's document scanner works as well. Photos
 need `pip install -e ".[photos]"`, which brings Pillow and pillow-heif for HEIC, the iPhone
 default. `ingest` turns each folder into an image-only PDF and reads no text. `extract`
-transcribes the pages, at most four per request, and stores each batch as it arrives, so a run
-that stops can be continued. Values read from photos always go to review.
+transcribes the pages two at a time and stores each batch as it arrives, so a run that stops
+can be continued; a batch whose answer is cut off is sent again page by page. Values read from
+photos always go to review.
 
 Running `ingest` again keeps the transcripts of files that have not changed, so you do not pay
 for them twice. Adding a photo to a document builds a new PDF, and all its pages are
 transcribed again.
+
+In private mode the tool asks you instead of guessing. The transcription marks every passage
+the model is not sure of, and `extract` reads no values from a document until you have said
+what those passages really say. Extraction lists every field where the text leaves room for
+doubt, for example digits and words that disagree or a crossed-out amount, together with a
+question for you. `clarify` goes through these questions, then through every value code could
+not confirm (which includes everything read from a photo), and finally through what the
+calendar needs and cannot read with certainty: index clause wording, the base month of a clause
+that names none, and whether a fixed term that has ended renews. You confirm a value, type the right one, or
+say the contract does not contain it. Your answers override the extracted values and are
+stored with the file's SHA-256, so a changed file is asked about again. `clarify` shows
+contract text on screen and writes only your answers to the database.
 
 ## Built with
 
@@ -208,7 +234,7 @@ on Ubuntu and Windows.
 
 ```
 lease_desk/      the tool: ingest, photos, transcription, search, extract, verify, amendments,
-                 ask, agent, deadlines, rent calendar, private mode
+                 ask, agent, deadlines, rent calendar, private mode, questions to the owner
 eval/            goldset, graders, metrics, suites, published runs
 corpus/          document specs (YAML), generated PDFs, manifest, the scan's font
 recordings/      recorded model responses and embedding vectors (invented documents only)

@@ -81,6 +81,23 @@ CREATE TABLE IF NOT EXISTS terms (
     quote      TEXT NOT NULL,
     PRIMARY KEY (doc_id, field)
 );
+-- private mode: doubts the model listed, and what the owner answered
+CREATE TABLE IF NOT EXISTS unclear (
+    doc_id   TEXT NOT NULL,
+    field    TEXT NOT NULL,
+    page_no  INTEGER NOT NULL,
+    quote    TEXT NOT NULL,
+    question TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS answers (
+    doc_id      TEXT NOT NULL,
+    field       TEXT NOT NULL,
+    sha256      TEXT NOT NULL,            -- the document version the answer is about
+    kind        TEXT NOT NULL,            -- confirmed | corrected | absent | wrong
+    value_json  TEXT,
+    answered_at TEXT NOT NULL,
+    PRIMARY KEY (doc_id, field)
+);
 """
 
 _CORPUS_ID = re.compile(r"^[A-Z]\d{2,}$")

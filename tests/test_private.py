@@ -82,7 +82,7 @@ def test_end_to_end_without_recordings_or_document_text(workspace, capsys):
     assert (workspace.output / "termine.ics").read_bytes().startswith(b"BEGIN:VCALENDAR")
 
     assert main(["private", "review"]) == 0
-    assert "values to review" in capsys.readouterr().out
+    assert "values to clarify" in capsys.readouterr().out
 
 
 def test_ask_runs_live_and_prints_verified_citations(workspace, capsys, monkeypatch):

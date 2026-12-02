@@ -176,6 +176,16 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--quotes", action="store_true", help="also show the quotes (on screen)")
     p.set_defaults(func=cmd_private_review)
 
+    p = with_dir(psub.add_parser(
+        "clarify", help="answer the open questions: uncertain readings and unclear values"))
+    p.set_defaults(func=cmd_private_clarify)
+
+    p = with_dir(psub.add_parser(
+        "viewer", help="answer the open questions in the browser, page image beside the text"))
+    p.add_argument("--port", type=int, default=8765)
+    p.add_argument("--open", action="store_true", help="open the page in the default browser")
+    p.set_defaults(func=cmd_private_viewer)
+
     p = with_dir(psub.add_parser("ask", help="ask the agent (calls the API)"))
     p.add_argument("question")
     p.add_argument("--model", default="claude-haiku-5-5")
@@ -199,10 +209,15 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-def extract_all(db: Path, pdf_folder: Path | list[Path], llm, model: str, embedder=None) -> int:
+def extract_all(db: Path, pdf_folder: Path | list[Path], llm, model: str, embedder=None, *,
+                careful: bool = False) -> int:
     """Transcribe pages without text, extract and verify every document, link amendments.
     Prints ids and counts only, never document text. `pdf_folder` may be a list of
-    folders; each PDF is looked up in them in order."""
+    folders; each PDF is looked up in them in order.
+
+    careful (private mode): transcriptions mark their doubts and the model lists unclear
+    fields. A document whose transcript still has uncertain readings is not extracted
+    until the owner has answered them (private clarify)."""
     from lease_desk import contracts, extract, ocr, store
     from lease_desk.llm import LLMError
 
@@ -213,16 +228,32 @@ def extract_all(db: Path, pdf_folder: Path | list[Path], llm, model: str, embedd
                     folders[0] / filename)
 
     con = store.connect(db)
-    outcomes, failed = {}, 0
+    outcomes, failed, waiting = {}, 0, []
     try:
         docs = con.execute("SELECT doc_id, filename FROM documents ORDER BY doc_id").fetchall()
         for doc_id, filename in docs:
+            step = "transcription"
             try:
-                ocr.transcribe_missing(con, doc_id, pdf_path(filename), llm, model, embedder)
-                outcomes[doc_id] = extract.extract_document(con, doc_id, llm, model)
+                ocr.transcribe_missing(con, doc_id, pdf_path(filename), llm, model, embedder,
+                                       careful=careful)
+                step = "extraction"
+                spots = sum(len(ocr.uncertain_spots(p["text_raw"]))
+                            for p in store.pages_of(con, doc_id) if p["source"] == "ocr_llm")
+                if careful and spots:
+                    with con:  # no values from a guessed reading, not even old ones
+                        con.execute("DELETE FROM terms WHERE doc_id = ?", (doc_id,))
+                        con.execute("DELETE FROM unclear WHERE doc_id = ?", (doc_id,))
+                        con.execute("UPDATE documents SET doc_type = NULL WHERE doc_id = ?",
+                                    (doc_id,))
+                    waiting.append(doc_id)
+                    print(f"{doc_id}: transcribed, {spots} uncertain readings; "
+                          "not extracted until you answer them (private clarify)")
+                    continue
+                outcomes[doc_id] = extract.extract_document(con, doc_id, llm, model,
+                                                            careful=careful)
             except LLMError as exc:
                 failed += 1
-                print(f"{doc_id}: not extracted ({exc.kind})")
+                print(f"{doc_id}: not extracted ({exc.kind} during {step})")
                 continue
             counts = {s: sum(c.status == s for c in outcomes[doc_id].checked)
                       for s in ("accepted", "review", "not_found")}
@@ -233,6 +264,9 @@ def extract_all(db: Path, pdf_folder: Path | list[Path], llm, model: str, embedd
         con.close()
     cost = sum(r.cost_usd for r in llm.results if not r.replayed)
     print(f"{len(outcomes)} documents extracted, {failed} failed, cost {cost:.4f} USD")
+    if waiting:
+        print(f"waiting for your answers: {', '.join(waiting)}. Run `private clarify`, "
+              "then `private extract` again (transcripts are kept, not paid twice).")
     return 0 if not failed else 2
 
 
@@ -321,24 +355,92 @@ def cmd_private_extract(args: argparse.Namespace) -> int:
         llm = private.make_llm(ws, args.max_usd)
     except private.PrivateModeError as exc:
         raise SystemExit(f"error: {exc}") from exc
-    return extract_all(ws.db, [ws.pdf, ws.photos_pdf], llm, args.model, _embedder(args.embed))
+    return extract_all(ws.db, [ws.pdf, ws.photos_pdf], llm, args.model, _embedder(args.embed),
+                       careful=True)
 
 
 def cmd_private_review(args: argparse.Namespace) -> int:
-    from lease_desk import store
+    """Open questions as ids, fields and reasons. Quotes and the model's questions contain
+    contract text, so they only appear with --quotes."""
+    from lease_desk import clarify, store
 
     ws = _private(args)
-    con = store.connect(ws.db, read_only=True)
+    con = store.connect(ws.db)
     try:
-        rows = con.execute("SELECT doc_id, field, reason, pages_json, quote FROM terms "
-                           "WHERE status = 'review' ORDER BY doc_id, field").fetchall()
+        spots = clarify.spots_by_doc(con)
+        questions = clarify.open_questions(con)
     finally:
         con.close()
-    for doc_id, field, reason, pages, quote in rows:
-        print(f"{doc_id}  {field:24} {reason:20} pages {pages}")
-        if args.quotes and quote:
-            print(f"    \"{quote}\"")
-    print(f"{len(rows)} values to review")
+    for doc_id, n in spots.items():
+        print(f"{doc_id}  {n} uncertain readings in the transcript (not extracted yet)")
+    for q in questions:
+        print(f"{q.doc_id}  {q.field:24} {q.reason:20} pages {q.pages}")
+        if args.quotes:
+            for text in q.asked:
+                print(f"    ? {text}")
+            if q.quote:
+                print(f"    \"{q.quote}\"")
+    print(f"{sum(spots.values())} uncertain readings, {len(questions)} values to clarify. "
+          "Answer them with `private clarify`.")
+    return 0
+
+
+def cmd_private_clarify(args: argparse.Namespace) -> int:
+    """Ask the owner what the documents really say. Interactive; shows contract text on
+    screen and writes nothing but the answers into the database."""
+    from lease_desk import clarify, store
+
+    ws = _private(args)
+    con = store.connect(ws.db)
+    try:
+        has_vectors = con.execute("SELECT 1 FROM sqlite_master WHERE name = 'embed_meta'"
+                                  ).fetchone() is not None
+        embedder = _embedder("onnx") if has_vectors else None
+        print("Fragen zu Ihren Verträgen. Antworten werden sofort gespeichert; "
+              "q beendet, s stellt eine Frage zurück.")
+        result = clarify.run(con, embedder=embedder)
+        waiting = con.execute("SELECT doc_id FROM documents WHERE doc_type IS NULL "
+                              "ORDER BY doc_id").fetchall()
+    finally:
+        con.close()
+    print(f"\n{result['readings']} Stellen in Abschriften und {result['values']} Werte "
+          f"beantwortet.")
+    if result["spots_left"] or result["questions_left"]:
+        print(f"Noch offen: {sum(result['spots_left'].values())} Stellen, "
+              f"{result['questions_left']} Werte.")
+    ready = [d for (d,) in waiting if d not in result["spots_left"]]
+    if ready:
+        print(f"Jetzt `private extract` ausführen, damit {', '.join(ready)} ausgelesen wird.")
+    return 0
+
+
+def cmd_private_viewer(args: argparse.Namespace) -> int:
+    """A local page (127.0.0.1 only) with the page image on the left and the read text on
+    the right; answers are stored like those given in `private clarify`."""
+    from lease_desk import store, viewer
+
+    ws = _private(args)
+    con = store.connect(ws.db)
+    try:
+        has_vectors = con.execute("SELECT 1 FROM sqlite_master WHERE name = 'embed_meta'"
+                                  ).fetchone() is not None
+    finally:
+        con.close()
+    review = viewer.Review(ws.db, [ws.pdf, ws.photos_pdf],
+                           _embedder("onnx") if has_vectors else None)
+    server = viewer.serve(review, args.port)
+    url = f"http://127.0.0.1:{args.port}/"
+    print(f"Prüfseite: {url}  (nur auf diesem Rechner; Strg+C beendet)", flush=True)
+    if args.open:
+        import webbrowser
+
+        webbrowser.open(url)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
     return 0
 
 
@@ -393,7 +495,7 @@ def cmd_calendar(args: argparse.Namespace) -> int:
     series = rent_schedule.IndexSeries.from_csv(args.index) if args.index else None
     con = store.connect(args.db, read_only=True)
     try:
-        events = rent_schedule.calendar(con, series, as_of, args.horizon)
+        events, notes = rent_schedule.calendar_with_notes(con, series, as_of, args.horizon)
     finally:
         con.close()
     print(f"Termine ab {as_of:%d.%m.%Y} für {args.horizon} Monate "
@@ -404,6 +506,12 @@ def cmd_calendar(args: argparse.Namespace) -> int:
         for line in event.details:
             print(f"    {line}")
         print(f"    Quelle: {', '.join(event.sources)}")
+    if notes:
+        print("\nOhne Termin oder nicht geprüft:")
+        for doc_id, lines in notes.items():
+            print(f"\n{doc_id}")
+            for line in lines:
+                print(f"    {line}")
     print(f"\n{rent_schedule.DISCLAIMER}")
     if args.ics:
         Path(args.ics).parent.mkdir(parents=True, exist_ok=True)

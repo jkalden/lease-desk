@@ -50,6 +50,14 @@ The README has the short list; this file has the details.
   ("frühestens nach Ablauf eines Jahres") are read from the clause's wording with patterns;
   other formulations fall back to "at least" and an explicit assumption.
 - Publication of an index value is assumed at the end of the following month.
+- An automatic clause is applied step by step, each step measured from the previous one and
+  rounded to cents. That assumes no other rent change since the base month; a change the
+  documents do not contain makes the result wrong.
+- A clause that names a discontinued series (for example a cost-of-living index for a
+  four-person household) is computed with the series that is supplied, and marked as an
+  assumption. Whether that series takes its place is not checked.
+- A lease without a date in the horizon is listed with the reason. A fixed term that has
+  ended only gets a next deadline once its renewal period is known.
 - The calendar is not measured against a goldset; its rules are covered by unit tests on the
   invented corpus and series only.
 
@@ -65,11 +73,31 @@ The README has the short list; this file has the details.
   transcription error rate was measured on one scanned document only (Haiku 7.5 %, Opus
   0.0 %). Shadows, glare and curved pages are likely to cause more errors; every value from a
   photo goes to review either way.
+- A photo folder is one document. An amendment photographed into the same folder as its lease
+  is read as part of the lease, not applied as an amendment; staffel steps of the lease then
+  override a later rent it sets. Put each amendment in a folder of its own.
 - Page order comes from the file names. A photo named out of sequence becomes a page out of
   sequence, and page numbers in citations follow that order.
 - Transcripts are kept only while a file is unchanged. Adding or removing one photo builds a
   new PDF, and all its pages are transcribed and paid for again.
 - HEIC photos, the iPhone default, need the optional `pillow-heif` package.
+- Which readings and passages count as doubtful is the model's own judgement. A misreading
+  it is sure of carries no mark; values from transcribed pages are asked anyway, values from
+  PDFs with a text layer only when code or the model finds a reason. How often the marks
+  catch a real error is not measured, and the stricter prompts are not part of the published
+  runs.
+- Corrections are typed by hand. For lists (staffel steps, the changes of an amendment, the
+  index clause as a whole) `clarify` can only confirm or reject the extracted value; a
+  rejected list stays on the review list and the calendar marks it unverified.
+- The marker on the page image in `private viewer` is an estimate from the line number in the
+  transcript, not a position the model reported. It shows roughly where to look.
+- `clarify`, `viewer` and `review --quotes` show contract text on screen. Answers stay in the
+  database in the data folder; nothing else is written.
+- The base month an owner chooses for a clause that names none, and a renewal period typed
+  for an ended term, are taken as given; the tool does not judge whether they are right.
+- The calendar still assumes that an index value is published at the end of the following
+  month. That is a fact about the statistics office, not the contract, and is shown as an
+  assumption on every index entry.
 
 ## Measurement
 

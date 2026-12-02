@@ -19,3 +19,10 @@
 | Photos become an image-only PDF at ingest; text comes at extract | Scans and photos share one transcription path and one review rule; ingest stays free and offline | Sending photos as image blocks (a second path to test) |
 | Transcription in batches of four pages | One answer for a long photographed contract would hit `max_tokens`; up to four pages keep the old request, so recordings stay valid | A higher `max_tokens` with streaming |
 | Keep transcripts when a file is unchanged (private mode) | Ingesting again should not mean paying for the same transcription twice | none |
+| Ask the owner instead of assuming (private mode) | The owner has the paper contract; a question costs a minute, a wrong rent or deadline costs more | Accepting the model's best reading with a warning |
+| No extraction while a transcript has marked doubts | A value read from a guessed passage is an assumption, even if it lands on the review list | Extract anyway and ask about the values only |
+| The model's doubts can only add questions | Its confidence is not evidence, so it never accepts a value; its doubt is cheap to act on | none |
+| Stricter prompts only in private mode | The published runs and recordings stay valid; the new prompts are not measured | Re-record and re-measure everything |
+| Automatic index clauses applied step by step | "jeweils gegenüber der letzten Änderung" measures each step from the previous one; one factor from base to latest month overstates the rent once a step is reached and the index moves on | One factor from the base month |
+| Every lease without a date is listed with the reason | A calendar that leaves a lease out silently looks like nothing is due | none |
+| A missing base month or renewal period is asked, not assumed | Both change amounts and deadlines; the contract often does not state the base month | Contract start as default base month |
