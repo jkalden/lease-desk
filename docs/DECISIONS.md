@@ -16,4 +16,6 @@
 | No server-side model fallback | A fallback answer would come from another model and blur the measurement | Count refusals separately (done) |
 | Neutral file names | The first names hinted at traps ("..._injection"); all runs were repeated | none |
 | Recorded responses and vectors | Tests and the demo run without key, network or model download, and replay exactly | none |
-| Photos become an image-only PDF at ingest; text comes at extract | One transcription path for scans and photos, same review rule; ingest stays free and offline | Sending photos as image blocks (a second path to test) |
+| Photos become an image-only PDF at ingest; text comes at extract | Scans and photos share one transcription path and one review rule; ingest stays free and offline | Sending photos as image blocks (a second path to test) |
+| Transcription in batches of four pages | One answer for a long photographed contract would hit `max_tokens`; up to four pages keep the old request, so recordings stay valid | A higher `max_tokens` with streaming |
+| Keep transcripts when a file is unchanged (private mode) | Ingesting again should not mean paying for the same transcription twice | none |
